@@ -1,0 +1,857 @@
+{
+  "generatedAt": "2026-11-30T18:30:52.654Z",
+  "pages": {
+    "home": {
+      "path": "/",
+      "live": {
+        "headBytes": 85583,
+        "tags": {
+          "meta": 14,
+          "title": 1,
+          "link": 6,
+          "script": 1,
+          "style": 3,
+          "color": 3,
+          "length-percentage": 3,
+          "percentage": 3,
+          "length": 1
+        },
+        "hasVerification": false,
+        "robots": "index, follow",
+        "stylesheets": [],
+        "analytics": true,
+        "jsonLd": {
+          "ok": true,
+          "graph": 4,
+          "hasComHost": false
+        }
+      },
+      "snapshot": {
+        "headBytes": 8212,
+        "tags": {
+          "meta": 15,
+          "title": 1,
+          "link": 12,
+          "script": 1,
+          "style": 1
+        },
+        "hasVerification": true,
+        "robots": "noindex, nofollow",
+        "stylesheets": [
+          "/assets/site.4c7c669568.css",
+          "/assets/brand.bcbbac6469.css"
+        ],
+        "analytics": false,
+        "jsonLd": {
+          "ok": true,
+          "graph": 7,
+          "hasComHost": false
+        }
+      },
+      "liveHtmlBytes": 455264,
+      "snapshotHtmlBytes": 117665
+    },
+    "about": {
+      "path": "/about",
+      "live": {
+        "headBytes": 85828,
+        "tags": {
+          "meta": 14,
+          "title": 1,
+          "link": 6,
+          "script": 1,
+          "style": 3,
+          "color": 3,
+          "length-percentage": 3,
+          "percentage": 3,
+          "length": 1
+        },
+        "hasVerification": false,
+        "robots": "index, follow",
+        "stylesheets": [],
+        "analytics": true,
+        "jsonLd": {
+          "ok": true,
+          "graph": 4,
+          "hasComHost": false
+        }
+      },
+      "snapshot": {
+        "headBytes": 3694,
+        "tags": {
+          "meta": 15,
+          "title": 1,
+          "link": 12,
+          "script": 1,
+          "style": 1
+        },
+        "hasVerification": true,
+        "robots": "noindex, nofollow",
+        "stylesheets": [
+          "/assets/site.4c7c669568.css",
+          "/assets/brand.bcbbac6469.css"
+        ],
+        "analytics": false,
+        "jsonLd": {
+          "ok": true,
+          "graph": 5,
+          "hasComHost": false
+        }
+      },
+      "liveHtmlBytes": 389282,
+      "snapshotHtmlBytes": 52985
+    },
+    "pricing": {
+      "path": "/pricing",
+      "live": {
+        "headBytes": 85743,
+        "tags": {
+          "meta": 14,
+          "title": 1,
+          "link": 6,
+          "script": 1,
+          "style": 3,
+          "color": 3,
+          "length-percentage": 3,
+          "percentage": 3,
+          "length": 1
+        },
+        "hasVerification": false,
+        "robots": "index, follow",
+        "stylesheets": [],
+        "analytics": true,
+        "jsonLd": {
+          "ok": true,
+          "graph": 4,
+          "hasComHost": false
+        }
+      },
+      "snapshot": {
+        "headBytes": 7302,
+        "tags": {
+          "meta": 15,
+          "title": 1,
+          "link": 12,
+          "script": 1,
+          "style": 1
+        },
+        "hasVerification": true,
+        "robots": "noindex, nofollow",
+        "stylesheets": [
+          "/assets/site.4c7c669568.css",
+          "/assets/brand.bcbbac6469.css"
+        ],
+        "analytics": false,
+        "jsonLd": {
+          "ok": true,
+          "graph": 6,
+          "hasComHost": false
+        }
+      },
+      "liveHtmlBytes": 412919,
+      "snapshotHtmlBytes": 75676
+    },
+    "platform": {
+      "path": "/platform",
+      "live": {
+        "headBytes": 85786,
+        "tags": {
+          "meta": 14,
+          "title": 1,
+          "link": 6,
+          "script": 1,
+          "style": 3,
+          "color": 3,
+          "length-percentage": 3,
+          "percentage": 3,
+          "length": 1
+        },
+        "hasVerification": false,
+        "robots": "index, follow",
+        "stylesheets": [],
+        "analytics": true,
+        "jsonLd": {
+          "ok": true,
+          "graph": 4,
+          "hasComHost": false
+        }
+      },
+      "snapshot": {
+        "headBytes": 9039,
+        "tags": {
+          "meta": 15,
+          "title": 1,
+          "link": 12,
+          "script": 1,
+          "style": 1
+        },
+        "hasVerification": true,
+        "robots": "noindex, nofollow",
+        "stylesheets": [
+          "/assets/site.4c7c669568.css",
+          "/assets/brand.bcbbac6469.css"
+        ],
+        "analytics": false,
+        "jsonLd": {
+          "ok": true,
+          "graph": 6,
+          "hasComHost": false
+        }
+      },
+      "liveHtmlBytes": 427497,
+      "snapshotHtmlBytes": 90655
+    },
+    "solutions": {
+      "path": "/solutions",
+      "live": {
+        "headBytes": 85811,
+        "tags": {
+          "meta": 14,
+          "title": 1,
+          "link": 6,
+          "script": 1,
+          "style": 3,
+          "color": 3,
+          "length-percentage": 3,
+          "percentage": 3,
+          "length": 1
+        },
+        "hasVerification": false,
+        "robots": "index, follow",
+        "stylesheets": [],
+        "analytics": true,
+        "jsonLd": {
+          "ok": true,
+          "graph": 4,
+          "hasComHost": false
+        }
+      },
+      "snapshot": {
+        "headBytes": 3697,
+        "tags": {
+          "meta": 15,
+          "title": 1,
+          "link": 12,
+          "script": 1,
+          "style": 1
+        },
+        "hasVerification": true,
+        "robots": "noindex, nofollow",
+        "stylesheets": [
+          "/assets/site.4c7c669568.css",
+          "/assets/brand.bcbbac6469.css"
+        ],
+        "analytics": false,
+        "jsonLd": {
+          "ok": true,
+          "graph": 5,
+          "hasComHost": false
+        }
+      },
+      "liveHtmlBytes": 404484,
+      "snapshotHtmlBytes": 68217
+    },
+    "demo": {
+      "path": "/demo",
+      "live": {
+        "headBytes": 85722,
+        "tags": {
+          "meta": 14,
+          "title": 1,
+          "link": 6,
+          "script": 1,
+          "style": 3,
+          "color": 3,
+          "length-percentage": 3,
+          "percentage": 3,
+          "length": 1
+        },
+        "hasVerification": false,
+        "robots": "index, follow",
+        "stylesheets": [],
+        "analytics": true,
+        "jsonLd": {
+          "ok": true,
+          "graph": 4,
+          "hasComHost": false
+        }
+      },
+      "snapshot": {
+        "headBytes": 3583,
+        "tags": {
+          "meta": 15,
+          "title": 1,
+          "link": 12,
+          "script": 1,
+          "style": 1
+        },
+        "hasVerification": true,
+        "robots": "noindex, nofollow",
+        "stylesheets": [
+          "/assets/site.4c7c669568.css",
+          "/assets/brand.bcbbac6469.css"
+        ],
+        "analytics": false,
+        "jsonLd": {
+          "ok": true,
+          "graph": 5,
+          "hasComHost": false
+        }
+      },
+      "liveHtmlBytes": 387496,
+      "snapshotHtmlBytes": 51101
+    }
+  },
+  "css": {
+    "site": {
+      "href": "/assets/site.4c7c669568.css",
+      "rawBytes": 75909,
+      "gzipBytes": 13666
+    },
+    "brand": {
+      "href": "/assets/brand.bcbbac6469.css",
+      "rawBytes": 226661,
+      "gzipBytes": 36600
+    }
+  },
+  "crawl": {
+    "visited": [
+      "/",
+      "/favicon.ico",
+      "/favicon-32x32.png",
+      "/favicon-16x16.png",
+      "/apple-touch-icon.png",
+      "/feed.xml",
+      "/_fonts/7046639103c8.woff2",
+      "/_fonts/680c9820f881.woff2",
+      "/_fonts/6ab57b19c69b.woff2",
+      "/_fonts/58ee1998cb8c.woff2",
+      "/assets/site.4c7c669568.css",
+      "/assets/brand.bcbbac6469.css",
+      "/media/triangul8-logo-light-bg-f5ce7cf050855bdb-bd6c5180019e9185.webp",
+      "/persona-driven-content-automation-platform",
+      "/content-solutions",
+      "/content-solutions/persona-engine",
+      "/content-solutions/seo-aeo-geo",
+      "/content-solutions/website-content",
+      "/content-solutions/social-media",
+      "/content-solutions/paid-media",
+      "/content-solutions/email-marketing",
+      "/content-solutions/marketing-automation",
+      "/industries",
+      "/industries/ecommerce",
+      "/industries/manufacturer-dtc",
+      "/industries/enterprise",
+      "/industries/agencies",
+      "/industries/b2b",
+      "/pricing",
+      "/pricing/core",
+      "/pricing/growth",
+      "/pricing/scale",
+      "/pricing/enterprise",
+      "/integrations",
+      "/integrations/salesforce",
+      "/media/t8img-4425bcda20c116a3-16f895a6a7e3b8d5-8dc906b61c5ff7c6.webp",
+      "/integrations/google-search-console",
+      "/media/t8img-a28c3e472d742a0c-b103edae00f5643f-b05fe2ec2bfd966f.webp",
+      "/integrations/shopify",
+      "/media/t8img-e387c8759da51149-ec2b93cd4696ee87-cda573dc893d349f.webp",
+      "/integrations/klaviyo",
+      "/media/t8img-d347177607c8c08e-890fe2a07a730ee2-a94ee9311b2903df.webp",
+      "/integrations/google-ads",
+      "/media/t8img-3ae5b60f3eb6ef29-2e3eafc25f05d32a-2e40bb0c02e4a2c9.webp",
+      "/integrations/the-trade-desk",
+      "/media/t8img-807b54bde27da193-c3b6fbdf7b35cf87-c98e59fb0073a4c5.webp",
+      "/integrations/meta-ads",
+      "/media/t8img-0b74f370330e0629-55ca5ae7081e3133-633397dbfe394f38.webp",
+      "/integrations/tiktok-shop",
+      "/media/t8img-dff687066946cb17-d0b6d2268880b2d0-42c4e7f286c49801.webp",
+      "/integrations/amazon-seller-central",
+      "/media/t8img-4279995d0d8c1a65-a35771d36abdac4c-9b5c60fc6dd1d665.webp",
+      "/blog",
+      "/resources",
+      "/blog/content-bloat-is-a-visibility-problem",
+      "/about",
+      "/demo",
+      "/media/triangul8-logo-dark-bg-ba22e5cb420f9997-b5b5a587bd0b53f3.webp",
+      "/about/our-story",
+      "/about/jesse-farley",
+      "/privacy-policy",
+      "/terms-of-service",
+      "/cookie-policy",
+      "/industries/ecommerce/product-and-category-pages",
+      "/industries/ecommerce/seo-geo",
+      "/industries/ecommerce/email-marketing",
+      "/industries/ecommerce/paid-search-and-social",
+      "/industries/ecommerce/marketplaces",
+      "/security",
+      "/platform",
+      "/solutions",
+      "/solutions-persona-engine",
+      "/solutions-aeo-seo",
+      "/solutions-on-page-content",
+      "/solutions-social",
+      "/solutions-paid-media",
+      "/solutions-email",
+      "/solutions-marketing-automation",
+      "/industries-ecommerce",
+      "/industries-manufacturer-dtc",
+      "/industries-enterprise",
+      "/industries-agencies",
+      "/industries-b2b",
+      "/pricing-core",
+      "/pricing-growth",
+      "/pricing-scale",
+      "/pricing-enterprise",
+      "/integrations-salesforce",
+      "/integrations-google-search-console",
+      "/integrations-shopify",
+      "/integrations-klaviyo",
+      "/integrations-google-ads",
+      "/integrations-the-trade-desk",
+      "/integrations-meta-ads",
+      "/integrations-tiktok-shop",
+      "/integrations-amazon-seller-central",
+      "/resources-blog",
+      "/resources-blog-content-bloat-is-a-visibility-problem",
+      "/about-company",
+      "/media/t8img-9f9cc8bd1271eca7-e4122ed4409333b9-4d8b7798c765085d.webp",
+      "/media/t8img-09420f48154017b7-0c331f210ea101d4-027daa06a0eefbc0.webp",
+      "/media/t8img-3509caecb718a503-5f5e3de642eec589-0fab2e53016d798b.webp",
+      "/media/t8img-f497bc71d4ec4e5a-eb512ffecf95c40d-82347fa7a8150086.webp",
+      "/media/t8img-3d3cac79fbaed935-8d48ac677ed07747-b3122016be2e9f3d.webp",
+      "/media/t8img-62b1bc698d731955-80251a7d2b70abde-dabedc7472601992.webp",
+      "/media/t8img-277001112856d6d0-281aa79d887640ea-d5d2ab20431dee7a.webp",
+      "/media/t8img-0abacda4fa0536c3-08269b38ac641606-4082d8b6a7969f6d.webp",
+      "/media/t8img-e4c0b6518d61c037-29c4c058c52718e6-b80af9ec41e1e6e2.webp",
+      "/media/t8img-8921f1ff09c84715-74844b1b6d826c41-ca566eb91a27f71d.webp",
+      "/media/t8img-9cd5578e7c46b15f-559b5b5df1cb8f3f-a8f720473de22e99.webp",
+      "/media/t8img-1a383df673223594-dc25ead22660c250-247614f9be9b7593.webp",
+      "/media/t8img-c1825445ef80a0c6-0ee78011fe3f6fba-ec168846f5fcd01f.webp",
+      "/media/t8img-063221ced7dc314b-6de812f894519af8-7d0ba76fb7c3245d.webp",
+      "/media/t8img-6f2f031b168b5022-f4f0e01dafe6fed5-0398e23bac3d717a.webp",
+      "/media/t8img-21bb65900cbacd01-a13f7612cf9489c2-1caad05929cf2c22.webp",
+      "/media/t8img-5e892bb895da3286-2c26112c10e1de0e-627f67d338bf21b7.webp",
+      "/media/t8img-57968232e75db455-cb49861a70e04194-ab1c3f0471dbb74d.webp",
+      "/media/t8img-f59ec1014f64cde6-9ccfd557917f7c02-c144eaf909f02f39.webp",
+      "/media/t8img-499eb7dd5a9503a3-5ab9e7cd520dd5ae-f815f0d171704cb8.webp",
+      "/media/t8img-fcb8ef19be72b02e-0821d45eb5ded82e-e9e65ba234db11b6.webp",
+      "/media/t8img-01b810f43a20fa62-6e0e4cb756f56f35-e062623e21024413.webp",
+      "/media/t8img-8b0412cb681bed5e-60f25faafe1eacd2-abc4f4ec57d8d563.webp",
+      "/media/t8img-1c2cd7ad90d447da-0a75ed66ff91276f-3f4d2fd3cd718fd3.webp",
+      "/media/t8img-88057d11853d94bc-fe382ce8c3697808-9662e35955aca122.webp",
+      "/media/t8img-f6e93510a284b6e3-ae947cc8e7ebe914-afb67975916604d9.webp",
+      "/media/t8img-4a6c84860c4ff81d-f7206686da220c04-be9e12e19559ba23.webp",
+      "/media/t8img-9f17acc02551fd78-dda5e44186091ff2-918908c5562089ca.webp",
+      "/media/t8img-f794ae5a7b06a715-15f623ebb61f7ee1-80f9dad44e19ca56.webp",
+      "/media/t8img-b79c54ed69a2b0fe-faac1b92708c352c-314c1103e0683ee8.webp",
+      "/media/t8img-4d256b831dbd344e-11e4c2857befd12f-e0ac9b9ab76a8cf2.webp",
+      "/media/t8img-c911a0278d5bdb07-4622598b7dcd6bf4-1b58ac7a6ef991f0.webp",
+      "/media/t8img-73d1082413801ff0-ebb6bc8624892d7e-4b800ee4e57c5f26.webp",
+      "/media/t8img-8e0f63418d8ebbe1-79d8efe78d19fa3c-37fcf5afb4f3a9c1.webp",
+      "/media/t8img-8dcc58d0981e137a-70163730555325ce-64396b9d9fc6c042.webp",
+      "/media/t8img-95bed25ee80b9eef-1f71f5a517e4eb77-b67b65b944cf8cbe.webp",
+      "/media/t8img-3d94ff689ec82fd2-35bcc5d36d879b54-557eedce1362a00c.webp",
+      "/media/t8img-97570d01d64c2bbc-36d5068312f77a3e-e2056ba4835185fc.webp",
+      "/media/t8img-88889f7747c4657e-60dfbac63fb7ab62-b11b6f068b1f9bc1.webp",
+      "/media/t8img-6f0493a834106516-6f85c83180da70bb-f7dd58d20a264423.webp",
+      "/media/t8img-698585fd4faa6abc-2be9172ce7941224-cc333dacb0a563ab.webp",
+      "/media/t8img-ca07154a4b146719-af842cc206edb251-d24beaf8ba7a92c5.webp",
+      "/media/t8img-2f8e01cc100494f6-e7a4f3606830aa32-a2794269044ddfd6.webp",
+      "/media/t8img-1abf237fcfe2b8e6-56462effb32a1ad8-c29f575f565a385b.webp",
+      "/media/t8img-fa4dbe866f83891f-394329401b6546c8-33108d3d48e9bfd3.webp",
+      "/media/t8img-7cdc7050d93ff977-acc69729fae78222-6fc4f96013b2d830.webp",
+      "/media/t8img-2e4cb794945b89ed-15fba017a487f935-f9e062f20e4b0f9b.webp",
+      "/media/t8img-007b589ff0e67231-609da25c89b45dac-a659cebcc7cc9e34.webp",
+      "/media/t8img-fe2c70643cb7ee27-fde6a7cf3bd63340-2f36277a94cbc17c.webp",
+      "/media/t8img-267ebbe4135aa799-c1649eb6fd534062-e9bbb567c862e99e.webp",
+      "/media/t8img-e7f2a1204b7ff865-e67da76e77d787ba-88437325347beab9.webp",
+      "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "/cdn-cgi/l/email-protection",
+      "/media/persona-a-538d0872bc1de245-f466814654acc334.svg",
+      "/media/persona-b-47fa2dbc15c2c0b0-98b18c0885919be8.svg",
+      "/media/persona-c-eb10f1eed93517dd-ed74c8d6db56c03c.svg",
+      "/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "/resources-blog-what-is-generative-engine-optimization",
+      "/resources-blog-product-page-seo-at-catalog-scale",
+      "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "/resources-blog-why-your-content-isnt-converting",
+      "/resources-blog-how-many-personas-should-you-have",
+      "/resources-blog-first-party-data-strategy-for-retail",
+      "/resources-blog-content-governance-at-scale",
+      "/resources-blog-ai-content-and-search-rankings",
+      "/resources-blog-marketing-tech-stack-consolidation",
+      "/resources-blog-the-case-for-real-data-personas",
+      "/resources-blog-cosmetic-kpis-vs-revenue",
+      "/resources-blog-the-nine-tools-problem",
+      "/resources-blog-stop-chasing-the-shiny-lure"
+    ],
+    "brokenInternal": [
+      {
+        "path": "/feed.xml",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/persona-driven-content-automation-platform",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/content-solutions",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/content-solutions/persona-engine",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/content-solutions/seo-aeo-geo",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/content-solutions/website-content",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/content-solutions/social-media",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/content-solutions/paid-media",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/content-solutions/email-marketing",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/content-solutions/marketing-automation",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/blog",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/blog/content-bloat-is-a-visibility-problem",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/solutions-on-page-content",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/solutions-social",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/solutions-paid-media",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/solutions-email",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/solutions-marketing-automation",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/industries-ecommerce",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/industries-manufacturer-dtc",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/industries-enterprise",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/industries-agencies",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/industries-b2b",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/pricing-core",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/pricing-growth",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/pricing-scale",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/pricing-enterprise",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-salesforce",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-google-search-console",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-shopify",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-klaviyo",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-google-ads",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-the-trade-desk",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-meta-ads",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-tiktok-shop",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/integrations-amazon-seller-central",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/about-company",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      },
+      {
+        "path": "/cdn-cgi/l/email-protection",
+        "status": 404,
+        "body": "<!DOCTYPE html><head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\"/> <style> body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; cursor: default; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; } main, aside, section { display: flex; justify-content: center; align-items: center; flex-direction: column; } main { height: 100%; } aside { background: #000; flex-shrink: 1; padding: 30px 20px; } aside p { margin: 0; color: #999999; font-size: 14px; line-height: 24px; } aside a { color: #fff; text-decoration: none; } section span { font-size: 24px; font-weight: 500; display: block; border-bottom: 1px solid #EAEAEA; text-align: center; padding-bottom: 20px; width: 100px; } section p { font-size: 14px; font-weight: 400; } section span + p { margin: 20px 0 0 0; } @media (min-width: 768px) { section { height: 40px; flex-direction: row; } section span, section p { height: 100%; line-height: 40px; } section span { border-bottom: 0; border-right: 1px solid #EAEAEA; padding: 0 20px 0 0; width: auto; } section span + p { margin: 0; padding-left: 20px; } aside { padding: 50px 0; } aside p { max-width: 520px; text-align: center; } } </style></head><body> <main> <section> <span>404</span> <p>The requested path could not be found</p> </section> </main></body>"
+      }
+    ],
+    "okCount": 131
+  },
+  "screenshots": [
+    {
+      "page": "home",
+      "vp": "desktop",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/home-desktop-live.png",
+      "ok": true
+    },
+    {
+      "page": "home",
+      "vp": "desktop",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/home-desktop-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "home",
+      "vp": "mobile",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/home-mobile-live.png",
+      "ok": true
+    },
+    {
+      "page": "home",
+      "vp": "mobile",
+      "src": "snapshot",
+      "ok": false,
+      "error": "EIO: i/o error, close"
+    },
+    {
+      "page": "about",
+      "vp": "desktop",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/about-desktop-live.png",
+      "ok": true
+    },
+    {
+      "page": "about",
+      "vp": "desktop",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/about-desktop-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "about",
+      "vp": "mobile",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/about-mobile-live.png",
+      "ok": true
+    },
+    {
+      "page": "about",
+      "vp": "mobile",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/about-mobile-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "pricing",
+      "vp": "desktop",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/pricing-desktop-live.png",
+      "ok": true
+    },
+    {
+      "page": "pricing",
+      "vp": "desktop",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/pricing-desktop-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "pricing",
+      "vp": "mobile",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/pricing-mobile-live.png",
+      "ok": true
+    },
+    {
+      "page": "pricing",
+      "vp": "mobile",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/pricing-mobile-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "platform",
+      "vp": "desktop",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/platform-desktop-live.png",
+      "ok": true
+    },
+    {
+      "page": "platform",
+      "vp": "desktop",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/platform-desktop-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "platform",
+      "vp": "mobile",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/platform-mobile-live.png",
+      "ok": true
+    },
+    {
+      "page": "platform",
+      "vp": "mobile",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/platform-mobile-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "solutions",
+      "vp": "desktop",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/solutions-desktop-live.png",
+      "ok": true
+    },
+    {
+      "page": "solutions",
+      "vp": "desktop",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/solutions-desktop-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "solutions",
+      "vp": "mobile",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/solutions-mobile-live.png",
+      "ok": true
+    },
+    {
+      "page": "solutions",
+      "vp": "mobile",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/solutions-mobile-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "demo",
+      "vp": "desktop",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/demo-desktop-live.png",
+      "ok": true
+    },
+    {
+      "page": "demo",
+      "vp": "desktop",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/demo-desktop-snapshot.png",
+      "ok": true
+    },
+    {
+      "page": "demo",
+      "vp": "mobile",
+      "src": "live",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/demo-mobile-live.png",
+      "ok": true
+    },
+    {
+      "page": "demo",
+      "vp": "mobile",
+      "src": "snapshot",
+      "file": "/opt/cursor/artifacts/triangul8-snapshot/demo-mobile-snapshot.png",
+      "ok": true
+    }
+  ],
+  "notes": [
+    "Screenshots saved under /opt/cursor/artifacts/triangul8-snapshot/.",
+    "Compare *-live.png vs *-snapshot.png for layout parity; expect near-identical chrome with possible font-subset and timing differences."
+  ]
+}

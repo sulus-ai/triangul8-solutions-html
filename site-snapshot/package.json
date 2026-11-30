@@ -1,0 +1,20 @@
+{
+  "name": "triangul8-site-snapshot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cleaned-up static snapshot of https://www.triangul8.ai (private preview only)",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-snapshot.mjs",
+    "verify": "node scripts/verify.mjs",
+    "serve": "npx --yes serve public -l 4173"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "css-tree": "^3.1.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Triangul8</title>
+    <link>https://www.triangul8.ai</link>
+    <description>Latest posts from Triangul8</description>
+    <language>en</language>
+    <atom:link href="https://www.triangul8.ai/feed.xml" rel="self" type="application/rss+xml" />
+
+  </channel>
+</rss>

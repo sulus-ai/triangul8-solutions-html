@@ -1,0 +1,41 @@
+# Cloudflare Pages redirects for legacy Triangul8 paths
+# Vercel equivalent: vercel.json redirects array with permanent:true
+# (also see public/vercel.json)
+/about-company  /about/our-story  301
+/about-jesse-farley  /about/jesse-farley  301
+/blog  /resources-blog  301
+/blog/behavioral-segmentation-vs-demographic-segmentation  /resources-blog-behavioral-segmentation-vs-demographic-segmentation  301
+/blog/content-bloat-is-a-visibility-problem  /resources-blog-content-bloat-is-a-visibility-problem  301
+/blog/how-many-personas-should-you-have  /resources-blog-how-many-personas-should-you-have  301
+/content-solutions  /solutions  301
+/content-solutions/email-marketing  /solutions/email  301
+/content-solutions/marketing-automation  /solutions/marketing-automation  301
+/content-solutions/paid-media  /solutions/paid-media  301
+/content-solutions/persona-engine  /solutions/persona-engine  301
+/content-solutions/seo-aeo-geo  /solutions/aeo-seo  301
+/content-solutions/social-media  /solutions/social  301
+/content-solutions/website-content  /solutions/on-page-content  301
+/industries-agencies  /industries/agencies  301
+/industries-b2b  /industries/b2b  301
+/industries-ecommerce  /industries/ecommerce  301
+/industries-enterprise  /industries/enterprise  301
+/industries-manufacturer-dtc  /industries/manufacturer-dtc  301
+/integrations-amazon-seller-central  /integrations/amazon-seller-central  301
+/integrations-google-ads  /integrations/google-ads  301
+/integrations-google-search-console  /integrations/google-search-console  301
+/integrations-klaviyo  /integrations/klaviyo  301
+/integrations-meta-ads  /integrations/meta-ads  301
+/integrations-salesforce  /integrations/salesforce  301
+/integrations-shopify  /integrations/shopify  301
+/integrations-the-trade-desk  /integrations/the-trade-desk  301
+/integrations-tiktok-shop  /integrations/tiktok-shop  301
+/persona-driven-content-automation-platform  /platform  301
+/pricing-core  /pricing/core  301
+/pricing-enterprise  /pricing/enterprise  301
+/pricing-growth  /pricing/growth  301
+/pricing-scale  /pricing/scale  301
+/solutions-email  /solutions/email  301
+/solutions-marketing-automation  /solutions/marketing-automation  301
+/solutions-on-page-content  /solutions/on-page-content  301
+/solutions-paid-media  /solutions/paid-media  301
+/solutions-social  /solutions/social  301

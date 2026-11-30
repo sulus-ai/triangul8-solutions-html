@@ -1,0 +1,690 @@
+{
+  "generatedAt": "2026-11-30T18:42:16.136Z",
+  "origin": "https://www.triangul8.ai",
+  "pageCount": 63,
+  "redirectCount": 38,
+  "css": {
+    "site": {
+      "href": "/assets/site.4c7c669568.css",
+      "bytes": 75909
+    },
+    "brand": {
+      "href": "/assets/brand.bcbbac6469.css",
+      "bytes": 226661
+    }
+  },
+  "fontPreloads": [
+    "/_fonts/7046639103c8.woff2",
+    "/_fonts/680c9820f881.woff2",
+    "/_fonts/6ab57b19c69b.woff2",
+    "/_fonts/58ee1998cb8c.woff2"
+  ],
+  "favicon": {
+    "source": "/media/triangul8-mark-triangle-b7d39f82092c6416-3448d7060a7ff226.webp",
+    "note": "Derived from live triangul8-mark-triangle media asset (not a placeholder)."
+  },
+  "fontPrune": {
+    "keptLabels": [
+      "latin-ext",
+      "latin"
+    ],
+    "droppedCount": 45
+  },
+  "propertyRules": "All 65 @property rules are referenced in platform CSS; none removed.",
+  "pages": [
+    {
+      "path": "/",
+      "beforeHeadBytes": 85583,
+      "afterHeadBytes": 8212,
+      "beforeHtmlBytes": 455264,
+      "afterHtmlBytes": 117371
+    },
+    {
+      "path": "/about",
+      "beforeHeadBytes": 85828,
+      "afterHeadBytes": 3694,
+      "beforeHtmlBytes": 389282,
+      "afterHtmlBytes": 52801
+    },
+    {
+      "path": "/about/jesse-farley",
+      "beforeHeadBytes": 85613,
+      "afterHeadBytes": 3711,
+      "beforeHtmlBytes": 405927,
+      "afterHtmlBytes": 69683
+    },
+    {
+      "path": "/about/our-story",
+      "beforeHeadBytes": 85816,
+      "afterHeadBytes": 3805,
+      "beforeHtmlBytes": 391789,
+      "afterHtmlBytes": 55221
+    },
+    {
+      "path": "/cookie-policy",
+      "beforeHeadBytes": 85524,
+      "afterHeadBytes": 3513,
+      "beforeHtmlBytes": 387574,
+      "afterHtmlBytes": 48945
+    },
+    {
+      "path": "/demo",
+      "beforeHeadBytes": 85722,
+      "afterHeadBytes": 3583,
+      "beforeHtmlBytes": 387496,
+      "afterHtmlBytes": 50917
+    },
+    {
+      "path": "/industries",
+      "beforeHeadBytes": 85849,
+      "afterHeadBytes": 5512,
+      "beforeHtmlBytes": 405216,
+      "afterHtmlBytes": 68345
+    },
+    {
+      "path": "/industries/agencies",
+      "beforeHeadBytes": 86074,
+      "afterHeadBytes": 10119,
+      "beforeHtmlBytes": 467917,
+      "afterHtmlBytes": 129708
+    },
+    {
+      "path": "/industries/b2b",
+      "beforeHeadBytes": 85985,
+      "afterHeadBytes": 5522,
+      "beforeHtmlBytes": 404231,
+      "afterHtmlBytes": 67216
+    },
+    {
+      "path": "/industries/ecommerce",
+      "beforeHeadBytes": 85964,
+      "afterHeadBytes": 10654,
+      "beforeHtmlBytes": 468823,
+      "afterHtmlBytes": 130960
+    },
+    {
+      "path": "/industries/ecommerce/email-marketing",
+      "beforeHeadBytes": 86244,
+      "afterHeadBytes": 6328,
+      "beforeHtmlBytes": 398296,
+      "afterHtmlBytes": 61268
+    },
+    {
+      "path": "/industries/ecommerce/marketplaces",
+      "beforeHeadBytes": 86205,
+      "afterHeadBytes": 6181,
+      "beforeHtmlBytes": 398186,
+      "afterHtmlBytes": 61179
+    },
+    {
+      "path": "/industries/ecommerce/paid-search-and-social",
+      "beforeHeadBytes": 86266,
+      "afterHeadBytes": 6145,
+      "beforeHtmlBytes": 397859,
+      "afterHtmlBytes": 60849
+    },
+    {
+      "path": "/industries/ecommerce/product-and-category-pages",
+      "beforeHeadBytes": 86294,
+      "afterHeadBytes": 6541,
+      "beforeHtmlBytes": 399042,
+      "afterHtmlBytes": 62029
+    },
+    {
+      "path": "/industries/ecommerce/seo-geo",
+      "beforeHeadBytes": 86170,
+      "afterHeadBytes": 6752,
+      "beforeHtmlBytes": 399310,
+      "afterHtmlBytes": 62288
+    },
+    {
+      "path": "/industries/enterprise",
+      "beforeHeadBytes": 85998,
+      "afterHeadBytes": 5515,
+      "beforeHtmlBytes": 423381,
+      "afterHtmlBytes": 82665
+    },
+    {
+      "path": "/industries/manufacturer-dtc",
+      "beforeHeadBytes": 86076,
+      "afterHeadBytes": 5657,
+      "beforeHtmlBytes": 405264,
+      "afterHtmlBytes": 68285
+    },
+    {
+      "path": "/integrations",
+      "beforeHeadBytes": 85733,
+      "afterHeadBytes": 5229,
+      "beforeHtmlBytes": 409955,
+      "afterHtmlBytes": 73070
+    },
+    {
+      "path": "/integrations/amazon-seller-central",
+      "beforeHeadBytes": 85954,
+      "afterHeadBytes": 4055,
+      "beforeHtmlBytes": 391251,
+      "afterHtmlBytes": 54770
+    },
+    {
+      "path": "/integrations/google-ads",
+      "beforeHeadBytes": 86003,
+      "afterHeadBytes": 4049,
+      "beforeHtmlBytes": 391166,
+      "afterHtmlBytes": 54652
+    },
+    {
+      "path": "/integrations/google-search-console",
+      "beforeHeadBytes": 85954,
+      "afterHeadBytes": 4055,
+      "beforeHtmlBytes": 391317,
+      "afterHtmlBytes": 54836
+    },
+    {
+      "path": "/integrations/klaviyo",
+      "beforeHeadBytes": 86009,
+      "afterHeadBytes": 4040,
+      "beforeHtmlBytes": 391201,
+      "afterHtmlBytes": 54678
+    },
+    {
+      "path": "/integrations/meta-ads",
+      "beforeHeadBytes": 86007,
+      "afterHeadBytes": 4043,
+      "beforeHtmlBytes": 391043,
+      "afterHtmlBytes": 54523
+    },
+    {
+      "path": "/integrations/salesforce",
+      "beforeHeadBytes": 86012,
+      "afterHeadBytes": 4058,
+      "beforeHtmlBytes": 391746,
+      "afterHtmlBytes": 55232
+    },
+    {
+      "path": "/integrations/shopify",
+      "beforeHeadBytes": 85973,
+      "afterHeadBytes": 4004,
+      "beforeHtmlBytes": 391421,
+      "afterHtmlBytes": 54898
+    },
+    {
+      "path": "/integrations/the-trade-desk",
+      "beforeHeadBytes": 85668,
+      "afterHeadBytes": 3184,
+      "beforeHtmlBytes": 129129,
+      "afterHtmlBytes": 14994
+    },
+    {
+      "path": "/integrations/tiktok-shop",
+      "beforeHeadBytes": 85667,
+      "afterHeadBytes": 3183,
+      "beforeHtmlBytes": 129128,
+      "afterHtmlBytes": 14993
+    },
+    {
+      "path": "/platform",
+      "beforeHeadBytes": 85786,
+      "afterHeadBytes": 9039,
+      "beforeHtmlBytes": 427497,
+      "afterHtmlBytes": 90657
+    },
+    {
+      "path": "/pricing",
+      "beforeHeadBytes": 85743,
+      "afterHeadBytes": 7302,
+      "beforeHtmlBytes": 412919,
+      "afterHtmlBytes": 75678
+    },
+    {
+      "path": "/pricing/core",
+      "beforeHeadBytes": 86238,
+      "afterHeadBytes": 4248,
+      "beforeHtmlBytes": 402697,
+      "afterHtmlBytes": 64175
+    },
+    {
+      "path": "/pricing/enterprise",
+      "beforeHeadBytes": 86322,
+      "afterHeadBytes": 4362,
+      "beforeHtmlBytes": 402863,
+      "afterHtmlBytes": 64359
+    },
+    {
+      "path": "/pricing/growth",
+      "beforeHeadBytes": 86264,
+      "afterHeadBytes": 4284,
+      "beforeHtmlBytes": 402890,
+      "afterHtmlBytes": 64374
+    },
+    {
+      "path": "/pricing/scale",
+      "beforeHeadBytes": 86199,
+      "afterHeadBytes": 4214,
+      "beforeHtmlBytes": 402616,
+      "afterHtmlBytes": 64097
+    },
+    {
+      "path": "/privacy-policy",
+      "beforeHeadBytes": 85588,
+      "afterHeadBytes": 3287,
+      "beforeHtmlBytes": 395846,
+      "afterHtmlBytes": 56500
+    },
+    {
+      "path": "/resources",
+      "beforeHeadBytes": 85772,
+      "afterHeadBytes": 3658,
+      "beforeHtmlBytes": 391718,
+      "afterHtmlBytes": 55342
+    },
+    {
+      "path": "/resources-blog",
+      "beforeHeadBytes": 85783,
+      "afterHeadBytes": 3781,
+      "beforeHtmlBytes": 408739,
+      "afterHtmlBytes": 73331
+    },
+    {
+      "path": "/resources-blog-ai-content-and-search-rankings",
+      "beforeHeadBytes": 86054,
+      "afterHeadBytes": 5002,
+      "beforeHtmlBytes": 391201,
+      "afterHtmlBytes": 54824
+    },
+    {
+      "path": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "beforeHeadBytes": 86201,
+      "afterHeadBytes": 5272,
+      "beforeHtmlBytes": 391761,
+      "afterHtmlBytes": 55479
+    },
+    {
+      "path": "/resources-blog-content-bloat-is-a-visibility-problem",
+      "beforeHeadBytes": 86013,
+      "afterHeadBytes": 4985,
+      "beforeHtmlBytes": 394815,
+      "afterHtmlBytes": 58603
+    },
+    {
+      "path": "/resources-blog-content-governance-at-scale",
+      "beforeHeadBytes": 86033,
+      "afterHeadBytes": 4959,
+      "beforeHtmlBytes": 391243,
+      "afterHtmlBytes": 54863
+    },
+    {
+      "path": "/resources-blog-cosmetic-kpis-vs-revenue",
+      "beforeHeadBytes": 85814,
+      "afterHeadBytes": 4704,
+      "beforeHtmlBytes": 392210,
+      "afterHtmlBytes": 55837
+    },
+    {
+      "path": "/resources-blog-first-party-data-strategy-for-retail",
+      "beforeHeadBytes": 86096,
+      "afterHeadBytes": 5089,
+      "beforeHtmlBytes": 391730,
+      "afterHtmlBytes": 55377
+    },
+    {
+      "path": "/resources-blog-how-many-personas-should-you-have",
+      "beforeHeadBytes": 86066,
+      "afterHeadBytes": 5041,
+      "beforeHtmlBytes": 391262,
+      "afterHtmlBytes": 54926
+    },
+    {
+      "path": "/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "beforeHeadBytes": 86166,
+      "afterHeadBytes": 5225,
+      "beforeHtmlBytes": 392823,
+      "afterHtmlBytes": 56523
+    },
+    {
+      "path": "/resources-blog-marketing-tech-stack-consolidation",
+      "beforeHeadBytes": 86082,
+      "afterHeadBytes": 5043,
+      "beforeHtmlBytes": 391496,
+      "afterHtmlBytes": 55137
+    },
+    {
+      "path": "/resources-blog-product-page-seo-at-catalog-scale",
+      "beforeHeadBytes": 86066,
+      "afterHeadBytes": 5039,
+      "beforeHtmlBytes": 392084,
+      "afterHtmlBytes": 55734
+    },
+    {
+      "path": "/resources-blog-stop-chasing-the-shiny-lure",
+      "beforeHeadBytes": 85853,
+      "afterHeadBytes": 4761,
+      "beforeHtmlBytes": 392111,
+      "afterHtmlBytes": 55739
+    },
+    {
+      "path": "/resources-blog-the-case-for-real-data-personas",
+      "beforeHeadBytes": 85917,
+      "afterHeadBytes": 4854,
+      "beforeHtmlBytes": 393054,
+      "afterHtmlBytes": 56730
+    },
+    {
+      "path": "/resources-blog-the-nine-tools-problem",
+      "beforeHeadBytes": 85773,
+      "afterHeadBytes": 4657,
+      "beforeHtmlBytes": 392824,
+      "afterHtmlBytes": 56469
+    },
+    {
+      "path": "/resources-blog-what-is-generative-engine-optimization",
+      "beforeHeadBytes": 86092,
+      "afterHeadBytes": 5107,
+      "beforeHtmlBytes": 391865,
+      "afterHtmlBytes": 55512
+    },
+    {
+      "path": "/resources-blog-why-your-content-isnt-converting",
+      "beforeHeadBytes": 86076,
+      "afterHeadBytes": 5025,
+      "beforeHtmlBytes": 391158,
+      "afterHtmlBytes": 54780
+    },
+    {
+      "path": "/security",
+      "beforeHeadBytes": 85774,
+      "afterHeadBytes": 3655,
+      "beforeHtmlBytes": 386128,
+      "afterHtmlBytes": 49749
+    },
+    {
+      "path": "/solutions",
+      "beforeHeadBytes": 85811,
+      "afterHeadBytes": 3697,
+      "beforeHtmlBytes": 404484,
+      "afterHtmlBytes": 68219
+    },
+    {
+      "path": "/solutions-aeo-seo",
+      "beforeHeadBytes": 85864,
+      "afterHeadBytes": 6763,
+      "beforeHtmlBytes": 407996,
+      "afterHtmlBytes": 71235
+    },
+    {
+      "path": "/solutions-persona-engine",
+      "beforeHeadBytes": 85898,
+      "afterHeadBytes": 3946,
+      "beforeHtmlBytes": 445493,
+      "afterHtmlBytes": 109349
+    },
+    {
+      "path": "/solutions/aeo-seo",
+      "beforeHeadBytes": 85961,
+      "afterHeadBytes": 6860,
+      "beforeHtmlBytes": 408035,
+      "afterHtmlBytes": 71274
+    },
+    {
+      "path": "/solutions/email",
+      "beforeHeadBytes": 85878,
+      "afterHeadBytes": 6102,
+      "beforeHtmlBytes": 404570,
+      "afterHtmlBytes": 67801
+    },
+    {
+      "path": "/solutions/marketing-automation",
+      "beforeHeadBytes": 86016,
+      "afterHeadBytes": 6172,
+      "beforeHtmlBytes": 405155,
+      "afterHtmlBytes": 68449
+    },
+    {
+      "path": "/solutions/on-page-content",
+      "beforeHeadBytes": 85876,
+      "afterHeadBytes": 6141,
+      "beforeHtmlBytes": 405510,
+      "afterHtmlBytes": 68771
+    },
+    {
+      "path": "/solutions/paid-media",
+      "beforeHeadBytes": 85955,
+      "afterHeadBytes": 5982,
+      "beforeHtmlBytes": 403177,
+      "afterHtmlBytes": 66425
+    },
+    {
+      "path": "/solutions/persona-engine",
+      "beforeHeadBytes": 85995,
+      "afterHeadBytes": 4043,
+      "beforeHtmlBytes": 445560,
+      "afterHtmlBytes": 109416
+    },
+    {
+      "path": "/solutions/social",
+      "beforeHeadBytes": 85954,
+      "afterHeadBytes": 5954,
+      "beforeHtmlBytes": 402932,
+      "afterHtmlBytes": 66188
+    },
+    {
+      "path": "/terms-of-service",
+      "beforeHeadBytes": 85572,
+      "afterHeadBytes": 3570,
+      "beforeHtmlBytes": 387649,
+      "afterHtmlBytes": 49029
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/about-company",
+      "to": "/about/our-story",
+      "status": 301
+    },
+    {
+      "from": "/about-jesse-farley",
+      "to": "/about/jesse-farley",
+      "status": 301
+    },
+    {
+      "from": "/blog",
+      "to": "/resources-blog",
+      "status": 301
+    },
+    {
+      "from": "/blog/behavioral-segmentation-vs-demographic-segmentation",
+      "to": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "status": 301
+    },
+    {
+      "from": "/blog/content-bloat-is-a-visibility-problem",
+      "to": "/resources-blog-content-bloat-is-a-visibility-problem",
+      "status": 301
+    },
+    {
+      "from": "/blog/how-many-personas-should-you-have",
+      "to": "/resources-blog-how-many-personas-should-you-have",
+      "status": 301
+    },
+    {
+      "from": "/content-solutions",
+      "to": "/solutions",
+      "status": 301
+    },
+    {
+      "from": "/content-solutions/email-marketing",
+      "to": "/solutions/email",
+      "status": 301
+    },
+    {
+      "from": "/content-solutions/marketing-automation",
+      "to": "/solutions/marketing-automation",
+      "status": 301
+    },
+    {
+      "from": "/content-solutions/paid-media",
+      "to": "/solutions/paid-media",
+      "status": 301
+    },
+    {
+      "from": "/content-solutions/persona-engine",
+      "to": "/solutions/persona-engine",
+      "status": 301
+    },
+    {
+      "from": "/content-solutions/seo-aeo-geo",
+      "to": "/solutions/aeo-seo",
+      "status": 301
+    },
+    {
+      "from": "/content-solutions/social-media",
+      "to": "/solutions/social",
+      "status": 301
+    },
+    {
+      "from": "/content-solutions/website-content",
+      "to": "/solutions/on-page-content",
+      "status": 301
+    },
+    {
+      "from": "/industries-agencies",
+      "to": "/industries/agencies",
+      "status": 301
+    },
+    {
+      "from": "/industries-b2b",
+      "to": "/industries/b2b",
+      "status": 301
+    },
+    {
+      "from": "/industries-ecommerce",
+      "to": "/industries/ecommerce",
+      "status": 301
+    },
+    {
+      "from": "/industries-enterprise",
+      "to": "/industries/enterprise",
+      "status": 301
+    },
+    {
+      "from": "/industries-manufacturer-dtc",
+      "to": "/industries/manufacturer-dtc",
+      "status": 301
+    },
+    {
+      "from": "/integrations-amazon-seller-central",
+      "to": "/integrations/amazon-seller-central",
+      "status": 301
+    },
+    {
+      "from": "/integrations-google-ads",
+      "to": "/integrations/google-ads",
+      "status": 301
+    },
+    {
+      "from": "/integrations-google-search-console",
+      "to": "/integrations/google-search-console",
+      "status": 301
+    },
+    {
+      "from": "/integrations-klaviyo",
+      "to": "/integrations/klaviyo",
+      "status": 301
+    },
+    {
+      "from": "/integrations-meta-ads",
+      "to": "/integrations/meta-ads",
+      "status": 301
+    },
+    {
+      "from": "/integrations-salesforce",
+      "to": "/integrations/salesforce",
+      "status": 301
+    },
+    {
+      "from": "/integrations-shopify",
+      "to": "/integrations/shopify",
+      "status": 301
+    },
+    {
+      "from": "/integrations-the-trade-desk",
+      "to": "/integrations/the-trade-desk",
+      "status": 301
+    },
+    {
+      "from": "/integrations-tiktok-shop",
+      "to": "/integrations/tiktok-shop",
+      "status": 301
+    },
+    {
+      "from": "/persona-driven-content-automation-platform",
+      "to": "/platform",
+      "status": 301
+    },
+    {
+      "from": "/pricing-core",
+      "to": "/pricing/core",
+      "status": 301
+    },
+    {
+      "from": "/pricing-enterprise",
+      "to": "/pricing/enterprise",
+      "status": 301
+    },
+    {
+      "from": "/pricing-growth",
+      "to": "/pricing/growth",
+      "status": 301
+    },
+    {
+      "from": "/pricing-scale",
+      "to": "/pricing/scale",
+      "status": 301
+    },
+    {
+      "from": "/solutions-email",
+      "to": "/solutions/email",
+      "status": 301
+    },
+    {
+      "from": "/solutions-marketing-automation",
+      "to": "/solutions/marketing-automation",
+      "status": 301
+    },
+    {
+      "from": "/solutions-on-page-content",
+      "to": "/solutions/on-page-content",
+      "status": 301
+    },
+    {
+      "from": "/solutions-paid-media",
+      "to": "/solutions/paid-media",
+      "status": 301
+    },
+    {
+      "from": "/solutions-social",
+      "to": "/solutions/social",
+      "status": 301
+    }
+  ],
+  "assetErrors": [],
+  "removed": [
+    "GTM (GTM-KJ499P4L)",
+    "GA4 (G-EEQWX2B5QG)",
+    "SulusPins widget.js",
+    "ws-head-scripts / ws-body-scripts templates",
+    "Platform tenantSlug runtime (template mover / analytics / A-B)",
+    "JS client redirect for /persona-driven-content-automation-platform",
+    "Inline head CSS (~81 KB) moved external",
+    "Non-latin @font-face subsets",
+    "robots index,follow (replaced with noindex,nofollow)"
+  ],
+  "preserved": [
+    "Titles, meta descriptions, OG/Twitter tags (values kept)",
+    "Visual CSS (platform + brand + pin patches)",
+    "Behavioral JS (nav, accordions/reveal, forms embed activator, animations, pin DOM fixes)",
+    "CRM form iframe endpoints (live crm.sulus.ai; never submitted by this tool)",
+    "Images and latin font files actually referenced",
+    "JSON-LD facts (email left as info@triangul8.com); URLs rewritten .com -> .ai",
+    "google-site-verification content value"
+  ]
+}

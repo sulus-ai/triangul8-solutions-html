@@ -1,0 +1,214 @@
+{
+  "redirects": [
+    {
+      "source": "/about-company",
+      "destination": "/about/our-story",
+      "permanent": true
+    },
+    {
+      "source": "/about-jesse-farley",
+      "destination": "/about/jesse-farley",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/resources-blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/behavioral-segmentation-vs-demographic-segmentation",
+      "destination": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "permanent": true
+    },
+    {
+      "source": "/blog/content-bloat-is-a-visibility-problem",
+      "destination": "/resources-blog-content-bloat-is-a-visibility-problem",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-many-personas-should-you-have",
+      "destination": "/resources-blog-how-many-personas-should-you-have",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions",
+      "destination": "/solutions",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions/email-marketing",
+      "destination": "/solutions/email",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions/marketing-automation",
+      "destination": "/solutions/marketing-automation",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions/paid-media",
+      "destination": "/solutions/paid-media",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions/persona-engine",
+      "destination": "/solutions/persona-engine",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions/seo-aeo-geo",
+      "destination": "/solutions/aeo-seo",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions/social-media",
+      "destination": "/solutions/social",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions/website-content",
+      "destination": "/solutions/on-page-content",
+      "permanent": true
+    },
+    {
+      "source": "/industries-agencies",
+      "destination": "/industries/agencies",
+      "permanent": true
+    },
+    {
+      "source": "/industries-b2b",
+      "destination": "/industries/b2b",
+      "permanent": true
+    },
+    {
+      "source": "/industries-ecommerce",
+      "destination": "/industries/ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/industries-enterprise",
+      "destination": "/industries/enterprise",
+      "permanent": true
+    },
+    {
+      "source": "/industries-manufacturer-dtc",
+      "destination": "/industries/manufacturer-dtc",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-amazon-seller-central",
+      "destination": "/integrations/amazon-seller-central",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-google-ads",
+      "destination": "/integrations/google-ads",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-google-search-console",
+      "destination": "/integrations/google-search-console",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-klaviyo",
+      "destination": "/integrations/klaviyo",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-meta-ads",
+      "destination": "/integrations/meta-ads",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-salesforce",
+      "destination": "/integrations/salesforce",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-shopify",
+      "destination": "/integrations/shopify",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-the-trade-desk",
+      "destination": "/integrations/the-trade-desk",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-tiktok-shop",
+      "destination": "/integrations/tiktok-shop",
+      "permanent": true
+    },
+    {
+      "source": "/persona-driven-content-automation-platform",
+      "destination": "/platform",
+      "permanent": true
+    },
+    {
+      "source": "/pricing-core",
+      "destination": "/pricing/core",
+      "permanent": true
+    },
+    {
+      "source": "/pricing-enterprise",
+      "destination": "/pricing/enterprise",
+      "permanent": true
+    },
+    {
+      "source": "/pricing-growth",
+      "destination": "/pricing/growth",
+      "permanent": true
+    },
+    {
+      "source": "/pricing-scale",
+      "destination": "/pricing/scale",
+      "permanent": true
+    },
+    {
+      "source": "/solutions-email",
+      "destination": "/solutions/email",
+      "permanent": true
+    },
+    {
+      "source": "/solutions-marketing-automation",
+      "destination": "/solutions/marketing-automation",
+      "permanent": true
+    },
+    {
+      "source": "/solutions-on-page-content",
+      "destination": "/solutions/on-page-content",
+      "permanent": true
+    },
+    {
+      "source": "/solutions-paid-media",
+      "destination": "/solutions/paid-media",
+      "permanent": true
+    },
+    {
+      "source": "/solutions-social",
+      "destination": "/solutions/social",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

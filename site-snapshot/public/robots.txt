@@ -1,0 +1,3 @@
+# Private preview snapshot of triangul8.ai - do not index
+User-agent: *
+Disallow: /

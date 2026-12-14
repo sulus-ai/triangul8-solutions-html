@@ -20,6 +20,8 @@ import { pipeline } from "node:stream/promises";
 import { Readable } from "node:stream";
 import * as cheerio from "cheerio";
 import sharp from "sharp";
+import { readFileSync } from "node:fs";
+import { renderHead } from "./head-contract.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
@@ -28,8 +30,6 @@ const CACHE = join(ROOT, ".cache");
 const SITEMAP = join(ROOT, "fixtures", "sitemap.xml");
 const ORIGIN = "https://www.triangul8.ai";
 const UA = "triangul8-site-snapshot/1.0 (+private-preview; read-only)";
-const VERIFICATION =
-  "XRKNC6mhKozAALRMZ7EAgXk_JNZLxb7WT52ZWQf8fbg";
 const MARK_PATH =
   "/media/triangul8-mark-triangle-b7d39f82092c6416-3448d7060a7ff226.webp";
 
@@ -170,6 +170,11 @@ function finalizeRedirects(redirects, pagePaths) {
   for (const r of out) uniq.set(r.from, r);
   return [...uniq.values()].sort((a, b) => a.from.localeCompare(b.from));
 }
+
+/** HTTP-verified 301s (2026-12-14). Fill gaps when the sitemap fixture is stale. */
+const LIVE_REDIRECT_FILE = JSON.parse(
+  readFileSync(join(ROOT, "redirects.live.json"), "utf8")
+);
 
 /** Extra live 301s linked from page HTML but absent from the sitemap. */
 const EXTRA_REDIRECTS = [
@@ -416,93 +421,32 @@ function buildCleanHead($, {
     image: metaContent($, 'meta[name="twitter:image"]'),
   };
 
-  const lines = [];
-  lines.push('<meta charset="utf-8">');
-  lines.push(
-    '<meta name="viewport" content="width=device-width, initial-scale=1">'
-  );
-  lines.push(`<title>${escapeHtml(title)}</title>`);
-  if (description) {
-    lines.push(
-      `<meta name="description" content="${escapeAttr(description)}">`
-    );
-  }
-  lines.push(`<link rel="canonical" href="${escapeAttr(canonical)}">`);
-  lines.push('<meta name="robots" content="noindex, nofollow">');
-  lines.push(
-    `<meta name="google-site-verification" content="${VERIFICATION}">`
-  );
-  lines.push(`<meta name="theme-color" content="${escapeAttr(themeColor)}">`);
-  lines.push('<link rel="icon" href="/favicon.ico" sizes="any">');
-  lines.push('<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">');
-  lines.push('<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">');
-  lines.push(
-    '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">'
-  );
+  const rssEl = $('link[rel="alternate"][type="application/rss+xml"]').first();
+  const rss = rssEl.length
+    ? {
+        href: rssEl.attr("href") || "/feed.xml",
+        title: rssEl.attr("title") || "Triangul8 Blog",
+      }
+    : null;
 
-  lines.push(`<meta property="og:type" content="${escapeAttr(og.type)}">`);
-  lines.push(`<meta property="og:url" content="${escapeAttr(og.url)}">`);
-  lines.push(`<meta property="og:title" content="${escapeAttr(og.title)}">`);
-  lines.push(
-    `<meta property="og:description" content="${escapeAttr(og.description)}">`
-  );
-  lines.push(
-    `<meta property="og:site_name" content="${escapeAttr(og.site_name)}">`
-  );
-  lines.push(`<meta property="og:locale" content="${escapeAttr(og.locale)}">`);
-  if (og.image) {
-    lines.push(`<meta property="og:image" content="${escapeAttr(absolutizeAi(og.image))}">`);
-  }
-
-  lines.push(`<meta name="twitter:card" content="${escapeAttr(tw.card)}">`);
-  lines.push(`<meta name="twitter:title" content="${escapeAttr(tw.title)}">`);
-  lines.push(
-    `<meta name="twitter:description" content="${escapeAttr(tw.description)}">`
-  );
-  if (tw.image) {
-    lines.push(
-      `<meta name="twitter:image" content="${escapeAttr(absolutizeAi(tw.image))}">`
-    );
-  }
-
-  lines.push(
-    `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
-  );
-
-  // RSS if present originally
-  const rss = $('link[rel="alternate"][type="application/rss+xml"]').first();
-  if (rss.length) {
-    const href = rss.attr("href") || "/feed.xml";
-    const t = rss.attr("title") || "Triangul8 Blog";
-    lines.push(
-      `<link rel="alternate" type="application/rss+xml" title="${escapeAttr(t)}" href="${escapeAttr(href)}">`
-    );
-  }
-
-  for (const href of fontPreloads) {
-    lines.push(
-      `<link rel="preload" as="font" type="font/woff2" href="${escapeAttr(href)}" crossorigin>`
-    );
-  }
-
-  for (const href of cssHrefs) {
-    lines.push(`<link rel="stylesheet" href="${escapeAttr(href)}">`);
-  }
-
-  return lines.join("\n  ");
-}
-
-function escapeHtml(s) {
-  return String(s)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;");
-}
-function escapeAttr(s) {
-  return String(s)
-    .replace(/&/g, "&amp;")
-    .replace(/"/g, "&quot;")
-    .replace(/</g, "&lt;");
+  return renderHead({
+    title,
+    description,
+    canonical,
+    themeColor,
+    fontPreloads,
+    cssHrefs,
+    og: {
+      ...og,
+      image: og.image ? absolutizeAi(og.image) : "",
+    },
+    twitter: {
+      ...tw,
+      image: tw.image ? absolutizeAi(tw.image) : "",
+    },
+    jsonLd,
+    rss,
+  });
 }
 
 function shouldDropScript(src, code) {
@@ -814,9 +758,15 @@ async function main() {
   console.log(`Pages (200): ${pages.length}; Redirects: ${redirects.length}`);
 
   const pagePaths = pages.map((p) => p.path);
+  const seenFrom = new Set(redirects.map((r) => r.from));
   const mergedRedirects = [
     ...redirects,
     ...EXTRA_REDIRECTS.map(([from, to]) => ({ from, to, status: 301 })),
+    ...LIVE_REDIRECT_FILE.filter((r) => !seenFrom.has(r.from)).map((r) => ({
+      from: r.from,
+      to: r.to,
+      status: 301,
+    })),
   ];
   const finalRedirects = finalizeRedirects(mergedRedirects, pagePaths);
   const redirectMap = new Map(finalRedirects.map((r) => [r.from, r.to]));
@@ -1055,6 +1005,9 @@ Disallow: /
     join(PUBLIC, "snapshot-manifest.json"),
     JSON.stringify(manifest, null, 2) + "\n"
   );
+
+  const { applyHeadContract } = await import("./apply-head-contract.mjs");
+  await applyHeadContract();
 
   console.log("Done.");
   console.log(

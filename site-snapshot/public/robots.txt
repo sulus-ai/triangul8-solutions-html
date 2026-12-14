@@ -1,3 +1,5 @@
-# Private preview snapshot of triangul8.ai - do not index
+# Preview snapshot of triangul8.ai. Do not index.
+# Production robots live in site-snapshot/production/robots.txt and are not served.
 User-agent: *
 Disallow: /
+

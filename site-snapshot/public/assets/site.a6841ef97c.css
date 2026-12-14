@@ -364,4 +364,155 @@
     clip-path:inset(0 0 2px 0)!important;
     margin-bottom:-2px!important;
   }
-  
+
+/* t8-review-additions:start */
+/* page-rules:start */
+#about-page{padding:0!important;margin:0!important}
+#about-page .uk-container, #about-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#about-jesse-farley-page{padding:0!important;margin:0!important}
+#about-jesse-farley-page .uk-container, #about-jesse-farley-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#about-company-page{padding:0!important;margin:0!important}
+#about-company-page .uk-container, #about-company-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#cookie-policy-page{padding:0!important;margin:0!important}
+#cookie-policy-page .uk-container, #cookie-policy-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#demo-page{padding:0!important;margin:0!important}
+#demo-page .uk-container, #demo-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#home-page{padding:0!important;margin:0!important}
+#home-page .uk-container, #home-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-agencies-page{padding:0!important;margin:0!important}
+#industries-agencies-page .uk-container, #industries-agencies-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-b2b-page{padding:0!important;margin:0!important}
+#industries-b2b-page .uk-container, #industries-b2b-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-ecommerce-email-page{padding:0!important;margin:0!important}
+#industries-ecommerce-email-page .uk-container, #industries-ecommerce-email-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-ecommerce-page{padding:0!important;margin:0!important}
+#industries-ecommerce-page .uk-container, #industries-ecommerce-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-ecommerce-marketplaces-page{padding:0!important;margin:0!important}
+#industries-ecommerce-marketplaces-page .uk-container, #industries-ecommerce-marketplaces-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-ecommerce-paid-social-page{padding:0!important;margin:0!important}
+#industries-ecommerce-paid-social-page .uk-container, #industries-ecommerce-paid-social-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-pdp-category-content-page{padding:0!important;margin:0!important}
+#industries-pdp-category-content-page .uk-container, #industries-pdp-category-content-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-ecommerce-seo-geo-page{padding:0!important;margin:0!important}
+#industries-ecommerce-seo-geo-page .uk-container, #industries-ecommerce-seo-geo-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-enterprise-page{padding:0!important;margin:0!important}
+#industries-enterprise-page .uk-container, #industries-enterprise-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-page{padding:0!important;margin:0!important}
+#industries-page .uk-container, #industries-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#industries-manufacturer-dtc-page{padding:0!important;margin:0!important}
+#industries-manufacturer-dtc-page .uk-container, #industries-manufacturer-dtc-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#integrations-amazon-seller-central-page{padding:0!important;margin:0!important}
+#integrations-amazon-seller-central-page .uk-container, #integrations-amazon-seller-central-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#integrations-google-ads-page{padding:0!important;margin:0!important}
+#integrations-google-ads-page .uk-container, #integrations-google-ads-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#integrations-google-search-console-page{padding:0!important;margin:0!important}
+#integrations-google-search-console-page .uk-container, #integrations-google-search-console-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#integrations-page{padding:0!important;margin:0!important}
+#integrations-page .uk-container, #integrations-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#integrations-klaviyo-page{padding:0!important;margin:0!important}
+#integrations-klaviyo-page .uk-container, #integrations-klaviyo-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#integrations-meta-ads-page{padding:0!important;margin:0!important}
+#integrations-meta-ads-page .uk-container, #integrations-meta-ads-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#integrations-salesforce-page{padding:0!important;margin:0!important}
+#integrations-salesforce-page .uk-container, #integrations-salesforce-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#integrations-shopify-page{padding:0!important;margin:0!important}
+#integrations-shopify-page .uk-container, #integrations-shopify-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+.tpl-ft-link:hover { color: var(--app-color-primary) !important; }
+  .tpl-ft-social:hover { background: rgba(255,255,255,0.15) !important; }
+#platform-page{padding:0!important;margin:0!important}
+#platform-page .uk-container, #platform-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#preview-pricing-core-page{padding:0!important;margin:0!important}
+#preview-pricing-core-page .uk-container, #preview-pricing-core-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#preview-pricing-enterprise-page{padding:0!important;margin:0!important}
+#preview-pricing-enterprise-page .uk-container, #preview-pricing-enterprise-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#preview-pricing-growth-page{padding:0!important;margin:0!important}
+#preview-pricing-growth-page .uk-container, #preview-pricing-growth-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#pricing-page{padding:0!important;margin:0!important}
+#pricing-page .uk-container, #pricing-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#preview-pricing-scale-page{padding:0!important;margin:0!important}
+#preview-pricing-scale-page .uk-container, #preview-pricing-scale-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#preview-privacy-policy-page{padding:0!important;margin:0!important}
+#preview-privacy-policy-page .uk-container, #preview-privacy-policy-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-page{padding:0!important;margin:0!important}
+#resources-page .uk-container, #resources-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-page{padding:0!important;margin:0!important}
+#resources-blog-page .uk-container, #resources-blog-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-ai-content-and-search-rankings-page{padding:0!important;margin:0!important}
+#resources-blog-ai-content-and-search-rankings-page .uk-container, #resources-blog-ai-content-and-search-rankings-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-behavioral-segmentation-vs-demographic-segmentation-page{padding:0!important;margin:0!important}
+#resources-blog-behavioral-segmentation-vs-demographic-segmentation-page .uk-container, #resources-blog-behavioral-segmentation-vs-demographic-segmentation-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-content-bloat-is-a-visibility-problem-page{padding:0!important;margin:0!important}
+#resources-blog-content-bloat-is-a-visibility-problem-page .uk-container, #resources-blog-content-bloat-is-a-visibility-problem-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-content-governance-at-scale-page{padding:0!important;margin:0!important}
+#resources-blog-content-governance-at-scale-page .uk-container, #resources-blog-content-governance-at-scale-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-cosmetic-kpis-vs-revenue-page{padding:0!important;margin:0!important}
+#resources-blog-cosmetic-kpis-vs-revenue-page .uk-container, #resources-blog-cosmetic-kpis-vs-revenue-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-first-party-data-strategy-for-retail-page{padding:0!important;margin:0!important}
+#resources-blog-first-party-data-strategy-for-retail-page .uk-container, #resources-blog-first-party-data-strategy-for-retail-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-how-many-personas-should-you-have-page{padding:0!important;margin:0!important}
+#resources-blog-how-many-personas-should-you-have-page .uk-container, #resources-blog-how-many-personas-should-you-have-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-how-to-build-buyer-personas-from-customer-data-page{padding:0!important;margin:0!important}
+#resources-blog-how-to-build-buyer-personas-from-customer-data-page .uk-container, #resources-blog-how-to-build-buyer-personas-from-customer-data-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-marketing-tech-stack-consolidation-page{padding:0!important;margin:0!important}
+#resources-blog-marketing-tech-stack-consolidation-page .uk-container, #resources-blog-marketing-tech-stack-consolidation-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-product-page-seo-at-catalog-scale-page{padding:0!important;margin:0!important}
+#resources-blog-product-page-seo-at-catalog-scale-page .uk-container, #resources-blog-product-page-seo-at-catalog-scale-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-stop-chasing-the-shiny-lure-page{padding:0!important;margin:0!important}
+#resources-blog-stop-chasing-the-shiny-lure-page .uk-container, #resources-blog-stop-chasing-the-shiny-lure-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-the-case-for-real-data-personas-page{padding:0!important;margin:0!important}
+#resources-blog-the-case-for-real-data-personas-page .uk-container, #resources-blog-the-case-for-real-data-personas-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-the-nine-tools-problem-page{padding:0!important;margin:0!important}
+#resources-blog-the-nine-tools-problem-page .uk-container, #resources-blog-the-nine-tools-problem-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-what-is-generative-engine-optimization-page{padding:0!important;margin:0!important}
+#resources-blog-what-is-generative-engine-optimization-page .uk-container, #resources-blog-what-is-generative-engine-optimization-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#resources-blog-why-your-content-isnt-converting-page{padding:0!important;margin:0!important}
+#resources-blog-why-your-content-isnt-converting-page .uk-container, #resources-blog-why-your-content-isnt-converting-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#security-page{padding:0!important;margin:0!important}
+#security-page .uk-container, #security-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#solutions-aeo-seo-page{padding:0!important;margin:0!important}
+#solutions-aeo-seo-page .uk-container, #solutions-aeo-seo-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#solutions-email-page{padding:0!important;margin:0!important}
+#solutions-email-page .uk-container, #solutions-email-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#solutions-page{padding:0!important;margin:0!important}
+#solutions-page .uk-container, #solutions-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#solutions-marketing-automation-page{padding:0!important;margin:0!important}
+#solutions-marketing-automation-page .uk-container, #solutions-marketing-automation-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#solutions-on-page-content-page{padding:0!important;margin:0!important}
+#solutions-on-page-content-page .uk-container, #solutions-on-page-content-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#solutions-paid-media-page{padding:0!important;margin:0!important}
+#solutions-paid-media-page .uk-container, #solutions-paid-media-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#solutions-persona-engine-page{padding:0!important;margin:0!important}
+#solutions-persona-engine-page .uk-container, #solutions-persona-engine-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#solutions-social-page{padding:0!important;margin:0!important}
+#solutions-social-page .uk-container, #solutions-social-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+#terms-of-service-page{padding:0!important;margin:0!important}
+#terms-of-service-page .uk-container, #terms-of-service-page [class*=container]{max-width:none!important;padding:0!important;width:100%!important}
+/* page-rules:end */
+
+/* Keyboard focus. Resting colors and layout are unchanged. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+.nav-mega-trigger:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid #0674FB !important;
+  outline-offset: 2px !important;
+}
+#main:focus-visible {
+  outline: 2px solid #0674FB !important;
+  outline-offset: 2px !important;
+}
+main > h1.t8-page-title {
+  font-size: 2.25rem;
+  line-height: 1.15;
+  font-weight: 700;
+  margin: 3rem auto 2rem;
+  max-width: 720px;
+  padding: 0 1.5rem;
+  color: #14161F;
+}
+
+/* t8-review-additions:end */

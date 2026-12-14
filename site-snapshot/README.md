@@ -57,27 +57,45 @@ Pick any static host. Examples:
 - If the project root is `public/` itself, move/copy `vercel.json` next to the HTML or point Vercel at the parent with `outputDirectory: public`.
 - Do **not** add the live custom domain.
 
+### GitHub Pages (no new account)
+
+Workflow: `.github/workflows/preview-pages.yml`. It publishes `site-snapshot/public` on this branch only, after rewriting root-relative URLs for `https://sulus-ai.github.io/triangul8-solutions-html/`.
+
+GitHub Pages ignores `_headers` and `_redirects`. Each page still has `<meta name="robots" content="noindex, nofollow">`. Do not attach a custom domain.
+
+The repository Pages source has to be GitHub Actions (Settings, Pages, Build and deployment). That is a repo setting this change does not flip by itself.
+
 ### Any other static host
 
-Serve `public/` as the web root. Replicate the 301 list from `_redirects` (or `vercel.json`) and send `X-Robots-Tag: noindex, nofollow` on all paths.
+Serve `public/` as the web root. Replicate the 301 list from `_redirects` (or `vercel.json`) and send `X-Robots-Tag: noindex, nofollow` on all paths. Content-Security-Policy is intentionally absent: CRM forms are iframes on `https://crm.sulus.ai`, and the pages use inline scripts and style attributes. See `GO-LIVE-PLAN.md`.
 
 ## Head contract (every page)
 
 Order in the raw HTML `<head>`:
 
-1. charset  
-2. viewport  
-3. title  
-4. meta description  
-5. canonical (`https://www.triangul8.ai...`)  
-6. robots `noindex, nofollow`  
-7. `google-site-verification` (server-rendered; content unchanged)  
-8. favicon / apple-touch-icon  
-9. OG / Twitter tags (values kept from live)  
-10. single JSON-LD `@graph` (URLs on `.ai`; email left as live value)  
-11. font preloads for above-the-fold fonts only  
-12. external stylesheets (`site.*.css`, `brand.*.css`)  
-13. optional tiny page-scoped inline CSS only when clearly justified  
+1. charset
+2. viewport
+3. title
+4. meta description (omitted when the live page had none)
+5. canonical (`https://www.triangul8.ai...`)
+6. robots `noindex, nofollow` (this branch does not turn indexing on)
+7. font preloads
+8. external stylesheets (`site.*.css`, `brand.*.css`)
+9. OG / Twitter
+10. single JSON-LD `@graph` (website URLs on `.ai`; email left as the live `info@triangul8.com` value)
+11. theme-color, favicon, RSS alternate
+
+No inline CSS in `<head>`. No `ws-head-scripts` templates. Page-scoped rules that used to be inline are in `site.*.css`.
+
+Google site verification, GTM `GTM-KJ499P4L`, and GA4 `G-EEQWX2B5QG` render only when `TRIANGUL8_PRODUCTION=1`. The published GTM container does not contain that GA4 id, so production emits both and they must not both be configured to send the same id. Indexing stays off unless `TRIANGUL8_ALLOW_INDEX=1` as well. Do not set that until Josh approves.
+
+```bash
+# preview (default): noindex, no GTM, no GA4, no verification meta
+node scripts/apply-head-contract.mjs
+
+# production cutover build (still noindex unless ALLOW_INDEX=1)
+TRIANGUL8_PRODUCTION=1 node scripts/apply-head-contract.mjs
+```
 
 ## Removed vs preserved
 

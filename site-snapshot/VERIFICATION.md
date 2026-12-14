@@ -2,6 +2,10 @@
 
 Private preview only. Live site was read with HTTP GETs; no forms submitted; nothing deployed.
 
+## 2026-12-14 review pass
+
+Later edits on this branch (see `GO-LIVE-PLAN.md`) changed the head contract: verification meta and analytics are off unless `TRIANGUL8_PRODUCTION=1`, inline head CSS moved into `site.*.css`, and `_redirects` lists 56 HTTP-checked legacy 301s plus an apex-to-www rule that does not apply until the domain is attached. The tables below describe the original snapshot build, not that later pass.
+
 ## Head size before vs after
 
 | Page | Live head (B) | Snapshot head (B) | Live HTML (B) | Snapshot HTML (B) | Verification meta in raw `<head>` |

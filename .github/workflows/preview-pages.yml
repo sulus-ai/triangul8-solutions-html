@@ -1,0 +1,49 @@
+# Public GitHub Pages preview of the noindex snapshot.
+# GitHub Pages ignores _headers and _redirects. noindex is in each page's meta robots.
+# Does not attach a custom domain and does not change DNS.
+#
+# Josh must set the repository Pages source before this can publish:
+#   Settings, Pages, Build and deployment, Source: GitHub Actions.
+# Do not add a custom domain.
+name: Preview site
+
+on:
+  push:
+    branches:
+      - cursor/triangul8-site-snapshot-20bf
+    paths:
+      - site-snapshot/public/**
+      - site-snapshot/scripts/pages-base-path.mjs
+      - .github/workflows/preview-pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: triangul8-preview-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build project-site paths
+        run: node site-snapshot/scripts/pages-base-path.mjs
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-snapshot/pages-dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

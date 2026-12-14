@@ -1,6 +1,28 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/:path+",
+      "permanent": true
+    },
+    {
       "source": "/about-company",
       "destination": "/about/our-story",
       "permanent": true
@@ -16,6 +38,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/ai-content-and-search-rankings",
+      "destination": "/resources-blog-ai-content-and-search-rankings",
+      "permanent": true
+    },
+    {
       "source": "/blog/behavioral-segmentation-vs-demographic-segmentation",
       "destination": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
       "permanent": true
@@ -26,13 +53,73 @@
       "permanent": true
     },
     {
+      "source": "/blog/content-governance-at-scale",
+      "destination": "/resources-blog-content-governance-at-scale",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cosmetic-kpis-vs-revenue",
+      "destination": "/resources-blog-cosmetic-kpis-vs-revenue",
+      "permanent": true
+    },
+    {
+      "source": "/blog/first-party-data-strategy-for-retail",
+      "destination": "/resources-blog-first-party-data-strategy-for-retail",
+      "permanent": true
+    },
+    {
       "source": "/blog/how-many-personas-should-you-have",
       "destination": "/resources-blog-how-many-personas-should-you-have",
       "permanent": true
     },
     {
+      "source": "/blog/how-to-build-buyer-personas-from-customer-data",
+      "destination": "/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "permanent": true
+    },
+    {
+      "source": "/blog/marketing-tech-stack-consolidation",
+      "destination": "/resources-blog-marketing-tech-stack-consolidation",
+      "permanent": true
+    },
+    {
+      "source": "/blog/product-page-seo-at-catalog-scale",
+      "destination": "/resources-blog-product-page-seo-at-catalog-scale",
+      "permanent": true
+    },
+    {
+      "source": "/blog/stop-chasing-the-shiny-lure",
+      "destination": "/resources-blog-stop-chasing-the-shiny-lure",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-case-for-real-data-personas",
+      "destination": "/resources-blog-the-case-for-real-data-personas",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-nine-tools-problem",
+      "destination": "/resources-blog-the-nine-tools-problem",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-generative-engine-optimization",
+      "destination": "/resources-blog-what-is-generative-engine-optimization",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-your-content-isnt-converting",
+      "destination": "/resources-blog-why-your-content-isnt-converting",
+      "permanent": true
+    },
+    {
       "source": "/content-solutions",
       "destination": "/solutions",
+      "permanent": true
+    },
+    {
+      "source": "/content-solutions/email",
+      "destination": "/solutions/email",
       "permanent": true
     },
     {
@@ -86,6 +173,26 @@
       "permanent": true
     },
     {
+      "source": "/industries-ecommerce-email",
+      "destination": "/industries/ecommerce/email-marketing",
+      "permanent": true
+    },
+    {
+      "source": "/industries-ecommerce-marketplaces",
+      "destination": "/industries/ecommerce/marketplaces",
+      "permanent": true
+    },
+    {
+      "source": "/industries-ecommerce-paid-social",
+      "destination": "/industries/ecommerce/paid-search-and-social",
+      "permanent": true
+    },
+    {
+      "source": "/industries-ecommerce-seo-geo",
+      "destination": "/industries/ecommerce/seo-geo",
+      "permanent": true
+    },
+    {
       "source": "/industries-enterprise",
       "destination": "/industries/enterprise",
       "permanent": true
@@ -93,6 +200,11 @@
     {
       "source": "/industries-manufacturer-dtc",
       "destination": "/industries/manufacturer-dtc",
+      "permanent": true
+    },
+    {
+      "source": "/industries-pdp-category-content",
+      "destination": "/industries/ecommerce/product-and-category-pages",
       "permanent": true
     },
     {
@@ -198,11 +310,53 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
         }
       ]
     },
     {
       "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/_fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/media/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

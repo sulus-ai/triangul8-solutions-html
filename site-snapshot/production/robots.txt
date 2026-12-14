@@ -1,0 +1,6 @@
+# Production robots. Not served by this branch.
+# Copy over public/robots.txt only after Josh approves turning indexing on.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.triangul8.ai/sitemap.xml

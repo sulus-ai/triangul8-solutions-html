@@ -1,13 +1,28 @@
-# Cloudflare Pages redirects for legacy Triangul8 paths
-# Vercel equivalent: vercel.json redirects array with permanent:true
-# (also see public/vercel.json)
+# Cloudflare Pages redirects.
+# First rule: apex host to www. It does nothing until triangul8.ai is attached to this host.
+# It is not a live redirect today. Josh must approve the DNS cutover.
+https://triangul8.ai/*  https://www.triangul8.ai/:splat  301
+# Legacy paths. Each target was the final HTTP 200 on https://www.triangul8.ai on 2026-12-14.
 /about-company  /about/our-story  301
 /about-jesse-farley  /about/jesse-farley  301
 /blog  /resources-blog  301
+/blog/ai-content-and-search-rankings  /resources-blog-ai-content-and-search-rankings  301
 /blog/behavioral-segmentation-vs-demographic-segmentation  /resources-blog-behavioral-segmentation-vs-demographic-segmentation  301
 /blog/content-bloat-is-a-visibility-problem  /resources-blog-content-bloat-is-a-visibility-problem  301
+/blog/content-governance-at-scale  /resources-blog-content-governance-at-scale  301
+/blog/cosmetic-kpis-vs-revenue  /resources-blog-cosmetic-kpis-vs-revenue  301
+/blog/first-party-data-strategy-for-retail  /resources-blog-first-party-data-strategy-for-retail  301
 /blog/how-many-personas-should-you-have  /resources-blog-how-many-personas-should-you-have  301
+/blog/how-to-build-buyer-personas-from-customer-data  /resources-blog-how-to-build-buyer-personas-from-customer-data  301
+/blog/marketing-tech-stack-consolidation  /resources-blog-marketing-tech-stack-consolidation  301
+/blog/product-page-seo-at-catalog-scale  /resources-blog-product-page-seo-at-catalog-scale  301
+/blog/stop-chasing-the-shiny-lure  /resources-blog-stop-chasing-the-shiny-lure  301
+/blog/the-case-for-real-data-personas  /resources-blog-the-case-for-real-data-personas  301
+/blog/the-nine-tools-problem  /resources-blog-the-nine-tools-problem  301
+/blog/what-is-generative-engine-optimization  /resources-blog-what-is-generative-engine-optimization  301
+/blog/why-your-content-isnt-converting  /resources-blog-why-your-content-isnt-converting  301
 /content-solutions  /solutions  301
+/content-solutions/email  /solutions/email  301
 /content-solutions/email-marketing  /solutions/email  301
 /content-solutions/marketing-automation  /solutions/marketing-automation  301
 /content-solutions/paid-media  /solutions/paid-media  301
@@ -18,8 +33,13 @@
 /industries-agencies  /industries/agencies  301
 /industries-b2b  /industries/b2b  301
 /industries-ecommerce  /industries/ecommerce  301
+/industries-ecommerce-email  /industries/ecommerce/email-marketing  301
+/industries-ecommerce-marketplaces  /industries/ecommerce/marketplaces  301
+/industries-ecommerce-paid-social  /industries/ecommerce/paid-search-and-social  301
+/industries-ecommerce-seo-geo  /industries/ecommerce/seo-geo  301
 /industries-enterprise  /industries/enterprise  301
 /industries-manufacturer-dtc  /industries/manufacturer-dtc  301
+/industries-pdp-category-content  /industries/ecommerce/product-and-category-pages  301
 /integrations-amazon-seller-central  /integrations/amazon-seller-central  301
 /integrations-google-ads  /integrations/google-ads  301
 /integrations-google-search-console  /integrations/google-search-console  301

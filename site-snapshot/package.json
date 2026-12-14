@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build-snapshot.mjs",
+    "apply": "node scripts/apply-head-contract.mjs",
     "verify": "node scripts/verify.mjs",
     "serve": "npx --yes serve public -l 4173"
   },

@@ -8,7 +8,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/_fonts/680c9820f881.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/_fonts/6ab57b19c69b.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/_fonts/58ee1998cb8c.woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.a6841ef97c.css">
+  <link rel="stylesheet" href="/assets/site.af689eafdf.css">
   <link rel="stylesheet" href="/assets/brand.bcbbac6469.css">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.triangul8.ai/about/jesse-farley">
@@ -265,7 +265,6 @@
 <a href="/platform">Platform</a>
 <a href="/pricing">Pricing</a>
 <a href="/about/our-story">About</a>
-<a href="/about/jesse-farley">Jesse Farley, CEO</a>
 </div>
 </div>
 <div class="foot-bottom">
@@ -717,13 +716,7 @@ document.querySelector('.burger').addEventListener('click', function(){
   /* style inject removed */
 
   function fixForm() {
-    const form = document.querySelector('form.lead-form[data-form=\"home-demo\"]');
-    if (!form || form.dataset.t8Patched) return;
-    const wrap = document.createElement('div');
-    wrap.className = 'lead-form lead-form-embed';
-    wrap.dataset.form = 'home-demo-crm';
-    wrap.innerHTML = '<iframe title=\"Book a Demo - Triangul8\" src=\"https://crm.sulus.ai/f/z17d2n9thb6ntje6xnnyzw7nhd8g2wqs\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\" style=\"width:100%;min-height:560px;border:0;display:block;background:transparent;\"></iframe>';
-    form.replaceWith(wrap);
+    /* The home CRM iframe is the one in #t8-crm-host, including lead_source_page=home. */
   }
 
   function fixJesse() {

@@ -91,7 +91,7 @@ Lighthouse 13.8.0 on 2026-12-14, local `python3 -m http.server` (no gzip, no CDN
 
 The SEO score is 69 because every page is `noindex`. The only failing SEO audit on these four pages was "Page is blocked from indexing". That is intentional on this branch.
 
-Largest Contentful Paint was 3.2s home, 5.0s pricing, 2.9s about, 3.0s platform. Unused CSS estimated by Lighthouse: about 200 KB of `brand.css` and about 41 KB of `site.css` on the home page. `brand.css` is 226,661 bytes raw and 36,556 bytes gzip. `site.css` is 90,993 bytes raw and 15,177 bytes gzip after the inline rules were moved in. Those unused rules were not deleted. Class names are toggled from page scripts, and a purge could change layout. Fonts use `font-display: swap`. Four woff2 files are preloaded.
+Largest Contentful Paint was 3.2s home, 5.0s pricing, 2.9s about, 3.0s platform. Unused CSS estimated by Lighthouse: about 200 KB of `brand.css` and about 41 KB of `site.css` on the home page. `brand.css` is 226,661 bytes raw and 36,556 bytes gzip. `site.css` is 93,848 bytes raw and 15,956 bytes gzip after the inline rules were moved in and the template-nav rules were restored. Those unused rules were not deleted. Class names are toggled from page scripts, and a purge could change layout. Fonts use `font-display: swap`. Four woff2 files are preloaded.
 
 A production host that gzips and caches `/assets/*` for a year will beat these local numbers. Do not treat them as the live CDN score.
 

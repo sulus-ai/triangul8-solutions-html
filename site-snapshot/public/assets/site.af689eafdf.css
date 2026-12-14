@@ -516,3 +516,33 @@ main > h1.t8-page-title {
 }
 
 /* t8-review-additions:end */
+
+/* Template chrome on The Trade Desk and TikTok Shop. The menu stays collapsed until the checkbox opens it. */
+.tpl-nav-item { position: relative; }
+.tpl-nav-dropdown { opacity: 0; visibility: hidden; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); z-index: 50; min-width: 220px; background-color: var(--app-color-secondary); box-shadow: 0 4px 12px rgba(0,0,0,0.15); transition: opacity 0.18s ease, visibility 0s linear 0.3s; }
+.tpl-nav-dropdown::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 10px; }
+.tpl-nav-item:hover .tpl-nav-dropdown, .tpl-nav-item:focus-within .tpl-nav-dropdown, .tpl-nav-dropdown:hover { opacity: 1; visibility: visible; transition: opacity 0.18s ease, visibility 0s; }
+.tpl-nav-link { transition: color 0.15s; }
+.tpl-nav-link:hover { color: var(--app-color-primary) !important; opacity: 0.85; }
+#tpl-nav-toggle { display: none; }
+.tpl-hamburger { display: none; cursor: pointer; }
+.tpl-hamburger-bar { display: block; width: 24px; height: 2px; background-color: #333; transition: transform 0.3s, opacity 0.3s; }
+.tpl-mobile-menu { max-height: 0; overflow: hidden; visibility: hidden; transition: max-height 0.35s ease-out, visibility 0s linear 0.35s; background-color: var(--app-color-secondary); }
+.tpl-mobile-submenu summary { list-style: none; cursor: pointer; }
+.tpl-mobile-submenu summary::-webkit-details-marker { display: none; }
+.tpl-mobile-submenu[open] .tpl-mobile-chevron { transform: rotate(180deg); }
+.tpl-mobile-chevron { transition: transform 0.2s; }
+@media (max-width: 1023px) {
+  .tpl-hamburger { display: flex; flex-direction: column; gap: 5px; padding: 12px; position: absolute; right: 8px; top: 50%; transform: translateY(-50%); z-index: 51; }
+  #tpl-nav-toggle { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; display: block; }
+  #tpl-nav-toggle:focus-visible ~ .tpl-nav-row2 .tpl-hamburger { outline: 2px solid #333; outline-offset: 2px; }
+  .tpl-nav-desktop { display: none !important; }
+  .tpl-desktop-phones { display: none !important; }
+  .tpl-nav-row1 { min-height: 70px !important; padding: 12px 16px !important; }
+  .tpl-nav-row1 img { height: 56px !important; margin-top: 0 !important; }
+  .tpl-nav-row2 { position: relative; min-height: 48px; }
+  #tpl-nav-toggle:checked ~ .tpl-mobile-menu { max-height: 100vh; overflow-y: auto; visibility: visible; transition: max-height 0.35s ease-out, visibility 0s; }
+  #tpl-nav-toggle:checked ~ .tpl-nav-row2 .tpl-hamburger-bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  #tpl-nav-toggle:checked ~ .tpl-nav-row2 .tpl-hamburger-bar:nth-child(2) { opacity: 0; }
+  #tpl-nav-toggle:checked ~ .tpl-nav-row2 .tpl-hamburger-bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+}

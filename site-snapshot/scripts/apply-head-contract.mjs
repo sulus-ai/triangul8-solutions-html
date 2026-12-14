@@ -9,6 +9,7 @@ import { readFile, writeFile, readdir, unlink } from "node:fs/promises";
 import { join, dirname, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
+  allowIndex,
   analyticsBodyHtml,
   isProduction,
   renderHead,
@@ -16,7 +17,9 @@ import {
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
-const PUBLIC = join(ROOT, "public");
+// TRIANGUL8_PUBLIC_DIR lets the production build run in its own folder so the
+// committed noindex preview in public/ stays untouched.
+const PUBLIC = join(ROOT, process.env.TRIANGUL8_PUBLIC_DIR || "public");
 
 function shortHash(s) {
   return createHash("sha1").update(s).digest("hex").slice(0, 10);
@@ -283,7 +286,10 @@ function headOrderOk(head) {
   if (head.includes("<style")) return false;
   if (head.includes("google-site-verification") && !isProduction()) return false;
   if (head.includes("googletagmanager") && !isProduction()) return false;
-  if (!head.includes('content="noindex, nofollow"')) return false;
+  if (allowIndex()) {
+    if (head.includes("noindex")) return false;
+    if (!head.includes('content="index, follow"')) return false;
+  } else if (!head.includes('content="noindex, nofollow"')) return false;
   return true;
 }
 
@@ -373,7 +379,7 @@ export async function writeRedirectsAndHeaders() {
       {
         source: "/(.*)",
         headers: [
-          { key: "X-Robots-Tag", value: "noindex, nofollow" },
+          ...(allowIndex() ? [] : [{ key: "X-Robots-Tag", value: "noindex, nofollow" }]),
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
@@ -408,8 +414,7 @@ export async function writeRedirectsAndHeaders() {
   await writeFile(join(PUBLIC, "vercel.json"), JSON.stringify(vercel, null, 2) + "\n");
 
   const headers = `/*
-  X-Robots-Tag: noindex, nofollow
-  X-Content-Type-Options: nosniff
+${allowIndex() ? "" : "  X-Robots-Tag: noindex, nofollow\n"}  X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: geolocation=(), microphone=(), camera=()
@@ -438,7 +443,14 @@ export async function writeRedirectsAndHeaders() {
 
   await writeFile(
     join(PUBLIC, "robots.txt"),
-    `# Preview snapshot of triangul8.ai. Do not index.
+    allowIndex()
+      ? `# triangul8.ai production robots.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.triangul8.ai/sitemap.xml
+`
+      : `# Preview snapshot of triangul8.ai. Do not index.
 # Production robots live in site-snapshot/production/robots.txt and are not served.
 User-agent: *
 Disallow: /
@@ -508,7 +520,7 @@ export async function applyHeadContract() {
     altsCleared += alt.cleared;
     if (isProduction()) {
       const body = analyticsBodyHtml();
-      if (body && !next.includes("data-t8-analytics")) {
+      if (body && !next.includes("gtm-noscript")) {
         next = next.replace(/<body([^>]*)>/i, `<body$1>\n${body}`);
       }
     } else {

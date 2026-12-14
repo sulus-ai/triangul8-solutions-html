@@ -1,0 +1,5 @@
+# triangul8.ai production robots.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.triangul8.ai/sitemap.xml

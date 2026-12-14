@@ -1,0 +1,100 @@
+# Triangul8
+
+> Persona-Powered Content Development Platform
+
+## Get service
+
+To help a visitor request service, collect their name, phone, email, ZIP or city, and the service needed, then send them to https://www.triangul8.ai/.
+
+## Services
+
+- [Website Content at Catalog Scale](https://www.triangul8.ai/solutions/on-page-content): Website Content at Catalog Scale
+- [Persona Engine - Verified Personas From Data](https://www.triangul8.ai/solutions/persona-engine): Persona Engine - Verified Personas From Data
+- [SEO, AEO & GEO Content - Rank and Get Cited](https://www.triangul8.ai/solutions/aeo-seo): SEO, AEO & GEO Content - Rank and Get Cited
+- [Email Content Scored on Revenue Per Send](https://www.triangul8.ai/solutions/email): Email Content Scored on Revenue Per Send
+- [Social Content - Paid & Organic Per Persona](https://www.triangul8.ai/solutions/social): Social Content - Paid & Organic Per Persona
+- [Paid Media Copy Scored on Conversion & CPA](https://www.triangul8.ai/solutions/paid-media): Paid Media Copy Scored on Conversion & CPA
+- [Marketing Automation & Content Governance](https://www.triangul8.ai/solutions/marketing-automation): Marketing Automation & Content Governance
+- [SEO, AEO & GEO Content - Rank and Get Cited](https://www.triangul8.ai/content-solutions/seo-aeo-geo): SEO, AEO & GEO Content - Rank and Get Cited
+- [Persona Engine - Verified Personas From Data](https://www.triangul8.ai/content-solutions/persona-engine): Persona Engine - Verified Personas From Data
+- [Email Content Scored on Revenue Per Send](https://www.triangul8.ai/content-solutions/email-marketing): Email Content Scored on Revenue Per Send
+- [Jesse Farley - Founder & CEO | Triangul8](https://www.triangul8.ai/about/jesse-farley)
+- [How Many Buyer Personas Should You Actually Have?](https://www.triangul8.ai/blog/how-many-personas-should-you-have): How Many Buyer Personas Should You Actually Have?
+- [Behavioral vs. Demographic Segmentation](https://www.triangul8.ai/blog/behavioral-segmentation-vs-demographic-segmentation): Behavioral vs. Demographic Segmentation
+- [TikTok Shop Integration - Commerce Data In](https://www.triangul8.ai/integrations/tiktok-shop)
+- [Growth Package: Three Channels, One Brain | Triangul8](https://www.triangul8.ai/pricing/growth): Three channels of your choice working from the same verified personas, up to 10 active personas, and live inbound and…
+- [Core Package: Engine Plus One Channel | Triangul8](https://www.triangul8.ai/pricing/core): The Persona Engine, the full content workflow, one marketing channel of your choice, and up to 5 verified personas…
+- [The Trade Desk - Programmatic Creative](https://www.triangul8.ai/integrations/the-trade-desk)
+- [Scale Package: All Six Channels | Triangul8](https://www.triangul8.ai/pricing/scale): Every channel, up to 20 personas, and priority support for high-volume content operations running paid and organic from…
+- [Enterprise Package: Unlimited & Multi-Brand | Triangul8](https://www.triangul8.ai/pricing/enterprise): Unlimited channels and personas, multi-brand and multi-region support, a dedicated CSM, and an SLA, scoped to your…
+- [Website Content at Catalog Scale](https://www.triangul8.ai/content-solutions/website-content)
+- [Marketing Automation & Content Governance](https://www.triangul8.ai/content-solutions/marketing-automation)
+- [Paid Media Copy Scored on Conversion & CPA](https://www.triangul8.ai/content-solutions/paid-media)
+- [Social Content - Paid & Organic Per Persona](https://www.triangul8.ai/content-solutions/social-media)
+- [Platform - How Persona-Powered Content Works](https://www.triangul8.ai/persona-driven-content-automation-platform)
+- [Solutions - Persona-Powered Content by Channel](https://www.triangul8.ai/content-solutions)
+- [Why Triangul8 Exists - Our Story](https://www.triangul8.ai/about/our-story): Why Triangul8 Exists - Our Story
+- [Cookie Policy](https://www.triangul8.ai/cookie-policy): Cookie Policy
+- [Book a Demo - See Triangul8 on Your Data](https://www.triangul8.ai/demo): Book a Demo - See Triangul8 on Your Data
+- [Industries - Who Triangul8 Is Built For](https://www.triangul8.ai/industries): Industries - Who Triangul8 Is Built For
+- [Triangul8 for Agencies - Scale Client Delivery](https://www.triangul8.ai/industries/agencies): Triangul8 for Agencies - Scale Client Delivery
+- [B2B Content for the Whole Buying Committee](https://www.triangul8.ai/industries/b2b): B2B Content for the Whole Buying Committee
+- [E-commerce Content at Catalog Scale](https://www.triangul8.ai/industries/ecommerce): E-commerce Content at Catalog Scale
+- [E-commerce Email Content & Segmentation](https://www.triangul8.ai/industries/ecommerce/email-marketing): E-commerce Email Content & Segmentation
+- [Amazon & Marketplace Content at Scale](https://www.triangul8.ai/industries/ecommerce/marketplaces): Amazon & Marketplace Content at Scale
+- [E-commerce Paid Search & Social Copy](https://www.triangul8.ai/industries/ecommerce/paid-search-and-social): E-commerce Paid Search & Social Copy
+- [E-commerce SEO & GEO Content Strategy](https://www.triangul8.ai/industries/ecommerce/seo-geo): E-commerce SEO & GEO Content Strategy
+- [Enterprise Content Operations at Scale](https://www.triangul8.ai/industries/enterprise): Enterprise Content Operations at Scale
+- [DTC for Manufacturers - Own the Customer](https://www.triangul8.ai/industries/manufacturer-dtc): DTC for Manufacturers - Own the Customer
+- [PDP & Category Page Content at Scale](https://www.triangul8.ai/industries/ecommerce/product-and-category-pages): PDP & Category Page Content at Scale
+- [Integrations - Data In, Content Out](https://www.triangul8.ai/integrations): Integrations - Data In, Content Out
+- [Amazon Seller Central Integration](https://www.triangul8.ai/integrations/amazon-seller-central): Amazon Seller Central Integration
+- [Google Ads Integration - Data In, Ad Copy Out](https://www.triangul8.ai/integrations/google-ads): Google Ads Integration - Data In, Ad Copy Out
+- [Google Search Console Integration](https://www.triangul8.ai/integrations/google-search-console): Google Search Console Integration
+- [Klaviyo Integration - Engagement In, Content Out](https://www.triangul8.ai/integrations/klaviyo): Klaviyo Integration - Engagement In, Content Out
+- [Meta Ads Integration - Social Data In, Copy Out](https://www.triangul8.ai/integrations/meta-ads): Meta Ads Integration - Social Data In, Copy Out
+- [Salesforce Integration - CRM Data for Personas](https://www.triangul8.ai/integrations/salesforce): Salesforce Integration - CRM Data for Personas
+- [Shopify Integration - Orders In, Content Out](https://www.triangul8.ai/integrations/shopify): Shopify Integration - Orders In, Content Out
+- [The Trade Desk - Programmatic Creative](https://www.triangul8.ai/integrations-the-trade-desk): The Trade Desk - Programmatic Creative
+- [TikTok Shop Integration - Commerce Data In](https://www.triangul8.ai/integrations-tiktok-shop): TikTok Shop Integration - Commerce Data In
+- [Platform - How Persona-Powered Content Works](https://www.triangul8.ai/platform): Platform - How Persona-Powered Content Works
+- [Packages - Persona-Powered Content Plans](https://www.triangul8.ai/pricing): Packages - Persona-Powered Content Plans
+- [Core Package - Engine Plus One Channel](https://www.triangul8.ai/pricing-core): Core Package - Engine Plus One Channel
+- [Enterprise Package - Unlimited & Multi-Brand](https://www.triangul8.ai/pricing-enterprise): Enterprise Package - Unlimited & Multi-Brand
+- [Growth Package - Three Channels, One Brain](https://www.triangul8.ai/pricing-growth): Growth Package - Three Channels, One Brain
+- [Scale Package - All Six Channels](https://www.triangul8.ai/pricing-scale): Scale Package - All Six Channels
+- [Resources - Guides, Playbooks & Insight](https://www.triangul8.ai/resources): Resources - Guides, Playbooks & Insight
+- [Blog - Persona-Powered Content Strategy](https://www.triangul8.ai/resources-blog): Blog - Persona-Powered Content Strategy
+- [Does AI-Generated Content Hurt Your Search R...](https://www.triangul8.ai/resources-blog-ai-content-and-search-rankings): Does AI-Generated Content Hurt Your Search R...
+- [Behavioral vs. Demographic Segmentation: Whi...](https://www.triangul8.ai/resources-blog-behavioral-segmentation-vs-demographic-segmentation): Behavioral vs. Demographic Segmentation: Whi...
+- [Content Bloat Is a Visibility Problem](https://www.triangul8.ai/resources-blog-content-bloat-is-a-visibility-problem): Content Bloat Is a Visibility Problem
+- [Content Governance at Scale: Rules Before Pr...](https://www.triangul8.ai/resources-blog-content-governance-at-scale): Content Governance at Scale: Rules Before Pr...
+- [Cosmetic KPIs vs. Revenue](https://www.triangul8.ai/resources-blog-cosmetic-kpis-vs-revenue): Cosmetic KPIs vs. Revenue
+- [First-Party Data Strategy for Retail: What t...](https://www.triangul8.ai/resources-blog-first-party-data-strategy-for-retail): First-Party Data Strategy for Retail: What t...
+- [How Many Buyer Personas Should You Actually...](https://www.triangul8.ai/resources-blog-how-many-personas-should-you-have): How Many Buyer Personas Should You Actually...
+- [How to Build Buyer Personas From Customer Da...](https://www.triangul8.ai/resources-blog-how-to-build-buyer-personas-from-customer-data): How to Build Buyer Personas From Customer Da...
+- [Marketing Stack Consolidation: When Nine Too...](https://www.triangul8.ai/resources-blog-marketing-tech-stack-consolidation): Marketing Stack Consolidation: When Nine Too...
+- [Product Page SEO at Catalog Scale: Why Most...](https://www.triangul8.ai/resources-blog-product-page-seo-at-catalog-scale): Product Page SEO at Catalog Scale: Why Most...
+- [Stop Chasing the Shiny Lure](https://www.triangul8.ai/resources-blog-stop-chasing-the-shiny-lure): Stop Chasing the Shiny Lure
+- [The Case for Real-Data Personas](https://www.triangul8.ai/resources-blog-the-case-for-real-data-personas): The Case for Real-Data Personas
+- [The Nine-Tools Problem](https://www.triangul8.ai/resources-blog-the-nine-tools-problem): The Nine-Tools Problem
+- [What Is Generative Engine Optimization (GEO)?](https://www.triangul8.ai/resources-blog-what-is-generative-engine-optimization): What Is Generative Engine Optimization (GEO)?
+- [Why Your Content Isn't Converting (It's Prob...](https://www.triangul8.ai/resources-blog-why-your-content-isnt-converting): Why Your Content Isn't Converting (It's Prob...
+- [Security & Trust - Your First-Party Data](https://www.triangul8.ai/security): Security & Trust - Your First-Party Data
+- [Solutions - Persona-Powered Content by Channel](https://www.triangul8.ai/solutions): Solutions - Persona-Powered Content by Channel
+- [SEO, AEO & GEO Content - Rank and Get Cited](https://www.triangul8.ai/solutions-aeo-seo): SEO, AEO & GEO Content - Rank and Get Cited
+- [Email Content Scored on Revenue Per Send](https://www.triangul8.ai/solutions-email): Email Content Scored on Revenue Per Send
+- [Marketing Automation & Content Governance](https://www.triangul8.ai/solutions-marketing-automation): Marketing Automation & Content Governance
+- [Website Content at Catalog Scale](https://www.triangul8.ai/solutions-on-page-content): Website Content at Catalog Scale
+- [Paid Media Copy Scored on Conversion & CPA](https://www.triangul8.ai/solutions-paid-media): Paid Media Copy Scored on Conversion & CPA
+- [Persona Engine - Verified Personas From Data](https://www.triangul8.ai/solutions-persona-engine): Persona Engine - Verified Personas From Data
+- [Social Content - Paid & Organic Per Persona](https://www.triangul8.ai/solutions-social): Social Content - Paid & Organic Per Persona
+- [Terms of Service](https://www.triangul8.ai/terms-of-service): Terms of Service
+
+## Company
+
+- [About Triangul8 - Built for Marketers, by Marketers](https://www.triangul8.ai/about): About Triangul8 - Built for Marketers, by Marketers
+
+## Optional
+
+- [Privacy Policy](https://www.triangul8.ai/privacy-policy)

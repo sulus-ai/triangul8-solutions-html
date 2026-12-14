@@ -1,0 +1,18 @@
+{
+  "name": "triangul8-site",
+  "main": "./worker/production.mjs",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "www.triangul8.ai/*", "zone_name": "triangul8.ai" },
+    { "pattern": "triangul8.ai/*", "zone_name": "triangul8.ai" }
+  ],
+  "assets": {
+    "directory": "./production-site",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

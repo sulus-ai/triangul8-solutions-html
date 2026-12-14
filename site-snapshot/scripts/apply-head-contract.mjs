@@ -6,7 +6,7 @@
  */
 import { createHash } from "node:crypto";
 import { readFile, writeFile, readdir, unlink } from "node:fs/promises";
-import { join, dirname } from "node:path";
+import { join, dirname, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   analyticsBodyHtml,
@@ -287,36 +287,86 @@ function headOrderOk(head) {
   return true;
 }
 
-async function writeRedirectsAndHeaders() {
+function pagePathFromIndex(rel) {
+  const norm = rel.split(sep).join("/");
+  if (norm === "index.html") return "/";
+  if (!norm.endsWith("/index.html")) return null;
+  return "/" + norm.slice(0, -"/index.html".length);
+}
+
+function redirectRows(live, pagePaths) {
+  const rows = [];
+  const seen = new Set();
+  const add = (from, to) => {
+    if (!from.startsWith("/") || from === to || seen.has(from)) return;
+    seen.add(from);
+    rows.push({ from, to });
+  };
+  for (const r of live) add(r.from, r.to);
+  for (const r of live) {
+    if (r.from.endsWith("/")) continue;
+    add(r.from + "/", r.to);
+    if (!r.from.includes(".")) add(r.from + ".html", r.to);
+  }
+  add("/index.html", "/");
+  for (const p of pagePaths) {
+    if (p === "/") continue;
+    add(p + "/", p);
+    add(p + ".html", p);
+  }
+  return rows;
+}
+
+export async function writeRedirectsAndHeaders() {
   const live = JSON.parse(await readFile(join(ROOT, "redirects.live.json"), "utf8"));
+  const pagePaths = [];
+  async function walk(dir) {
+    for (const ent of await readdir(dir, { withFileTypes: true })) {
+      const full = join(dir, ent.name);
+      if (ent.isDirectory()) await walk(full);
+      else if (ent.name === "index.html") {
+        const p = pagePathFromIndex(relative(PUBLIC, full));
+        if (p) pagePaths.push(p);
+      }
+    }
+  }
+  await walk(PUBLIC);
+  pagePaths.sort();
+  const rows = redirectRows(live, pagePaths);
   const lines = [
-    "# Cloudflare Pages redirects.",
-    "# First rule: apex host to www. It does nothing until triangul8.ai is attached to this host.",
-    "# It is not a live redirect today. Josh must approve the DNS cutover.",
-    "https://triangul8.ai/*  https://www.triangul8.ai/:splat  301",
-    "# Legacy paths. Each target was the final HTTP 200 on https://www.triangul8.ai on 2026-12-14.",
-    ...live.map((r) => `${r.from}  ${r.to}  301`),
+    "# Cloudflare Pages redirects. Sources must be relative paths.",
+    "# An absolute https://triangul8.ai/* source is skipped by Pages and wrangler.",
+    "# Apex to www is in vercel.json. On Cloudflare it needs a Redirect Rule. Josh decides.",
+    "# Each target is the final HTTP 200 on https://www.triangul8.ai on 2026-12-14.",
+    "# Slash and .html variants go straight to that final URL so they do not chain.",
+    ...rows.map((r) => `${r.from}  ${r.to}  301`),
   ];
   await writeFile(join(PUBLIC, "_redirects"), lines.join("\n") + "\n");
 
   const vercel = {
     redirects: [
+      ...rows.map((r) => ({
+        source: r.from,
+        has: [{ type: "host", value: "triangul8.ai" }],
+        destination: "https://www.triangul8.ai" + r.to,
+        statusCode: 301,
+      })),
       {
         source: "/",
         has: [{ type: "host", value: "triangul8.ai" }],
         destination: "https://www.triangul8.ai/",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/:path+",
         has: [{ type: "host", value: "triangul8.ai" }],
         destination: "https://www.triangul8.ai/:path+",
-        permanent: true,
+        statusCode: 301,
       },
-      ...live.map((r) => ({
+      ...rows.map((r) => ({
         source: r.from,
         destination: r.to,
-        permanent: true,
+        statusCode: 301,
       })),
     ],
     headers: [

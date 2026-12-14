@@ -28,9 +28,9 @@ Checked on 2026-12-14:
 
 Recommended 301, only after Josh approves the DNS cutover:
 
-`https://triangul8.ai/*` to `https://www.triangul8.ai/:splat` (301)
+`https://triangul8.ai/*` and `http://triangul8.ai/*` to `https://www.triangul8.ai/:splat` (301), in one hop.
 
-That rule is already in `public/_redirects` and `public/vercel.json`. It matches only the apex host, so a preview hostname is unaffected. It is not live today.
+Cloudflare Pages ignores an absolute source in `_redirects` (wrangler logs "Only relative URLs are allowed" and skips it). That line was removed. `public/vercel.json` has the apex map, including legacy paths sent straight to the final www URL so they do not chain. On Cloudflare this is a Redirect Rule Josh has to add. It is not live today. The rule has to run as one hop, including from `http://`, or Always Use HTTPS turns `http://triangul8.ai/blog` into `https://triangul8.ai/blog` and then a second 301.
 
 `triangul8.com` website URLs in the live JSON-LD 404. The snapshot graph already uses `https://www.triangul8.ai` for those website URLs. The email `info@triangul8.com` is unchanged because that is the live value, not a website host.
 
@@ -134,7 +134,7 @@ Point DNS at static hosting (Cloudflare Pages or Vercel) using `site-snapshot/pu
 What keeps working:
 
 - Forms: same `https://crm.sulus.ai` iframe URLs. Leads still land in the CRM. Nobody has to re-point the form endpoints.
-- Redirects: `_redirects` or `vercel.json` (56 legacy 301s plus the apex rule).
+- Redirects: `_redirects` (legacy paths, plus slash and `.html` forms, each one 301 to the final page) or `vercel.json` (the same list, plus apex host rules). See `URL-AUDIT.md`.
 - Analytics: production flag emits GTM and the direct GA4 config.
 - Search Console: verification meta is in the head when the flag is on. Also add the DNS TXT record below so verification does not depend on the meta tag surviving a template change.
 
@@ -165,7 +165,7 @@ Do not split the domain (some paths on Sulus, some on the snapshot). Two origins
 1. Josh approves path (a)/(c) or path (b). This file does not choose for him beyond the recommendation above.
 2. Rebuild with `TRIANGUL8_PRODUCTION=1` and confirm the raw head contains verification, the GTM snippet, and one `gtag('config', 'G-EEQWX2B5QG')`. Confirm the container still does not also send that id.
 3. Leave `TRIANGUL8_ALLOW_INDEX` unset. `robots.txt` stays `Disallow: /` until the indexing gate.
-4. Confirm `_redirects` still has 56 legacy rows plus the apex rule.
+4. Confirm `_redirects` still has the legacy 301s and the slash and `.html` variants. Confirm the host uses `wrangler.jsonc` (`drop-trailing-slash`, `404-page`). Apex to www is a Cloudflare Redirect Rule or the `vercel.json` host rules, not a line in `_redirects`.
 5. Open home, pricing, about, platform, and demo. Confirm each CRM iframe loads and the title attribute is present. Do not submit.
 6. Confirm `sitemap.xml` uses only `https://www.triangul8.ai` URLs.
 7. Confirm no Pins widget request.

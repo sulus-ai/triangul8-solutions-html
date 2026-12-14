@@ -894,11 +894,11 @@ async function main() {
     console.warn("feed.xml fetch failed:", e.message || e);
   }
 
-  // _redirects (Cloudflare Pages)
+  // _redirects (Cloudflare Pages). apply-head-contract replaces this file
+  // with slash and .html variants and drops any absolute host source.
   const redirLines = [
     "# Cloudflare Pages redirects for legacy Triangul8 paths",
-    "# Vercel equivalent: vercel.json redirects array with permanent:true",
-    "# (also see public/vercel.json)",
+    "# apply-head-contract.mjs rewrites this file with slash and .html variants.",
     ...finalRedirects.map((r) => `${r.from}  ${r.to}  301`),
   ];
   await writeFile(join(PUBLIC, "_redirects"), redirLines.join("\n") + "\n");

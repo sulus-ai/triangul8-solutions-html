@@ -46,14 +46,15 @@ Pick any static host. Examples:
 ### Cloudflare Pages
 
 - Upload / connect the `public/` directory (or this folder with publish directory `public`).
-- `_redirects` and `_headers` are picked up automatically.
+- `_redirects` and `_headers` are picked up automatically. Sources in `_redirects` must be relative paths. An absolute apex URL is ignored.
+- Serve with `site-snapshot/wrangler.jsonc`: `html_handling` `drop-trailing-slash` and `not_found_handling` `404-page`. A host that 308s `/pricing` to `/pricing/` fights the 301 from `/pricing/` back to `/pricing`.
 - Do **not** attach `triangul8.ai` or `www.triangul8.ai`.
 - Keep the preview URL unlisted; indexing is already blocked.
 
 ### Vercel
 
 - Root directory: `site-snapshot` (or set output to `public`).
-- `public/vercel.json` already lists permanent redirects and `X-Robots-Tag: noindex, nofollow`.
+- `public/vercel.json` already lists 301 redirects and `X-Robots-Tag: noindex, nofollow`.
 - If the project root is `public/` itself, move/copy `vercel.json` next to the HTML or point Vercel at the parent with `outputDirectory: public`.
 - Do **not** add the live custom domain.
 

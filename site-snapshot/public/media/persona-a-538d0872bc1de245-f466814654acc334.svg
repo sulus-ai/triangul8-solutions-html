@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<linearGradient id="bga" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#01CCF4"/><stop offset="100%" stop-color="#0674FB"/>
+</linearGradient>
+<clipPath id="circa"><circle cx="200" cy="200" r="200"/></clipPath>
+</defs>
+<g clip-path="url(#circa)">
+<rect width="400" height="400" fill="url(#bga)"/>
+<circle cx="200" cy="200" r="200" fill="url(#bga)"/>
+<!-- soft highlight -->
+<ellipse cx="140" cy="120" rx="150" ry="130" fill="#ffffff" opacity="0.08"/>
+<!-- shoulders -->
+<path d="M60 400 C60 300 130 268 200 268 C270 268 340 300 340 400 Z" fill="#ffffff" opacity="0.92"/>
+<!-- neck -->
+<rect x="178" y="230" width="44" height="60" rx="20" fill="#ffffff" opacity="0.92"/>
+<!-- head -->
+<circle cx="200" cy="176" r="66" fill="#ffffff"/>
+<!-- subtle data dots overlay -->
+<g fill="#ffffff" opacity="0.5">
+<circle cx="330" cy="70" r="4"/><circle cx="356" cy="120" r="3"/><circle cx="70" cy="90" r="3"/><circle cx="44" cy="150" r="4"/>
+</g>
+<g stroke="#ffffff" opacity="0.28" stroke-width="1.5">
+<line x1="330" y1="70" x2="356" y2="120"/><line x1="70" y1="90" x2="44" y2="150"/>
+</g>
+</g>
+</svg>

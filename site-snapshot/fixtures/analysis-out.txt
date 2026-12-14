@@ -1,0 +1,632 @@
+================================================================================
+PAGE: home  bytes=455264
+html: <html lang="en-US">
+head offsets 35-85618 head_bytes=85583 head_chars=85583
+raw tag tokens in head (incl end): 42
+start/empty tags in head: 36
+tag counts: {'head': 1, 'meta': 14, 'title': 1, 'link': 6, 'script': 1, 'style': 3, 'color': 3, 'length-percentage': 3, 'percentage': 3, 'length': 1}
+TITLES: ['Persona-Powered Content Development Platform | Triangul8']
+META count in head: 14
+charset: ['utf-8']
+viewport: ['width=device-width, initial-scale=1']
+descriptions count 1
+  desc[0] len=44: Persona-Powered Content Development Platform
+robots meta: ['index, follow']
+verification IN HEAD: []
+meta name counts: {'viewport': 1, 'description': 1, 'robots': 1, 'theme-color': 1, 'twitter:card': 1, 'twitter:title': 1, 'twitter:description': 1}
+meta property counts: {'og:type': 1, 'og:url': 1, 'og:title': 1, 'og:description': 1, 'og:site_name': 1, 'og:locale': 1}
+meta http-equiv: {}
+-- OG/Twitter/meta social --
+  description = Persona-Powered Content Development Platform
+  og:type = website
+  og:url = https://www.triangul8.ai
+  og:title = Persona-Powered Content Development Platform | Triangul8
+  og:description = Persona-Powered Content Development Platform
+  og:site_name = Triangul8
+  og:locale = en_US
+  twitter:card = summary
+  twitter:title = Persona-Powered Content Development Platform | Triangul8
+  twitter:description = Persona-Powered Content Development Platform
+LINK count in head: 6
+link rel counts: {'canonical': 1, 'alternate': 1, 'preload': 4}
+canonicals: ['https://www.triangul8.ai']
+icons: []
+preconnect: []
+preload/prefetch/dns: [('preload', '/_fonts/7046639103c8.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/680c9820f881.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/6ab57b19c69b.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/58ee1998cb8c.woff2', 'font', 'font/woff2')]
+stylesheets: 0
+alternate: [('application/rss+xml', '/feed.xml', None, 'Triangul8 Blog')]
+other links count 0
+STYLE blocks in head: 3 total_bytes=83152
+  style[0] attrs='' bytes=1207 chars=1192 start=2048 preview=:root {   --app-color-primary: #000C1B;   --app-color-secondary: #0674FB;   --app-color-heading: #0C
+  style[1] attrs='' bytes=62130 chars=62115 start=3255 preview=.el-accordion-item[data-open=true] .el-accordion-chevron{transform:rotate(180deg)}@keyframes swfade{
+  style[2] attrs=' id="ws-fonts"' bytes=19815 chars=19786 start=65761 preview=/* cyrillic-ext */ @font-face {   font-family: 'Inter';   font-style: normal;   font-weight: 400;   
+SCRIPT tags in head: 1
+  script[0] kind=jsonld type='application/ld+json' flags=[] blocking=False bytes=970 src=None pos=989
+    jsonld preview: {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.triangul8.ai/#website","url":"https://www.triangul8.ai","name":"Triangul8","publisher":{"@id":"https://www.triangul8.ai/#organization"}},{"@type":"LocalBusiness","@id":"https://www.triangul8.ai/#organization","name":"Triangul8","url":"https://www.triangul8.ai","email":"info@triangul8.com"},{"@type":"WebPage","@id":"ht
+COMMENTS in head: 0
+-- HEAD TAG ORDER (all start tags, style/script summarized) --
+    1. <head >
+    2. <meta charset="utf-8">
+    3. <meta name="viewport" content="width=device-width, initial-scale=1">
+    4. <title >
+    5. <meta name="description" content="Persona-Powered Content Development Platform">
+    6. <link rel="canonical" href="https://www.triangul8.ai">
+    7. <meta name="robots" content="index, follow">
+    8. <meta name="theme-color" content="#000C1B">
+    9. <meta property="og:type" content="website">
+   10. <meta property="og:url" content="https://www.triangul8.ai">
+   11. <meta property="og:title" content="Persona-Powered Content Development Platform | Triangul8">
+   12. <meta property="og:description" content="Persona-Powered Content Development Platform">
+   13. <meta property="og:site_name" content="Triangul8">
+   14. <meta property="og:locale" content="en_US">
+   15. <meta name="twitter:card" content="summary">
+   16. <meta name="twitter:title" content="Persona-Powered Content Development Platform | Triangul8">
+   17. <meta name="twitter:description" content="Persona-Powered Content Development Platform">
+   18. <script type="application/ld+json">
+   19. <link rel="alternate" type="application/rss+xml" title="Triangul8 Blog" href="/feed.xml">
+   20. <style>
+   21. <style>
+   22. <color >
+   23. <color >
+   24. <color >
+   25. <length-percentage >
+   26. <length-percentage >
+   27. <length-percentage >
+   28. <percentage >
+   29. <percentage >
+   30. <length >
+   31. <percentage >
+   32. <link rel="preload" as="font" type="font/woff2" href="/_fonts/7046639103c8.woff2" crossorigin>
+   33. <link rel="preload" as="font" type="font/woff2" href="/_fonts/680c9820f881.woff2" crossorigin>
+   34. <link rel="preload" as="font" type="font/woff2" href="/_fonts/6ab57b19c69b.woff2" crossorigin>
+   35. <link rel="preload" as="font" type="font/woff2" href="/_fonts/58ee1998cb8c.woff2" crossorigin>
+   36. <style id="ws-fonts">
+body+rest bytes=369646
+template tags in body: 2
+  template attrs=id="ws-head-scripts" bytes=866 abspos=420322
+    CONTAINS verification or is ws-head
+<meta name="google-site-verification" content="XRKNC6mhKozAALRMZ7EAgXk_JNZLxb7WT52ZWQf8fbg" />
+<script src="https://www.googletagmanager.com/gtm.js?id=GTM-KJ499P4L" async></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="https://www.googletagmanager.com/gtag/js?id=G-EEQWX2B5QG" async></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EEQWX2B5QG');
+</script>
+<script>
+(() => {
+  const path = (location.pathname || '').replace(/\/+$/, '') || '/';
+  if (path !== '/persona-driven-content-automation-platform') return;
+  location.replace('/platform' + location.search + location.hash);
+})();
+</script>
+  template attrs=id="ws-body-scripts" bytes=12158 abspos=421188
+SCRIPT tags in body: 18
+  body-script[0] type='application/ld+json' flags=[] blocking=False src=None bytes=624 abspos=312926 reasons=['jsonld']
+    preview: {   "@context": "https://schema.org",   "@type": "Organization",   "name": "Triangul8",   "url": "https://www.triangul8.com/",   "logo": "/media/triangul8-logo-light-bg-f5ce7cf050855bdb-bd6c5180019e9185.webp",   "description": "Triangul8 turns first-party customer data into verified personas, then writes, scores, and publishes content built to convert them across every channel.",   "slogan": "Triangulate. Learn. Scale.",   "founder": {     "@type": "Person",     "name": "Jesse Farley",     "jobTitle": "Founder & CEO",     "url": "/about-jesse-farley"   },   "sameAs": [] }
+  body-script[1] type='application/ld+json' flags=[] blocking=False src=None bytes=683 abspos=313551 reasons=['jsonld']
+    preview: {   "@context": "https://schema.org",   "@type": "SoftwareApplication",   "name": "Triangul8",   "applicationCategory": "BusinessApplication",   "operatingSystem": "Web-based",   "description": "Persona-powered content development platform: clusters verified customer personas from first-party data, then generates, scores, and publishes content per channel.",   "url": "https://www.triangul8.com/",   "offers": {     "@type": "Offer",     "category": "Subscription",     "availability": "https://schema.org/InStock"   },   "provider": {     "@type": "Organization",     "name": "Triangul8",     "url
+  body-script[2] type='application/ld+json' flags=[] blocking=False src=None bytes=4635 abspos=314235 reasons=['jsonld']
+    preview: {   "@context": "https://schema.org",   "@type": "FAQPage",   "mainEntity": [     {       "@type": "Question",       "name": "How is Triangul8 different from a general AI writing tool?",       "acceptedAnswer": {         "@type": "Answer",         "text": "A general AI writer has no idea who it's writing for beyond the prompt you type. Triangul8 starts every piece from a persona built on your real customer data, scores the draft against that persona's priorities and your category's best, and enforces your brand rules before a human reviews it. The writing is the last step, not the whole produc
+  body-script[3] type='' flags=[] blocking=False src=None bytes=8186 abspos=348574 reasons=[]
+    preview: (function(){   var sections = document.querySelectorAll('.t8m-section');   var section = sections[sections.length-1];   if(!section || section.__t8mInit) return;   section.__t8mInit = true;    var svg = section.querySelector('.t8m-svg');   var gLines = section.querySelector('.t8m-lines');   var gFig = section.querySelector('.t8m-figure');   var gSrc = section.querySelector('.t8m-sources');   var halo = section.querySelector('.t8m-halo');   var caption = section.querySelector('.t8m-caption');   var replayBtn = section.querySelector('.t8m-replay');    var NS='http://www.w3.org/2000/svg';   funct
+  body-script[4] type='' flags=[] blocking=False src=None bytes=16143 abspos=403041 reasons=[]
+    preview: (function(){   const items = document.querySelectorAll('.simple-card,.sol-card,.persona-card,.tier-card,.founder-card,.quote-card,.prob-card,.content-block > h2');   items.forEach(el => el.classList.add('brand-reveal'));   if ('IntersectionObserver' in window) {     const io = new IntersectionObserver((entries)=>{       entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}})     },{threshold:.08,rootMargin:'0px 0px -30px 0px'});     items.forEach(el=>io.observe(el));   } else {items.forEach(el=>el.classList.add('is-visible'));} })();  /* Mega-na
+  body-script[5] type='' flags=[] blocking=False src=None bytes=858 abspos=419199 reasons=[]
+    preview: {`(function(){   var holders=document.currentScript.previousElementSibling;   if(!holders)return;   // Re-create <script> tags inside this embed as live elements so loaders run   // even when the host inserts the embed via innerHTML (server-rendered scripts   // already ran; this is the idempotency guard for the client-injection case).   holders.querySelectorAll('script').forEach(function(old){     if(old.dataset.wsRan)return; old.dataset.wsRan='1';     var s=document.createElement('script');     for(var i=0;i<old.attributes.length;i++){var a=old.attributes[i];s.setAttribute(a.name,a.value);} 
+  body-script[6] type='' flags=['async'] blocking=False src=https://www.googletagmanager.com/gtm.js?id=GTM-KJ499P4L bytes=85 abspos=420448 reasons=[]
+  body-script[7] type='' flags=[] blocking=False src=None bytes=139 abspos=420534 reasons=[]
+    preview: window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());
+  body-script[8] type='' flags=['async'] blocking=False src=https://www.googletagmanager.com/gtag/js?id=G-EEQWX2B5QG bytes=86 abspos=420674 reasons=[]
+  body-script[9] type='' flags=[] blocking=False src=None bytes=176 abspos=420761 reasons=[]
+    preview: window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());    gtag('config', 'G-EEQWX2B5QG');
+  body-script[10] type='' flags=[] blocking=False src=None bytes=239 abspos=420938 reasons=[]
+    preview: (() => {   const path = (location.pathname || '').replace(/\/+$/, '') || '/';   if (path !== '/persona-driven-content-automation-platform') return;   location.replace('/platform' + location.search + location.hash); })();
+  body-script[11] type='' flags=[] blocking=True src=https://pins.sulus.ai/widget.js bytes=108 abspos=421219 reasons=[]
+  body-script[12] type='' flags=[] blocking=False src=None bytes=5770 abspos=421328 reasons=[]
+    preview: (() => {   if (window.__t8Pins20261021) return;   window.__t8Pins20261021 = 1;    const css = `   .wordmark img, footer .wordmark img{border:0!important;outline:0!important;box-shadow:none!important;-webkit-backface-visibility:hidden;backface-visibility:hidden;}   .btn{-webkit-backface-visibility:hidden;backface-visibility:hidden;transform:translateZ(0);}   .btn-primary{border:0!important;background-clip:padding-box!important;}   .brand-page .nav-links.nav-open{     display:flex!important;position:absolute!important;top:64px!important;left:0!important;right:0!important;     background:#0B1E38!
+  body-script[13] type='' flags=[] blocking=False src=None bytes=3128 abspos=427099 reasons=[]
+    preview: (() => {   if (window.__t8Pins20261025c) return;   window.__t8Pins20261025c = 1;    const css = `   /* Jesse about: remove duplicate brand/cert walls (keep logo-group) */   .brand-group, .cert-group { display: none !important; }    /* Persona Engine: expanded messaging — channel column + row sync */   .pe-persona-grid {     align-items: stretch !important;   }   .pe-persona-grid > .pe-card,   .pe-persona-grid > article.pe-card {     display: flex !important;     flex-direction: column !important;     height: 100% !important;   }   .pe-card .pe-msgs,   .pe-msgs.is-open,   .pe-msgs-toggle[open] 
+  body-script[14] type='' flags=[] blocking=False src=None bytes=864 abspos=430228 reasons=[]
+    preview: (() => {   if (window.__t8FooterLogo20261025) return;   window.__t8FooterLogo20261025 = 1;   const css = `   footer .wordmark{     display:inline-block!important;     line-height:0!important;     overflow:hidden!important;     max-width:100%;   }   footer .wordmark img,   .foot-col .wordmark img{     border:0!important;     outline:0!important;     box-shadow:none!important;     background:transparent!important;     -webkit-backface-visibility:hidden;     backface-visibility:hidden;     transform:translateZ(0);     /* crop hairline fringe baked into dark-bg logo asset */     clip-path:inset(0 
+  body-script[16] type='' flags=[] blocking=False src=None bytes=20439 abspos=433346 reasons=['ws-head-scripts']
+    preview: (function(){const tenantSlug = "triangul8-launch"; const enableConsent = false; const metricsUrl = "https://sites.futureassistant.ai"; const abImpression = null; const abPick = null; const recordNotFound = false; const firstPartyAnalytics = false;    (function () {     // A/B client weighted-pick + sticky-cookie redirect. CONTROL/base page only     // (abPick is set there; variant routes + untested pages leave it null). This     // runs FIRST and, when it decides to redirect, returns immediately so the     // impression beacon never fires on a page the visitor is leaving (no     // double-beac
+JSON-LD blocks: 4
+  jsonld[0] in_head=True bytes=926 pos=1024
+    parsed OK type=None
+    keys=['@context', '@graph']
+    core={"@context": "https://schema.org"}
+  jsonld[1] in_head=False bytes=578 pos=312926
+    parsed OK type=Organization
+    keys=['@context', '@type', 'name', 'url', 'logo', 'description', 'slogan', 'founder', 'sameAs']
+    core={"@context": "https://schema.org", "@type": "Organization", "name": "Triangul8", "url": "https://www.triangul8.com/", "description": "Triangul8 turns first-party customer data into verified personas, then writes, scores, and publishes content built to convert them across every channel."}
+  jsonld[2] in_head=False bytes=637 pos=313551
+    parsed OK type=SoftwareApplication
+    keys=['@context', '@type', 'name', 'applicationCategory', 'operatingSystem', 'description', 'url', 'offers', 'provider']
+    core={"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Triangul8", "description": "Persona-powered content development platform: clusters verified customer personas from first-party data, then generates, scores, and publishes content per channel.", "url": "https://www.triangul8.com/"}
+  jsonld[3] in_head=False bytes=4589 pos=314235
+    parsed OK type=FAQPage
+    keys=['@context', '@type', 'mainEntity']
+    core={"@context": "https://schema.org", "@type": "FAQPage"}
+verification string count: 1 positions: [420365]
+  in head element: []; after head: [420365]
+noscript blocks: 1
+  noscript: <style>[data-ws-animate]{opacity:1 !important;transform:none !important;}</style>
+head newlines=614 multi-space-runs=0
+================================================================================
+PAGE: about  bytes=389282
+html: <html lang="en-US">
+head offsets 35-85845 head_bytes=85828 head_chars=85810
+raw tag tokens in head (incl end): 42
+start/empty tags in head: 36
+tag counts: {'head': 1, 'meta': 14, 'title': 1, 'link': 6, 'script': 1, 'style': 3, 'color': 3, 'length-percentage': 3, 'percentage': 3, 'length': 1}
+TITLES: ['About Triangul8 — Built for Marketers, by Marketers | Triangul8']
+META count in head: 14
+charset: ['utf-8']
+viewport: ['width=device-width, initial-scale=1']
+descriptions count 1
+  desc[0] len=51: About Triangul8 — Built for Marketers, by Marketers
+robots meta: ['index, follow']
+verification IN HEAD: []
+meta name counts: {'viewport': 1, 'description': 1, 'robots': 1, 'theme-color': 1, 'twitter:card': 1, 'twitter:title': 1, 'twitter:description': 1}
+meta property counts: {'og:type': 1, 'og:url': 1, 'og:title': 1, 'og:description': 1, 'og:site_name': 1, 'og:locale': 1}
+meta http-equiv: {}
+-- OG/Twitter/meta social --
+  description = About Triangul8 — Built for Marketers, by Marketers
+  og:type = website
+  og:url = https://www.triangul8.ai/about
+  og:title = About Triangul8 — Built for Marketers, by Marketers | Triangul8
+  og:description = About Triangul8 — Built for Marketers, by Marketers
+  og:site_name = Triangul8
+  og:locale = en_US
+  twitter:card = summary
+  twitter:title = About Triangul8 — Built for Marketers, by Marketers | Triangul8
+  twitter:description = About Triangul8 — Built for Marketers, by Marketers
+LINK count in head: 6
+link rel counts: {'canonical': 1, 'alternate': 1, 'preload': 4}
+canonicals: ['https://www.triangul8.ai/about']
+icons: []
+preconnect: []
+preload/prefetch/dns: [('preload', '/_fonts/7046639103c8.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/680c9820f881.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/6ab57b19c69b.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/58ee1998cb8c.woff2', 'font', 'font/woff2')]
+stylesheets: 0
+alternate: [('application/rss+xml', '/feed.xml', None, 'Triangul8 Blog')]
+other links count 0
+STYLE blocks in head: 3 total_bytes=83152
+  style[0] attrs='' bytes=1207 chars=1192 start=2275 preview=:root {   --app-color-primary: #000C1B;   --app-color-secondary: #0674FB;   --app-color-heading: #0C
+  style[1] attrs='' bytes=62130 chars=62115 start=3482 preview=.el-accordion-item[data-open=true] .el-accordion-chevron{transform:rotate(180deg)}@keyframes swfade{
+  style[2] attrs=' id="ws-fonts"' bytes=19815 chars=19786 start=65988 preview=/* cyrillic-ext */ @font-face {   font-family: 'Inter';   font-style: normal;   font-weight: 400;   
+SCRIPT tags in head: 1
+  script[0] kind=jsonld type='application/ld+json' flags=[] blocking=False bytes=1149 src=None pos=1043
+    jsonld preview: {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.triangul8.ai/#website","url":"https://www.triangul8.ai","name":"Triangul8","publisher":{"@id":"https://www.triangul8.ai/#organization"}},{"@type":"LocalBusiness","@id":"https://www.triangul8.ai/#organization","name":"Triangul8","url":"https://www.triangul8.ai","email":"info@triangul8.com"},{"@type":"WebPage","@id":"ht
+COMMENTS in head: 0
+-- HEAD TAG ORDER (all start tags, style/script summarized) --
+    1. <head >
+    2. <meta charset="utf-8">
+    3. <meta name="viewport" content="width=device-width, initial-scale=1">
+    4. <title >
+    5. <meta name="description" content="About Triangul8 — Built for Marketers, by Marketers">
+    6. <link rel="canonical" href="https://www.triangul8.ai/about">
+    7. <meta name="robots" content="index, follow">
+    8. <meta name="theme-color" content="#000C1B">
+    9. <meta property="og:type" content="website">
+   10. <meta property="og:url" content="https://www.triangul8.ai/about">
+   11. <meta property="og:title" content="About Triangul8 — Built for Marketers, by Marketers | Triangul8">
+   12. <meta property="og:description" content="About Triangul8 — Built for Marketers, by Marketers">
+   13. <meta property="og:site_name" content="Triangul8">
+   14. <meta property="og:locale" content="en_US">
+   15. <meta name="twitter:card" content="summary">
+   16. <meta name="twitter:title" content="About Triangul8 — Built for Marketers, by Marketers | Triangul8">
+   17. <meta name="twitter:description" content="About Triangul8 — Built for Marketers, by Marketers">
+   18. <script type="application/ld+json">
+   19. <link rel="alternate" type="application/rss+xml" title="Triangul8 Blog" href="/feed.xml">
+   20. <style>
+   21. <style>
+   22. <color >
+   23. <color >
+   24. <color >
+   25. <length-percentage >
+   26. <length-percentage >
+   27. <length-percentage >
+   28. <percentage >
+   29. <percentage >
+   30. <length >
+   31. <percentage >
+   32. <link rel="preload" as="font" type="font/woff2" href="/_fonts/7046639103c8.woff2" crossorigin>
+   33. <link rel="preload" as="font" type="font/woff2" href="/_fonts/680c9820f881.woff2" crossorigin>
+   34. <link rel="preload" as="font" type="font/woff2" href="/_fonts/6ab57b19c69b.woff2" crossorigin>
+   35. <link rel="preload" as="font" type="font/woff2" href="/_fonts/58ee1998cb8c.woff2" crossorigin>
+   36. <style id="ws-fonts">
+body+rest bytes=303419
+template tags in body: 2
+  template attrs=id="ws-head-scripts" bytes=866 abspos=354347
+    CONTAINS verification or is ws-head
+<meta name="google-site-verification" content="XRKNC6mhKozAALRMZ7EAgXk_JNZLxb7WT52ZWQf8fbg" />
+<script src="https://www.googletagmanager.com/gtm.js?id=GTM-KJ499P4L" async></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="https://www.googletagmanager.com/gtag/js?id=G-EEQWX2B5QG" async></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EEQWX2B5QG');
+</script>
+<script>
+(() => {
+  const path = (location.pathname || '').replace(/\/+$/, '') || '/';
+  if (path !== '/persona-driven-content-automation-platform') return;
+  location.replace('/platform' + location.search + location.hash);
+})();
+</script>
+  template attrs=id="ws-body-scripts" bytes=12158 abspos=355213
+SCRIPT tags in body: 15
+  body-script[0] type='application/ld+json' flags=[] blocking=False src=None bytes=373 abspos=313157 reasons=['jsonld']
+    preview: {   "@context": "https://schema.org",   "@type": "BreadcrumbList",   "itemListElement": [     {       "@type": "ListItem",       "position": 1,       "name": "Home",       "item": "https://www.triangul8.com/"     },     {       "@type": "ListItem",       "position": 2,       "name": "About",       "item": "/about"     }   ] }
+  body-script[1] type='' flags=[] blocking=False src=None bytes=16143 abspos=337063 reasons=[]
+    preview: (function(){   const items = document.querySelectorAll('.simple-card,.sol-card,.persona-card,.tier-card,.founder-card,.quote-card,.prob-card,.content-block > h2');   items.forEach(el => el.classList.add('brand-reveal'));   if ('IntersectionObserver' in window) {     const io = new IntersectionObserver((entries)=>{       entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}})     },{threshold:.08,rootMargin:'0px 0px -30px 0px'});     items.forEach(el=>io.observe(el));   } else {items.forEach(el=>el.classList.add('is-visible'));} })();  /* Mega-na
+  body-script[2] type='' flags=[] blocking=False src=None bytes=858 abspos=353221 reasons=[]
+    preview: {`(function(){   var holders=document.currentScript.previousElementSibling;   if(!holders)return;   // Re-create <script> tags inside this embed as live elements so loaders run   // even when the host inserts the embed via innerHTML (server-rendered scripts   // already ran; this is the idempotency guard for the client-injection case).   holders.querySelectorAll('script').forEach(function(old){     if(old.dataset.wsRan)return; old.dataset.wsRan='1';     var s=document.createElement('script');     for(var i=0;i<old.attributes.length;i++){var a=old.attributes[i];s.setAttribute(a.name,a.value);} 
+  body-script[3] type='' flags=['async'] blocking=False src=https://www.googletagmanager.com/gtm.js?id=GTM-KJ499P4L bytes=85 abspos=354473 reasons=[]
+  body-script[4] type='' flags=[] blocking=False src=None bytes=139 abspos=354559 reasons=[]
+    preview: window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());
+  body-script[5] type='' flags=['async'] blocking=False src=https://www.googletagmanager.com/gtag/js?id=G-EEQWX2B5QG bytes=86 abspos=354699 reasons=[]
+  body-script[6] type='' flags=[] blocking=False src=None bytes=176 abspos=354786 reasons=[]
+    preview: window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());    gtag('config', 'G-EEQWX2B5QG');
+  body-script[7] type='' flags=[] blocking=False src=None bytes=239 abspos=354963 reasons=[]
+    preview: (() => {   const path = (location.pathname || '').replace(/\/+$/, '') || '/';   if (path !== '/persona-driven-content-automation-platform') return;   location.replace('/platform' + location.search + location.hash); })();
+  body-script[8] type='' flags=[] blocking=True src=https://pins.sulus.ai/widget.js bytes=108 abspos=355244 reasons=[]
+  body-script[9] type='' flags=[] blocking=False src=None bytes=5770 abspos=355353 reasons=[]
+    preview: (() => {   if (window.__t8Pins20261021) return;   window.__t8Pins20261021 = 1;    const css = `   .wordmark img, footer .wordmark img{border:0!important;outline:0!important;box-shadow:none!important;-webkit-backface-visibility:hidden;backface-visibility:hidden;}   .btn{-webkit-backface-visibility:hidden;backface-visibility:hidden;transform:translateZ(0);}   .btn-primary{border:0!important;background-clip:padding-box!important;}   .brand-page .nav-links.nav-open{     display:flex!important;position:absolute!important;top:64px!important;left:0!important;right:0!important;     background:#0B1E38!
+  body-script[10] type='' flags=[] blocking=False src=None bytes=3128 abspos=361124 reasons=[]
+    preview: (() => {   if (window.__t8Pins20261025c) return;   window.__t8Pins20261025c = 1;    const css = `   /* Jesse about: remove duplicate brand/cert walls (keep logo-group) */   .brand-group, .cert-group { display: none !important; }    /* Persona Engine: expanded messaging — channel column + row sync */   .pe-persona-grid {     align-items: stretch !important;   }   .pe-persona-grid > .pe-card,   .pe-persona-grid > article.pe-card {     display: flex !important;     flex-direction: column !important;     height: 100% !important;   }   .pe-card .pe-msgs,   .pe-msgs.is-open,   .pe-msgs-toggle[open] 
+  body-script[11] type='' flags=[] blocking=False src=None bytes=864 abspos=364253 reasons=[]
+    preview: (() => {   if (window.__t8FooterLogo20261025) return;   window.__t8FooterLogo20261025 = 1;   const css = `   footer .wordmark{     display:inline-block!important;     line-height:0!important;     overflow:hidden!important;     max-width:100%;   }   footer .wordmark img,   .foot-col .wordmark img{     border:0!important;     outline:0!important;     box-shadow:none!important;     background:transparent!important;     -webkit-backface-visibility:hidden;     backface-visibility:hidden;     transform:translateZ(0);     /* crop hairline fringe baked into dark-bg logo asset */     clip-path:inset(0 
+  body-script[12] type='' flags=[] blocking=False src=None bytes=2242 abspos=365118 reasons=[]
+    preview: (() => {   if (window.__t8CardVCenter20261025c) return;   window.__t8CardVCenter20261025c = 1;   var css = [     '.card-grid{align-items:stretch!important;}',     '.card-grid > .simple-card,.card-grid > a.simple-card,.tier-grid > .tier-card,.persona-grid > .persona-card,.founder-grid > .founder-card,.prob-solve > .prob-card,.method-step{display:flex!important;flex-direction:column!important;justify-content:center!important;align-self:stretch!important;height:100%!important;box-sizing:border-box!important;}',     '.card-grid > .simple-card,.card-grid > a.simple-card{align-items:flex-start!impor
+  body-script[13] type='' flags=[] blocking=False src=None bytes=20439 abspos=367371 reasons=['ws-head-scripts']
+    preview: (function(){const tenantSlug = "triangul8-launch"; const enableConsent = false; const metricsUrl = "https://sites.futureassistant.ai"; const abImpression = null; const abPick = null; const recordNotFound = false; const firstPartyAnalytics = false;    (function () {     // A/B client weighted-pick + sticky-cookie redirect. CONTROL/base page only     // (abPick is set there; variant routes + untested pages leave it null). This     // runs FIRST and, when it decides to redirect, returns immediately so the     // impression beacon never fires on a page the visitor is leaving (no     // double-beac
+  body-script[14] type='' flags=[] blocking=False src=None bytes=1102 abspos=387913 reasons=[]
+    preview: (function () {     var nodes = document.querySelectorAll("[data-ws-animate]");     if (!nodes.length) return;      // Reduced motion (or no IntersectionObserver): reveal immediately. The CSS     // already forces visibility under prefers-reduced-motion; adding the class     // here keeps state consistent and covers the no-IO fallback.     var reduce =       window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;     if (reduce || !("IntersectionObserver" in window)) {       Array.prototype.forEach.call(nodes, function (el) {         el.classList.add("ws-visible");  
+JSON-LD blocks: 2
+  jsonld[0] in_head=True bytes=1099 pos=1078
+    parsed OK type=None
+    keys=['@context', '@graph']
+    core={"@context": "https://schema.org"}
+  jsonld[1] in_head=False bytes=327 pos=313157
+    parsed OK type=BreadcrumbList
+    keys=['@context', '@type', 'itemListElement']
+    core={"@context": "https://schema.org", "@type": "BreadcrumbList"}
+verification string count: 1 positions: [354390]
+  in head element: []; after head: [354390]
+noscript blocks: 1
+  noscript: <style>[data-ws-animate]{opacity:1 !important;transform:none !important;}</style>
+head newlines=614 multi-space-runs=0
+================================================================================
+PAGE: pricing  bytes=412919
+html: <html lang="en-US">
+head offsets 35-85760 head_bytes=85743 head_chars=85725
+raw tag tokens in head (incl end): 42
+start/empty tags in head: 36
+tag counts: {'head': 1, 'meta': 14, 'title': 1, 'link': 6, 'script': 1, 'style': 3, 'color': 3, 'length-percentage': 3, 'percentage': 3, 'length': 1}
+TITLES: ['Packages — Persona-Powered Content Plans | Triangul8']
+META count in head: 14
+charset: ['utf-8']
+viewport: ['width=device-width, initial-scale=1']
+descriptions count 1
+  desc[0] len=40: Packages — Persona-Powered Content Plans
+robots meta: ['index, follow']
+verification IN HEAD: []
+meta name counts: {'viewport': 1, 'description': 1, 'robots': 1, 'theme-color': 1, 'twitter:card': 1, 'twitter:title': 1, 'twitter:description': 1}
+meta property counts: {'og:type': 1, 'og:url': 1, 'og:title': 1, 'og:description': 1, 'og:site_name': 1, 'og:locale': 1}
+meta http-equiv: {}
+-- OG/Twitter/meta social --
+  description = Packages — Persona-Powered Content Plans
+  og:type = website
+  og:url = https://www.triangul8.ai/pricing
+  og:title = Packages — Persona-Powered Content Plans | Triangul8
+  og:description = Packages — Persona-Powered Content Plans
+  og:site_name = Triangul8
+  og:locale = en_US
+  twitter:card = summary
+  twitter:title = Packages — Persona-Powered Content Plans | Triangul8
+  twitter:description = Packages — Persona-Powered Content Plans
+LINK count in head: 6
+link rel counts: {'canonical': 1, 'alternate': 1, 'preload': 4}
+canonicals: ['https://www.triangul8.ai/pricing']
+icons: []
+preconnect: []
+preload/prefetch/dns: [('preload', '/_fonts/7046639103c8.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/680c9820f881.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/6ab57b19c69b.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/58ee1998cb8c.woff2', 'font', 'font/woff2')]
+stylesheets: 0
+alternate: [('application/rss+xml', '/feed.xml', None, 'Triangul8 Blog')]
+other links count 0
+STYLE blocks in head: 3 total_bytes=83152
+  style[0] attrs='' bytes=1207 chars=1192 start=2190 preview=:root {   --app-color-primary: #000C1B;   --app-color-secondary: #0674FB;   --app-color-heading: #0C
+  style[1] attrs='' bytes=62130 chars=62115 start=3397 preview=.el-accordion-item[data-open=true] .el-accordion-chevron{transform:rotate(180deg)}@keyframes swfade{
+  style[2] attrs=' id="ws-fonts"' bytes=19815 chars=19786 start=65903 preview=/* cyrillic-ext */ @font-face {   font-family: 'Inter';   font-style: normal;   font-weight: 400;   
+SCRIPT tags in head: 1
+  script[0] kind=jsonld type='application/ld+json' flags=[] blocking=False bytes=1126 src=None pos=981
+    jsonld preview: {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.triangul8.ai/#website","url":"https://www.triangul8.ai","name":"Triangul8","publisher":{"@id":"https://www.triangul8.ai/#organization"}},{"@type":"LocalBusiness","@id":"https://www.triangul8.ai/#organization","name":"Triangul8","url":"https://www.triangul8.ai","email":"info@triangul8.com"},{"@type":"WebPage","@id":"ht
+COMMENTS in head: 0
+-- HEAD TAG ORDER (all start tags, style/script summarized) --
+    1. <head >
+    2. <meta charset="utf-8">
+    3. <meta name="viewport" content="width=device-width, initial-scale=1">
+    4. <title >
+    5. <meta name="description" content="Packages — Persona-Powered Content Plans">
+    6. <link rel="canonical" href="https://www.triangul8.ai/pricing">
+    7. <meta name="robots" content="index, follow">
+    8. <meta name="theme-color" content="#000C1B">
+    9. <meta property="og:type" content="website">
+   10. <meta property="og:url" content="https://www.triangul8.ai/pricing">
+   11. <meta property="og:title" content="Packages — Persona-Powered Content Plans | Triangul8">
+   12. <meta property="og:description" content="Packages — Persona-Powered Content Plans">
+   13. <meta property="og:site_name" content="Triangul8">
+   14. <meta property="og:locale" content="en_US">
+   15. <meta name="twitter:card" content="summary">
+   16. <meta name="twitter:title" content="Packages — Persona-Powered Content Plans | Triangul8">
+   17. <meta name="twitter:description" content="Packages — Persona-Powered Content Plans">
+   18. <script type="application/ld+json">
+   19. <link rel="alternate" type="application/rss+xml" title="Triangul8 Blog" href="/feed.xml">
+   20. <style>
+   21. <style>
+   22. <color >
+   23. <color >
+   24. <color >
+   25. <length-percentage >
+   26. <length-percentage >
+   27. <length-percentage >
+   28. <percentage >
+   29. <percentage >
+   30. <length >
+   31. <percentage >
+   32. <link rel="preload" as="font" type="font/woff2" href="/_fonts/7046639103c8.woff2" crossorigin>
+   33. <link rel="preload" as="font" type="font/woff2" href="/_fonts/680c9820f881.woff2" crossorigin>
+   34. <link rel="preload" as="font" type="font/woff2" href="/_fonts/6ab57b19c69b.woff2" crossorigin>
+   35. <link rel="preload" as="font" type="font/woff2" href="/_fonts/58ee1998cb8c.woff2" crossorigin>
+   36. <style id="ws-fonts">
+body+rest bytes=327141
+template tags in body: 2
+  template attrs=id="ws-head-scripts" bytes=866 abspos=377982
+    CONTAINS verification or is ws-head
+<meta name="google-site-verification" content="XRKNC6mhKozAALRMZ7EAgXk_JNZLxb7WT52ZWQf8fbg" />
+<script src="https://www.googletagmanager.com/gtm.js?id=GTM-KJ499P4L" async></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="https://www.googletagmanager.com/gtag/js?id=G-EEQWX2B5QG" async></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EEQWX2B5QG');
+</script>
+<script>
+(() => {
+  const path = (location.pathname || '').replace(/\/+$/, '') || '/';
+  if (path !== '/persona-driven-content-automation-platform') return;
+  location.replace('/platform' + location.search + location.hash);
+})();
+</script>
+  template attrs=id="ws-body-scripts" bytes=12158 abspos=378848
+SCRIPT tags in body: 16
+  body-script[0] type='application/ld+json' flags=[] blocking=False src=None bytes=377 abspos=313080 reasons=['jsonld']
+    preview: {   "@context": "https://schema.org",   "@type": "BreadcrumbList",   "itemListElement": [     {       "@type": "ListItem",       "position": 1,       "name": "Home",       "item": "https://www.triangul8.com/"     },     {       "@type": "ListItem",       "position": 2,       "name": "Pricing",       "item": "/pricing"     }   ] }
+  body-script[1] type='application/ld+json' flags=[] blocking=False src=None bytes=4408 abspos=313458 reasons=['jsonld']
+    preview: {   "@context": "https://schema.org",   "@type": "FAQPage",   "mainEntity": [     {       "@type": "Question",       "name": "How does Triangul8 pricing work?",       "acceptedAnswer": {         "@type": "Answer",         "text": "Triangul8 is sold as four packages \u2014 Core, Growth, Scale, and Enterprise \u2014 that differ by how many marketing channels you run, how many active personas you can maintain, and your content volume. Each is a flat annual agreement with a one-time implementation, scoped on a short call so you're quoted against your actual catalog and channel needs rather than a 
+  body-script[2] type='' flags=[] blocking=False src=None bytes=16143 abspos=360692 reasons=[]
+    preview: (function(){   const items = document.querySelectorAll('.simple-card,.sol-card,.persona-card,.tier-card,.founder-card,.quote-card,.prob-card,.content-block > h2');   items.forEach(el => el.classList.add('brand-reveal'));   if ('IntersectionObserver' in window) {     const io = new IntersectionObserver((entries)=>{       entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}})     },{threshold:.08,rootMargin:'0px 0px -30px 0px'});     items.forEach(el=>io.observe(el));   } else {items.forEach(el=>el.classList.add('is-visible'));} })();  /* Mega-na
+  body-script[3] type='' flags=[] blocking=False src=None bytes=858 abspos=376850 reasons=[]
+    preview: {`(function(){   var holders=document.currentScript.previousElementSibling;   if(!holders)return;   // Re-create <script> tags inside this embed as live elements so loaders run   // even when the host inserts the embed via innerHTML (server-rendered scripts   // already ran; this is the idempotency guard for the client-injection case).   holders.querySelectorAll('script').forEach(function(old){     if(old.dataset.wsRan)return; old.dataset.wsRan='1';     var s=document.createElement('script');     for(var i=0;i<old.attributes.length;i++){var a=old.attributes[i];s.setAttribute(a.name,a.value);} 
+  body-script[4] type='' flags=['async'] blocking=False src=https://www.googletagmanager.com/gtm.js?id=GTM-KJ499P4L bytes=85 abspos=378108 reasons=[]
+  body-script[5] type='' flags=[] blocking=False src=None bytes=139 abspos=378194 reasons=[]
+    preview: window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());
+  body-script[6] type='' flags=['async'] blocking=False src=https://www.googletagmanager.com/gtag/js?id=G-EEQWX2B5QG bytes=86 abspos=378334 reasons=[]
+  body-script[7] type='' flags=[] blocking=False src=None bytes=176 abspos=378421 reasons=[]
+    preview: window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());    gtag('config', 'G-EEQWX2B5QG');
+  body-script[8] type='' flags=[] blocking=False src=None bytes=239 abspos=378598 reasons=[]
+    preview: (() => {   const path = (location.pathname || '').replace(/\/+$/, '') || '/';   if (path !== '/persona-driven-content-automation-platform') return;   location.replace('/platform' + location.search + location.hash); })();
+  body-script[9] type='' flags=[] blocking=True src=https://pins.sulus.ai/widget.js bytes=108 abspos=378879 reasons=[]
+  body-script[10] type='' flags=[] blocking=False src=None bytes=5770 abspos=378988 reasons=[]
+    preview: (() => {   if (window.__t8Pins20261021) return;   window.__t8Pins20261021 = 1;    const css = `   .wordmark img, footer .wordmark img{border:0!important;outline:0!important;box-shadow:none!important;-webkit-backface-visibility:hidden;backface-visibility:hidden;}   .btn{-webkit-backface-visibility:hidden;backface-visibility:hidden;transform:translateZ(0);}   .btn-primary{border:0!important;background-clip:padding-box!important;}   .brand-page .nav-links.nav-open{     display:flex!important;position:absolute!important;top:64px!important;left:0!important;right:0!important;     background:#0B1E38!
+  body-script[11] type='' flags=[] blocking=False src=None bytes=3128 abspos=384759 reasons=[]
+    preview: (() => {   if (window.__t8Pins20261025c) return;   window.__t8Pins20261025c = 1;    const css = `   /* Jesse about: remove duplicate brand/cert walls (keep logo-group) */   .brand-group, .cert-group { display: none !important; }    /* Persona Engine: expanded messaging — channel column + row sync */   .pe-persona-grid {     align-items: stretch !important;   }   .pe-persona-grid > .pe-card,   .pe-persona-grid > article.pe-card {     display: flex !important;     flex-direction: column !important;     height: 100% !important;   }   .pe-card .pe-msgs,   .pe-msgs.is-open,   .pe-msgs-toggle[open] 
+  body-script[12] type='' flags=[] blocking=False src=None bytes=864 abspos=387888 reasons=[]
+    preview: (() => {   if (window.__t8FooterLogo20261025) return;   window.__t8FooterLogo20261025 = 1;   const css = `   footer .wordmark{     display:inline-block!important;     line-height:0!important;     overflow:hidden!important;     max-width:100%;   }   footer .wordmark img,   .foot-col .wordmark img{     border:0!important;     outline:0!important;     box-shadow:none!important;     background:transparent!important;     -webkit-backface-visibility:hidden;     backface-visibility:hidden;     transform:translateZ(0);     /* crop hairline fringe baked into dark-bg logo asset */     clip-path:inset(0 
+  body-script[13] type='' flags=[] blocking=False src=None bytes=2242 abspos=388753 reasons=[]
+    preview: (() => {   if (window.__t8CardVCenter20261025c) return;   window.__t8CardVCenter20261025c = 1;   var css = [     '.card-grid{align-items:stretch!important;}',     '.card-grid > .simple-card,.card-grid > a.simple-card,.tier-grid > .tier-card,.persona-grid > .persona-card,.founder-grid > .founder-card,.prob-solve > .prob-card,.method-step{display:flex!important;flex-direction:column!important;justify-content:center!important;align-self:stretch!important;height:100%!important;box-sizing:border-box!important;}',     '.card-grid > .simple-card,.card-grid > a.simple-card{align-items:flex-start!impor
+  body-script[14] type='' flags=[] blocking=False src=None bytes=20439 abspos=391006 reasons=['ws-head-scripts']
+    preview: (function(){const tenantSlug = "triangul8-launch"; const enableConsent = false; const metricsUrl = "https://sites.futureassistant.ai"; const abImpression = null; const abPick = null; const recordNotFound = false; const firstPartyAnalytics = false;    (function () {     // A/B client weighted-pick + sticky-cookie redirect. CONTROL/base page only     // (abPick is set there; variant routes + untested pages leave it null). This     // runs FIRST and, when it decides to redirect, returns immediately so the     // impression beacon never fires on a page the visitor is leaving (no     // double-beac
+JSON-LD blocks: 3
+  jsonld[0] in_head=True bytes=1076 pos=1016
+    parsed OK type=None
+    keys=['@context', '@graph']
+    core={"@context": "https://schema.org"}
+  jsonld[1] in_head=False bytes=331 pos=313080
+    parsed OK type=BreadcrumbList
+    keys=['@context', '@type', 'itemListElement']
+    core={"@context": "https://schema.org", "@type": "BreadcrumbList"}
+  jsonld[2] in_head=False bytes=4362 pos=313458
+    parsed OK type=FAQPage
+    keys=['@context', '@type', 'mainEntity']
+    core={"@context": "https://schema.org", "@type": "FAQPage"}
+verification string count: 1 positions: [378025]
+  in head element: []; after head: [378025]
+noscript blocks: 1
+  noscript: <style>[data-ws-animate]{opacity:1 !important;transform:none !important;}</style>
+head newlines=614 multi-space-runs=0
+================================================================================
+PAGE: platform  bytes=427497
+html: <html lang="en-US">
+head offsets 35-85803 head_bytes=85786 head_chars=85768
+raw tag tokens in head (incl end): 42
+start/empty tags in head: 36
+tag counts: {'head': 1, 'meta': 14, 'title': 1, 'link': 6, 'script': 1, 'style': 3, 'color': 3, 'length-percentage': 3, 'percentage': 3, 'length': 1}
+TITLES: ['Platform — How Persona-Powered Content Works | Triangul8']
+META count in head: 14
+charset: ['utf-8']
+viewport: ['width=device-width, initial-scale=1']
+descriptions count 1
+  desc[0] len=44: Platform — How Persona-Powered Content Works
+robots meta: ['index, follow']
+verification IN HEAD: []
+meta name counts: {'viewport': 1, 'description': 1, 'robots': 1, 'theme-color': 1, 'twitter:card': 1, 'twitter:title': 1, 'twitter:description': 1}
+meta property counts: {'og:type': 1, 'og:url': 1, 'og:title': 1, 'og:description': 1, 'og:site_name': 1, 'og:locale': 1}
+meta http-equiv: {}
+-- OG/Twitter/meta social --
+  description = Platform — How Persona-Powered Content Works
+  og:type = website
+  og:url = https://www.triangul8.ai/platform
+  og:title = Platform — How Persona-Powered Content Works | Triangul8
+  og:description = Platform — How Persona-Powered Content Works
+  og:site_name = Triangul8
+  og:locale = en_US
+  twitter:card = summary
+  twitter:title = Platform — How Persona-Powered Content Works | Triangul8
+  twitter:description = Platform — How Persona-Powered Content Works
+LINK count in head: 6
+link rel counts: {'canonical': 1, 'alternate': 1, 'preload': 4}
+canonicals: ['https://www.triangul8.ai/platform']
+icons: []
+preconnect: []
+preload/prefetch/dns: [('preload', '/_fonts/7046639103c8.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/680c9820f881.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/6ab57b19c69b.woff2', 'font', 'font/woff2'), ('preload', '/_fonts/58ee1998cb8c.woff2', 'font', 'font/woff2')]
+stylesheets: 0
+alternate: [('application/rss+xml', '/feed.xml', None, 'Triangul8 Blog')]
+other links count 0
+STYLE blocks in head: 3 total_bytes=83152
+  style[0] attrs='' bytes=1207 chars=1192 start=2233 preview=:root {   --app-color-primary: #000C1B;   --app-color-secondary: #0674FB;   --app-color-heading: #0C
+  style[1] attrs='' bytes=62130 chars=62115 start=3440 preview=.el-accordion-item[data-open=true] .el-accordion-chevron{transform:rotate(180deg)}@keyframes swfade{
+  style[2] attrs=' id="ws-fonts"' bytes=19815 chars=19786 start=65946 preview=/* cyrillic-ext */ @font-face {   font-family: 'Inter';   font-style: normal;   font-weight: 400;   
+SCRIPT tags in head: 1
+  script[0] kind=jsonld type='application/ld+json' flags=[] blocking=False bytes=1143 src=None pos=1007
+    jsonld preview: {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.triangul8.ai/#website","url":"https://www.triangul8.ai","name":"Triangul8","publisher":{"@id":"https://www.triangul8.ai/#organization"}},{"@type":"LocalBusiness","@id":"https://www.triangul8.ai/#organization","name":"Triangul8","url":"https://www.triangul8.ai","email":"info@triangul8.com"},{"@type":"WebPage","@id":"ht
+COMMENTS in head: 0
+-- HEAD TAG ORDER (all start tags, style/script summarized) --
+    1. <head >
+    2. <meta charset="utf-8">
+    3. <meta name="viewport" content="width=device-width, initial-scale=1">
+    4. <title >
+    5. <meta name="description" content="Platform — How Persona-Powered Content Works">
+    6. <link rel="canonical" href="https://www.triangul8.ai/platform">
+    7. <meta name="robots" content="index, follow">
+    8. <meta name="theme-color" content="#000C1B">
+    9. <meta property="og:type" content="website">
+   10. <meta property="og:url" content="https://www.triangul8.ai/platform">
+   11. <meta property="og:title" content="Platform — How Persona-Powered Content Works | Triangul8">
+   12. <meta property="og:description" content="Platform — How Persona-Powered Content Works">
+   13. <meta property="og:site_name" content="Triangul8">
+   14. <meta property="og:locale" content="en_US">
+   15. <meta name="twitter:card" content="summary">
+   16. <meta name="twitter:title" content="Platform — How Persona-Powered Content Works | Triangul8">
+   17. <meta name="twitter:description" content="Platform — How Persona-Powered Content Works">
+   18. <script type="application/ld+json">
+   19. <link rel="alternate" type="application/rss+xml" title="Triangul8 Blog" href="/feed.xml">
+   20. <style>
+   21. <style>
+   22. <color >
+   23. <color >
+   24. <color >
+   25. <length-percentage >
+   26. <length-percentage >
+   27. <length-percentage >
+   28. <percentage >
+   29. <percentage >
+   30. <length >
+   31. <percentage >
+   32. <link rel="preload" as="font" type="font/woff2" href="/_fonts/7046639103c8.woff2" crossorigin>
+   33. <link rel="preload" as="font" type="font/woff2" href="/_fonts/680c9820f881.woff2" crossorigin>
+   34. <link rel="preload" as="font" type="font/woff2" href="/_fonts/6ab57b19c69b.woff2" crossorigin>
+   35. <link rel="preload" as="font" type="font/woff2" href="/_fonts/58ee1998cb8c.woff2" crossorigin>
+   36. <style id="ws-fonts">
+body+rest bytes=341676
+template tags in body: 2
+  template attrs=id="ws-head-scripts" bytes=866 abspos=392551
+    CONTAINS verification or is ws-head
+<meta name="google-site-verification" content="XRKNC6mhKozAALRMZ7EAgXk_JNZLxb7WT52ZWQf8fbg" />
+<script src="https://www.googletagmanager.com/gtm.js?id=GTM-KJ499P4L" async></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="https://www.googletagmanager.com/gtag/js?id=G-EEQWX2B5QG" async></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EEQWX2B5QG');
+</script>
+<script>
+(() => {
+  const path = (location.pathname || '').replace(/\/+$/, '') || '/';
+  if (path !== '/persona-driven-content-automation-platform') return;
+  location.replace('/platform' + location.search + location.hash);
+})();
+</script>
+  template attrs=id="ws-body-scripts" bytes=12158 abspos=393417
+SCRIPT tags in body: 16
+  body-script[0] type='application/ld+json' flags=[] blocking=False src=None bytes=379 abspos=313127 reasons=['jsonld']
+    preview: {   "@context": "https://schema.org",   "@type": "BreadcrumbList",   "itemListElement": [     {       "@type": "ListItem",       "position": 1,       "name": "Home",       "item": "https://www.triangul8.com/"     },     {       "@type": "ListItem",       "position": 2,       "name": "Platform",       "item": "/platform"     }   ] }
+  body-script[1] type='application/ld+json' flags=[] blocking=False src=None bytes=6197 abspos=313507 reasons=['jsonld']
+    preview: {   "@context": "https://schema.org",   "@type": "FAQPage",   "mainEntity": [     {       "@type": "Question",       "name": "What is a persona-powered content development solution?",       "acceptedAnswer": {         "@type": "Answer",         "text": "It's a system that builds content around real, data-verified customer personas instead of a generic audience or a writer's best guess. Triangul8 ingests your first-party data, clusters it into statistically-valid personas, then writes, scores, and publishes content for each persona across every channel - SEO, AEO/GEO, website, social, paid medi
+  body-script[2] type='' flags=[] blocking=False src=None bytes=16143 abspos=375258 reasons=[]
+    preview: (function(){   const items = document.querySelectorAll('.simple-card,.sol-card,.persona-card,.tier-card,.founder-card,.quote-card,.prob-card,.content-block > h2');   items.forEach(el => el.classList.add('brand-reveal'));   if ('IntersectionObserver' in window) {     const io = new IntersectionObserver((entries)=>{       entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}})     },{threshold:.08,rootMargin:'0px 0px -30px 0px'});     items.forEach(el=>io.observe(el));   } else {items.forEach(el=>el.classList.add('is-visible'));} })();  /* Mega-na
+  body-script[3] type='' flags=[] blocking=False src=None bytes=858 abspos=391416 reasons=[]
+    preview: {`(function(){   var holders=document.currentScript.previousElementSibling;   if(!holders)return;   // Re-create <script> tags inside this embed as live elements so loaders run   // even when the host inserts the embed via innerHTML (server-rendered scripts   // already ran; this is the idempotency guard for the client-injection case).   holders.querySelectorAll('script').forEach(function(old){     if(old.dataset.wsRan)return; old.dataset.wsRan='1';     var s=document.createElement('script');     for(var i=0;i<old.attributes.length;i++){var a=old.attributes[i];s.setAttribute(a.name,a.value);} 
+  body-script[4] type='' flags=['async'] blocking=False src=https://www.googletagmanager.com/gtm.js?id=GTM-KJ499P4L bytes=85 abspos=392677 reasons=[]
+  body-script[5] type='' flags=[] blocking=False src=None bytes=139 abspos=392763 reasons=[]
+    preview: window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());
+  body-script[6] type='' flags=['async'] blocking=False src=https://www.googletagmanager.com/gtag/js?id=G-EEQWX2B5QG bytes=86 abspos=392903 reasons=[]
+  body-script[7] type='' flags=[] blocking=False src=None bytes=176 abspos=392990 reasons=[]
+    preview: window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());    gtag('config', 'G-EEQWX2B5QG');
+  body-script[8] type='' flags=[] blocking=False src=None bytes=239 abspos=393167 reasons=[]
+    preview: (() => {   const path = (location.pathname || '').replace(/\/+$/, '') || '/';   if (path !== '/persona-driven-content-automation-platform') return;   location.replace('/platform' + location.search + location.hash); })();
+  body-script[9] type='' flags=[] blocking=True src=https://pins.sulus.ai/widget.js bytes=108 abspos=393448 reasons=[]
+  body-script[10] type='' flags=[] blocking=False src=None bytes=5770 abspos=393557 reasons=[]
+    preview: (() => {   if (window.__t8Pins20261021) return;   window.__t8Pins20261021 = 1;    const css = `   .wordmark img, footer .wordmark img{border:0!important;outline:0!important;box-shadow:none!important;-webkit-backface-visibility:hidden;backface-visibility:hidden;}   .btn{-webkit-backface-visibility:hidden;backface-visibility:hidden;transform:translateZ(0);}   .btn-primary{border:0!important;background-clip:padding-box!important;}   .brand-page .nav-links.nav-open{     display:flex!important;position:absolute!important;top:64px!important;left:0!important;right:0!important;     background:#0B1E38!
+  body-script[11] type='' flags=[] blocking=False src=None bytes=3128 abspos=399328 reasons=[]
+    preview: (() => {   if (window.__t8Pins20261025c) return;   window.__t8Pins20261025c = 1;    const css = `   /* Jesse about: remove duplicate brand/cert walls (keep logo-group) */   .brand-group, .cert-group { display: none !important; }    /* Persona Engine: expanded messaging — channel column + row sync */   .pe-persona-grid {     align-items: stretch !important;   }   .pe-persona-grid > .pe-card,   .pe-persona-grid > article.pe-card {     display: flex !important;     flex-direction: column !important;     height: 100% !important;   }   .pe-card .pe-msgs,   .pe-msgs.is-open,   .pe-msgs-toggle[open] 
+  body-script[12] type='' flags=[] blocking=False src=None bytes=864 abspos=402457 reasons=[]
+    preview: (() => {   if (window.__t8FooterLogo20261025) return;   window.__t8FooterLogo20261025 = 1;   const css = `   footer .wordmark{     display:inline-block!important;     line-height:0!important;     overflow:hidden!important;     max-width:100%;   }   footer .wordmark img,   .foot-col .wordmark img{     border:0!important;     outline:0!important;     box-shadow:none!important;     background:transparent!important;     -webkit-backface-visibility:hidden;     backface-visibility:hidden;     transform:translateZ(0);     /* crop hairline fringe baked into dark-bg logo asset */     clip-path:inset(0 
+  body-script[13] type='' flags=[] blocking=False src=None bytes=2242 abspos=403322 reasons=[]
+    preview: (() => {   if (window.__t8CardVCenter20261025c) return;   window.__t8CardVCenter20261025c = 1;   var css = [     '.card-grid{align-items:stretch!important;}',     '.card-grid > .simple-card,.card-grid > a.simple-card,.tier-grid > .tier-card,.persona-grid > .persona-card,.founder-grid > .founder-card,.prob-solve > .prob-card,.method-step{display:flex!important;flex-direction:column!important;justify-content:center!important;align-self:stretch!important;height:100%!important;box-sizing:border-box!important;}',     '.card-grid > .simple-card,.card-grid > a.simple-card{align-items:flex-start!impor
+  body-script[14] type='' flags=[] blocking=False src=None bytes=20439 abspos=405575 reasons=['ws-head-scripts']
+    preview: (function(){const tenantSlug = "triangul8-launch"; const enableConsent = false; const metricsUrl = "https://sites.futureassistant.ai"; const abImpression = null; const abPick = null; const recordNotFound = false; const firstPartyAnalytics = false;    (function () {     // A/B client weighted-pick + sticky-cookie redirect. CONTROL/base page only     // (abPick is set there; variant routes + untested pages leave it null). This     // runs FIRST and, when it decides to redirect, returns immediately so the     // impression beacon never fires on a page the visitor is leaving (no     // double-beac
+JSON-LD blocks: 3
+  jsonld[0] in_head=True bytes=1093 pos=1042
+    parsed OK type=None
+    keys=['@context', '@graph']
+    core={"@context": "https://schema.org"}
+  jsonld[1] in_head=False bytes=333 pos=313127
+    parsed OK type=BreadcrumbList
+    keys=['@context', '@type', 'itemListElement']
+    core={"@context": "https://schema.org", "@type": "BreadcrumbList"}
+  jsonld[2] in_head=False bytes=6151 pos=313507
+    parsed OK type=FAQPage
+    keys=['@context', '@type', 'mainEntity']
+    core={"@context": "https://schema.org", "@type": "FAQPage"}
+verification string count: 1 positions: [392594]
+  in head element: []; after head: [392594]
+noscript blocks: 1
+  noscript: <style>[data-ws-animate]{opacity:1 !important;transform:none !important;}</style>
+head newlines=614 multi-space-runs=0
+
+======= CROSS PAGE TITLE/CANONICAL/DESC =======
+{'name': 'twitter:description', 'total_bytes': 455264, 'head_bytes': 85583, 'titles': ['Persona-Powered Content Development Platform | Triangul8'], 'canonicals': ['https://www.triangul8.ai'], 'descriptions': ['Persona-Powered Content Development Platform'], 'verification_in_head': [], 'start_tag_count': 36}
+{'name': 'twitter:description', 'total_bytes': 389282, 'head_bytes': 85828, 'titles': ['About Triangul8 — Built for Marketers, by Marketers | Triangul8'], 'canonicals': ['https://www.triangul8.ai/about'], 'descriptions': ['About Triangul8 — Built for Marketers, by Marketers'], 'verification_in_head': [], 'start_tag_count': 36}
+{'name': 'twitter:description', 'total_bytes': 412919, 'head_bytes': 85743, 'titles': ['Packages — Persona-Powered Content Plans | Triangul8'], 'canonicals': ['https://www.triangul8.ai/pricing'], 'descriptions': ['Packages — Persona-Powered Content Plans'], 'verification_in_head': [], 'start_tag_count': 36}
+{'name': 'twitter:description', 'total_bytes': 427497, 'head_bytes': 85786, 'titles': ['Platform — How Persona-Powered Content Works | Triangul8'], 'canonicals': ['https://www.triangul8.ai/platform'], 'descriptions': ['Platform — How Persona-Powered Content Works'], 'verification_in_head': [], 'start_tag_count': 36}

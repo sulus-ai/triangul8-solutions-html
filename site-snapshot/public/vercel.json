@@ -1,0 +1,4776 @@
+{
+  "redirects": [
+    {
+      "source": "/about-company",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-jesse-farley",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-content-and-search-rankings",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/behavioral-segmentation-vs-demographic-segmentation",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-bloat-is-a-visibility-problem",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-governance-at-scale",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cosmetic-kpis-vs-revenue",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/first-party-data-strategy-for-retail",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-many-personas-should-you-have",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-build-buyer-personas-from-customer-data",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/marketing-tech-stack-consolidation",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/product-page-seo-at-catalog-scale",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/stop-chasing-the-shiny-lure",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-case-for-real-data-personas",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-nine-tools-problem",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-generative-engine-optimization",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-your-content-isnt-converting",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email-marketing",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/marketing-automation",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/paid-media",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/persona-engine",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/seo-aeo-geo",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/social-media",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/website-content",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-agencies",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-b2b",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-email",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-marketplaces",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-paid-social",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-seo-geo",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-enterprise",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-manufacturer-dtc",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-pdp-category-content",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-amazon-seller-central",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-ads",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-search-console",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-klaviyo",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-meta-ads",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-salesforce",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-shopify",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-the-trade-desk",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-tiktok-shop",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/persona-driven-content-automation-platform",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-core",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-enterprise",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-growth",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-scale",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-email",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-marketing-automation",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-on-page-content",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-paid-media",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-social",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-company/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-company.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-jesse-farley/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-jesse-farley.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-content-and-search-rankings/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-content-and-search-rankings.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/behavioral-segmentation-vs-demographic-segmentation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/behavioral-segmentation-vs-demographic-segmentation.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-bloat-is-a-visibility-problem/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-bloat-is-a-visibility-problem.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-governance-at-scale/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-governance-at-scale.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cosmetic-kpis-vs-revenue/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cosmetic-kpis-vs-revenue.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/first-party-data-strategy-for-retail/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/first-party-data-strategy-for-retail.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-many-personas-should-you-have/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-many-personas-should-you-have.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-build-buyer-personas-from-customer-data/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-build-buyer-personas-from-customer-data.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/marketing-tech-stack-consolidation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/marketing-tech-stack-consolidation.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/product-page-seo-at-catalog-scale/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/product-page-seo-at-catalog-scale.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/stop-chasing-the-shiny-lure/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/stop-chasing-the-shiny-lure.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-case-for-real-data-personas/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-case-for-real-data-personas.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-nine-tools-problem/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-nine-tools-problem.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-generative-engine-optimization/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-generative-engine-optimization.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-your-content-isnt-converting/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-your-content-isnt-converting.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email-marketing/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email-marketing.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/marketing-automation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/marketing-automation.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/paid-media/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/paid-media.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/persona-engine/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/persona-engine.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/seo-aeo-geo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/seo-aeo-geo.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/social-media/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/social-media.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/website-content/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/website-content.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-agencies/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-agencies.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-b2b/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-b2b.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-email/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-email.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-marketplaces/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-marketplaces.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-paid-social/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-paid-social.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-seo-geo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-seo-geo.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-enterprise/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-enterprise.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-manufacturer-dtc/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-manufacturer-dtc.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-pdp-category-content/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-pdp-category-content.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-amazon-seller-central/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-amazon-seller-central.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-ads/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-ads.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-search-console/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-search-console.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-klaviyo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-klaviyo.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-meta-ads/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-meta-ads.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-salesforce/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-salesforce.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-shopify/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-shopify.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-the-trade-desk/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-the-trade-desk.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-tiktok-shop/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-tiktok-shop.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/persona-driven-content-automation-platform/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/persona-driven-content-automation-platform.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-core/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-core.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-enterprise/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-enterprise.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-growth/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-growth.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-scale/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-scale.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-email/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-email.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-marketing-automation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-marketing-automation.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-on-page-content/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-on-page-content.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-paid-media/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-paid-media.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-social/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-social.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/about.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/jesse-farley/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/jesse-farley.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/our-story/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/our-story.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookie-policy/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/cookie-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookie-policy.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/cookie-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/demo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/demo",
+      "statusCode": 301
+    },
+    {
+      "source": "/demo.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/demo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/agencies/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/agencies.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/b2b/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/b2b.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/email-marketing/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/email-marketing.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/marketplaces/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/marketplaces.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/paid-search-and-social/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/paid-search-and-social.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/product-and-category-pages/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/product-and-category-pages.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/seo-geo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/seo-geo.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/enterprise/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/enterprise.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/manufacturer-dtc/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/manufacturer-dtc.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/amazon-seller-central/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/amazon-seller-central.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-ads/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-ads.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-search-console/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-search-console.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/klaviyo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/klaviyo.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/meta-ads/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/meta-ads.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/salesforce/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/salesforce.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/shopify/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/shopify.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/the-trade-desk/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/the-trade-desk.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/tiktok-shop/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/tiktok-shop.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/core/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/core.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/enterprise/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/enterprise.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/growth/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/growth.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/scale/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/scale.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/privacy-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/privacy-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-ai-content-and-search-rankings/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-ai-content-and-search-rankings.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-content-bloat-is-a-visibility-problem/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-content-bloat-is-a-visibility-problem.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-content-governance-at-scale/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-content-governance-at-scale.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-cosmetic-kpis-vs-revenue/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-cosmetic-kpis-vs-revenue.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-first-party-data-strategy-for-retail/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-first-party-data-strategy-for-retail.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-how-many-personas-should-you-have/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-how-many-personas-should-you-have.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-how-to-build-buyer-personas-from-customer-data/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-how-to-build-buyer-personas-from-customer-data.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-marketing-tech-stack-consolidation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-marketing-tech-stack-consolidation.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-product-page-seo-at-catalog-scale/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-product-page-seo-at-catalog-scale.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-stop-chasing-the-shiny-lure/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-stop-chasing-the-shiny-lure.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-the-case-for-real-data-personas/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-the-case-for-real-data-personas.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-the-nine-tools-problem/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-the-nine-tools-problem.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-what-is-generative-engine-optimization/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-what-is-generative-engine-optimization.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-why-your-content-isnt-converting/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-why-your-content-isnt-converting.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/security/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/security",
+      "statusCode": 301
+    },
+    {
+      "source": "/security.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/security",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-aeo-seo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions-aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-aeo-seo.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions-aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-persona-engine/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions-persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-persona-engine.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions-persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/aeo-seo/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/aeo-seo.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/email/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/email.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/marketing-automation/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/marketing-automation.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/on-page-content/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/on-page-content.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/paid-media/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/paid-media.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/persona-engine/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/persona-engine.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/social/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/social.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-of-service/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/terms-of-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-of-service.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/terms-of-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "triangul8.ai"
+        }
+      ],
+      "destination": "https://www.triangul8.ai/:path+",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-company",
+      "destination": "/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-jesse-farley",
+      "destination": "/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-content-and-search-rankings",
+      "destination": "/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/behavioral-segmentation-vs-demographic-segmentation",
+      "destination": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-bloat-is-a-visibility-problem",
+      "destination": "/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-governance-at-scale",
+      "destination": "/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cosmetic-kpis-vs-revenue",
+      "destination": "/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/first-party-data-strategy-for-retail",
+      "destination": "/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-many-personas-should-you-have",
+      "destination": "/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-build-buyer-personas-from-customer-data",
+      "destination": "/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/marketing-tech-stack-consolidation",
+      "destination": "/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/product-page-seo-at-catalog-scale",
+      "destination": "/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/stop-chasing-the-shiny-lure",
+      "destination": "/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-case-for-real-data-personas",
+      "destination": "/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-nine-tools-problem",
+      "destination": "/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-generative-engine-optimization",
+      "destination": "/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-your-content-isnt-converting",
+      "destination": "/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions",
+      "destination": "/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email-marketing",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/marketing-automation",
+      "destination": "/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/paid-media",
+      "destination": "/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/persona-engine",
+      "destination": "/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/seo-aeo-geo",
+      "destination": "/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/social-media",
+      "destination": "/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/website-content",
+      "destination": "/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-agencies",
+      "destination": "/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-b2b",
+      "destination": "/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce",
+      "destination": "/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-email",
+      "destination": "/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-marketplaces",
+      "destination": "/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-paid-social",
+      "destination": "/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-seo-geo",
+      "destination": "/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-enterprise",
+      "destination": "/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-manufacturer-dtc",
+      "destination": "/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-pdp-category-content",
+      "destination": "/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-amazon-seller-central",
+      "destination": "/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-ads",
+      "destination": "/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-search-console",
+      "destination": "/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-klaviyo",
+      "destination": "/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-meta-ads",
+      "destination": "/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-salesforce",
+      "destination": "/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-shopify",
+      "destination": "/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-the-trade-desk",
+      "destination": "/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-tiktok-shop",
+      "destination": "/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/persona-driven-content-automation-platform",
+      "destination": "/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-core",
+      "destination": "/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-enterprise",
+      "destination": "/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-growth",
+      "destination": "/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-scale",
+      "destination": "/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-email",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-marketing-automation",
+      "destination": "/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-on-page-content",
+      "destination": "/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-paid-media",
+      "destination": "/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-social",
+      "destination": "/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-company/",
+      "destination": "/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-company.html",
+      "destination": "/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-jesse-farley/",
+      "destination": "/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-jesse-farley.html",
+      "destination": "/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/",
+      "destination": "/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-content-and-search-rankings/",
+      "destination": "/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-content-and-search-rankings.html",
+      "destination": "/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/behavioral-segmentation-vs-demographic-segmentation/",
+      "destination": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/behavioral-segmentation-vs-demographic-segmentation.html",
+      "destination": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-bloat-is-a-visibility-problem/",
+      "destination": "/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-bloat-is-a-visibility-problem.html",
+      "destination": "/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-governance-at-scale/",
+      "destination": "/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/content-governance-at-scale.html",
+      "destination": "/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cosmetic-kpis-vs-revenue/",
+      "destination": "/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cosmetic-kpis-vs-revenue.html",
+      "destination": "/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/first-party-data-strategy-for-retail/",
+      "destination": "/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/first-party-data-strategy-for-retail.html",
+      "destination": "/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-many-personas-should-you-have/",
+      "destination": "/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-many-personas-should-you-have.html",
+      "destination": "/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-build-buyer-personas-from-customer-data/",
+      "destination": "/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-build-buyer-personas-from-customer-data.html",
+      "destination": "/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/marketing-tech-stack-consolidation/",
+      "destination": "/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/marketing-tech-stack-consolidation.html",
+      "destination": "/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/product-page-seo-at-catalog-scale/",
+      "destination": "/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/product-page-seo-at-catalog-scale.html",
+      "destination": "/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/stop-chasing-the-shiny-lure/",
+      "destination": "/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/stop-chasing-the-shiny-lure.html",
+      "destination": "/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-case-for-real-data-personas/",
+      "destination": "/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-case-for-real-data-personas.html",
+      "destination": "/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-nine-tools-problem/",
+      "destination": "/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/the-nine-tools-problem.html",
+      "destination": "/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-generative-engine-optimization/",
+      "destination": "/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-generative-engine-optimization.html",
+      "destination": "/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-your-content-isnt-converting/",
+      "destination": "/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-your-content-isnt-converting.html",
+      "destination": "/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/",
+      "destination": "/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions.html",
+      "destination": "/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email/",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email.html",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email-marketing/",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/email-marketing.html",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/marketing-automation/",
+      "destination": "/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/marketing-automation.html",
+      "destination": "/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/paid-media/",
+      "destination": "/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/paid-media.html",
+      "destination": "/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/persona-engine/",
+      "destination": "/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/persona-engine.html",
+      "destination": "/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/seo-aeo-geo/",
+      "destination": "/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/seo-aeo-geo.html",
+      "destination": "/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/social-media/",
+      "destination": "/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/social-media.html",
+      "destination": "/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/website-content/",
+      "destination": "/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-solutions/website-content.html",
+      "destination": "/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-agencies/",
+      "destination": "/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-agencies.html",
+      "destination": "/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-b2b/",
+      "destination": "/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-b2b.html",
+      "destination": "/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce/",
+      "destination": "/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce.html",
+      "destination": "/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-email/",
+      "destination": "/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-email.html",
+      "destination": "/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-marketplaces/",
+      "destination": "/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-marketplaces.html",
+      "destination": "/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-paid-social/",
+      "destination": "/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-paid-social.html",
+      "destination": "/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-seo-geo/",
+      "destination": "/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-ecommerce-seo-geo.html",
+      "destination": "/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-enterprise/",
+      "destination": "/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-enterprise.html",
+      "destination": "/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-manufacturer-dtc/",
+      "destination": "/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-manufacturer-dtc.html",
+      "destination": "/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-pdp-category-content/",
+      "destination": "/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries-pdp-category-content.html",
+      "destination": "/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-amazon-seller-central/",
+      "destination": "/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-amazon-seller-central.html",
+      "destination": "/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-ads/",
+      "destination": "/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-ads.html",
+      "destination": "/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-search-console/",
+      "destination": "/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-google-search-console.html",
+      "destination": "/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-klaviyo/",
+      "destination": "/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-klaviyo.html",
+      "destination": "/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-meta-ads/",
+      "destination": "/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-meta-ads.html",
+      "destination": "/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-salesforce/",
+      "destination": "/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-salesforce.html",
+      "destination": "/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-shopify/",
+      "destination": "/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-shopify.html",
+      "destination": "/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-the-trade-desk/",
+      "destination": "/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-the-trade-desk.html",
+      "destination": "/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-tiktok-shop/",
+      "destination": "/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations-tiktok-shop.html",
+      "destination": "/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/persona-driven-content-automation-platform/",
+      "destination": "/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/persona-driven-content-automation-platform.html",
+      "destination": "/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-core/",
+      "destination": "/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-core.html",
+      "destination": "/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-enterprise/",
+      "destination": "/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-enterprise.html",
+      "destination": "/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-growth/",
+      "destination": "/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-growth.html",
+      "destination": "/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-scale/",
+      "destination": "/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-scale.html",
+      "destination": "/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-email/",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-email.html",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-marketing-automation/",
+      "destination": "/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-marketing-automation.html",
+      "destination": "/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-on-page-content/",
+      "destination": "/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-on-page-content.html",
+      "destination": "/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-paid-media/",
+      "destination": "/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-paid-media.html",
+      "destination": "/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-social/",
+      "destination": "/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-social.html",
+      "destination": "/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/",
+      "destination": "/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/jesse-farley/",
+      "destination": "/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/jesse-farley.html",
+      "destination": "/about/jesse-farley",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/our-story/",
+      "destination": "/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/our-story.html",
+      "destination": "/about/our-story",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookie-policy/",
+      "destination": "/cookie-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/cookie-policy.html",
+      "destination": "/cookie-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/demo/",
+      "destination": "/demo",
+      "statusCode": 301
+    },
+    {
+      "source": "/demo.html",
+      "destination": "/demo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/",
+      "destination": "/industries",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries.html",
+      "destination": "/industries",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/agencies/",
+      "destination": "/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/agencies.html",
+      "destination": "/industries/agencies",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/b2b/",
+      "destination": "/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/b2b.html",
+      "destination": "/industries/b2b",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/",
+      "destination": "/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce.html",
+      "destination": "/industries/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/email-marketing/",
+      "destination": "/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/email-marketing.html",
+      "destination": "/industries/ecommerce/email-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/marketplaces/",
+      "destination": "/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/marketplaces.html",
+      "destination": "/industries/ecommerce/marketplaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/paid-search-and-social/",
+      "destination": "/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/paid-search-and-social.html",
+      "destination": "/industries/ecommerce/paid-search-and-social",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/product-and-category-pages/",
+      "destination": "/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/product-and-category-pages.html",
+      "destination": "/industries/ecommerce/product-and-category-pages",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/seo-geo/",
+      "destination": "/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/ecommerce/seo-geo.html",
+      "destination": "/industries/ecommerce/seo-geo",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/enterprise/",
+      "destination": "/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/enterprise.html",
+      "destination": "/industries/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/manufacturer-dtc/",
+      "destination": "/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/manufacturer-dtc.html",
+      "destination": "/industries/manufacturer-dtc",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/",
+      "destination": "/integrations",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations.html",
+      "destination": "/integrations",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/amazon-seller-central/",
+      "destination": "/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/amazon-seller-central.html",
+      "destination": "/integrations/amazon-seller-central",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-ads/",
+      "destination": "/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-ads.html",
+      "destination": "/integrations/google-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-search-console/",
+      "destination": "/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/google-search-console.html",
+      "destination": "/integrations/google-search-console",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/klaviyo/",
+      "destination": "/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/klaviyo.html",
+      "destination": "/integrations/klaviyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/meta-ads/",
+      "destination": "/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/meta-ads.html",
+      "destination": "/integrations/meta-ads",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/salesforce/",
+      "destination": "/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/salesforce.html",
+      "destination": "/integrations/salesforce",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/shopify/",
+      "destination": "/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/shopify.html",
+      "destination": "/integrations/shopify",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/the-trade-desk/",
+      "destination": "/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/the-trade-desk.html",
+      "destination": "/integrations/the-trade-desk",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/tiktok-shop/",
+      "destination": "/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/integrations/tiktok-shop.html",
+      "destination": "/integrations/tiktok-shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform/",
+      "destination": "/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform.html",
+      "destination": "/platform",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/pricing",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing.html",
+      "destination": "/pricing",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/core/",
+      "destination": "/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/core.html",
+      "destination": "/pricing/core",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/enterprise/",
+      "destination": "/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/enterprise.html",
+      "destination": "/pricing/enterprise",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/growth/",
+      "destination": "/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/growth.html",
+      "destination": "/pricing/growth",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/scale/",
+      "destination": "/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/scale.html",
+      "destination": "/pricing/scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources.html",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog/",
+      "destination": "/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog.html",
+      "destination": "/resources-blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-ai-content-and-search-rankings/",
+      "destination": "/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-ai-content-and-search-rankings.html",
+      "destination": "/resources-blog-ai-content-and-search-rankings",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation/",
+      "destination": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation.html",
+      "destination": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-content-bloat-is-a-visibility-problem/",
+      "destination": "/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-content-bloat-is-a-visibility-problem.html",
+      "destination": "/resources-blog-content-bloat-is-a-visibility-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-content-governance-at-scale/",
+      "destination": "/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-content-governance-at-scale.html",
+      "destination": "/resources-blog-content-governance-at-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-cosmetic-kpis-vs-revenue/",
+      "destination": "/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-cosmetic-kpis-vs-revenue.html",
+      "destination": "/resources-blog-cosmetic-kpis-vs-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-first-party-data-strategy-for-retail/",
+      "destination": "/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-first-party-data-strategy-for-retail.html",
+      "destination": "/resources-blog-first-party-data-strategy-for-retail",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-how-many-personas-should-you-have/",
+      "destination": "/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-how-many-personas-should-you-have.html",
+      "destination": "/resources-blog-how-many-personas-should-you-have",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-how-to-build-buyer-personas-from-customer-data/",
+      "destination": "/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-how-to-build-buyer-personas-from-customer-data.html",
+      "destination": "/resources-blog-how-to-build-buyer-personas-from-customer-data",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-marketing-tech-stack-consolidation/",
+      "destination": "/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-marketing-tech-stack-consolidation.html",
+      "destination": "/resources-blog-marketing-tech-stack-consolidation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-product-page-seo-at-catalog-scale/",
+      "destination": "/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-product-page-seo-at-catalog-scale.html",
+      "destination": "/resources-blog-product-page-seo-at-catalog-scale",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-stop-chasing-the-shiny-lure/",
+      "destination": "/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-stop-chasing-the-shiny-lure.html",
+      "destination": "/resources-blog-stop-chasing-the-shiny-lure",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-the-case-for-real-data-personas/",
+      "destination": "/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-the-case-for-real-data-personas.html",
+      "destination": "/resources-blog-the-case-for-real-data-personas",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-the-nine-tools-problem/",
+      "destination": "/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-the-nine-tools-problem.html",
+      "destination": "/resources-blog-the-nine-tools-problem",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-what-is-generative-engine-optimization/",
+      "destination": "/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-what-is-generative-engine-optimization.html",
+      "destination": "/resources-blog-what-is-generative-engine-optimization",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-why-your-content-isnt-converting/",
+      "destination": "/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources-blog-why-your-content-isnt-converting.html",
+      "destination": "/resources-blog-why-your-content-isnt-converting",
+      "statusCode": 301
+    },
+    {
+      "source": "/security/",
+      "destination": "/security",
+      "statusCode": 301
+    },
+    {
+      "source": "/security.html",
+      "destination": "/security",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/",
+      "destination": "/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions.html",
+      "destination": "/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-aeo-seo/",
+      "destination": "/solutions-aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-aeo-seo.html",
+      "destination": "/solutions-aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-persona-engine/",
+      "destination": "/solutions-persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions-persona-engine.html",
+      "destination": "/solutions-persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/aeo-seo/",
+      "destination": "/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/aeo-seo.html",
+      "destination": "/solutions/aeo-seo",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/email/",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/email.html",
+      "destination": "/solutions/email",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/marketing-automation/",
+      "destination": "/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/marketing-automation.html",
+      "destination": "/solutions/marketing-automation",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/on-page-content/",
+      "destination": "/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/on-page-content.html",
+      "destination": "/solutions/on-page-content",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/paid-media/",
+      "destination": "/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/paid-media.html",
+      "destination": "/solutions/paid-media",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/persona-engine/",
+      "destination": "/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/persona-engine.html",
+      "destination": "/solutions/persona-engine",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/social/",
+      "destination": "/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/social.html",
+      "destination": "/solutions/social",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-of-service/",
+      "destination": "/terms-of-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-of-service.html",
+      "destination": "/terms-of-service",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/_fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

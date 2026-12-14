@@ -1,0 +1,226 @@
+[
+  {
+    "from": "/about-company",
+    "to": "/about/our-story"
+  },
+  {
+    "from": "/about-jesse-farley",
+    "to": "/about/jesse-farley"
+  },
+  {
+    "from": "/blog",
+    "to": "/resources-blog"
+  },
+  {
+    "from": "/blog/ai-content-and-search-rankings",
+    "to": "/resources-blog-ai-content-and-search-rankings"
+  },
+  {
+    "from": "/blog/behavioral-segmentation-vs-demographic-segmentation",
+    "to": "/resources-blog-behavioral-segmentation-vs-demographic-segmentation"
+  },
+  {
+    "from": "/blog/content-bloat-is-a-visibility-problem",
+    "to": "/resources-blog-content-bloat-is-a-visibility-problem"
+  },
+  {
+    "from": "/blog/content-governance-at-scale",
+    "to": "/resources-blog-content-governance-at-scale"
+  },
+  {
+    "from": "/blog/cosmetic-kpis-vs-revenue",
+    "to": "/resources-blog-cosmetic-kpis-vs-revenue"
+  },
+  {
+    "from": "/blog/first-party-data-strategy-for-retail",
+    "to": "/resources-blog-first-party-data-strategy-for-retail"
+  },
+  {
+    "from": "/blog/how-many-personas-should-you-have",
+    "to": "/resources-blog-how-many-personas-should-you-have"
+  },
+  {
+    "from": "/blog/how-to-build-buyer-personas-from-customer-data",
+    "to": "/resources-blog-how-to-build-buyer-personas-from-customer-data"
+  },
+  {
+    "from": "/blog/marketing-tech-stack-consolidation",
+    "to": "/resources-blog-marketing-tech-stack-consolidation"
+  },
+  {
+    "from": "/blog/product-page-seo-at-catalog-scale",
+    "to": "/resources-blog-product-page-seo-at-catalog-scale"
+  },
+  {
+    "from": "/blog/stop-chasing-the-shiny-lure",
+    "to": "/resources-blog-stop-chasing-the-shiny-lure"
+  },
+  {
+    "from": "/blog/the-case-for-real-data-personas",
+    "to": "/resources-blog-the-case-for-real-data-personas"
+  },
+  {
+    "from": "/blog/the-nine-tools-problem",
+    "to": "/resources-blog-the-nine-tools-problem"
+  },
+  {
+    "from": "/blog/what-is-generative-engine-optimization",
+    "to": "/resources-blog-what-is-generative-engine-optimization"
+  },
+  {
+    "from": "/blog/why-your-content-isnt-converting",
+    "to": "/resources-blog-why-your-content-isnt-converting"
+  },
+  {
+    "from": "/content-solutions",
+    "to": "/solutions"
+  },
+  {
+    "from": "/content-solutions/email",
+    "to": "/solutions/email"
+  },
+  {
+    "from": "/content-solutions/email-marketing",
+    "to": "/solutions/email"
+  },
+  {
+    "from": "/content-solutions/marketing-automation",
+    "to": "/solutions/marketing-automation"
+  },
+  {
+    "from": "/content-solutions/paid-media",
+    "to": "/solutions/paid-media"
+  },
+  {
+    "from": "/content-solutions/persona-engine",
+    "to": "/solutions/persona-engine"
+  },
+  {
+    "from": "/content-solutions/seo-aeo-geo",
+    "to": "/solutions/aeo-seo"
+  },
+  {
+    "from": "/content-solutions/social-media",
+    "to": "/solutions/social"
+  },
+  {
+    "from": "/content-solutions/website-content",
+    "to": "/solutions/on-page-content"
+  },
+  {
+    "from": "/industries-agencies",
+    "to": "/industries/agencies"
+  },
+  {
+    "from": "/industries-b2b",
+    "to": "/industries/b2b"
+  },
+  {
+    "from": "/industries-ecommerce",
+    "to": "/industries/ecommerce"
+  },
+  {
+    "from": "/industries-ecommerce-email",
+    "to": "/industries/ecommerce/email-marketing"
+  },
+  {
+    "from": "/industries-ecommerce-marketplaces",
+    "to": "/industries/ecommerce/marketplaces"
+  },
+  {
+    "from": "/industries-ecommerce-paid-social",
+    "to": "/industries/ecommerce/paid-search-and-social"
+  },
+  {
+    "from": "/industries-ecommerce-seo-geo",
+    "to": "/industries/ecommerce/seo-geo"
+  },
+  {
+    "from": "/industries-enterprise",
+    "to": "/industries/enterprise"
+  },
+  {
+    "from": "/industries-manufacturer-dtc",
+    "to": "/industries/manufacturer-dtc"
+  },
+  {
+    "from": "/industries-pdp-category-content",
+    "to": "/industries/ecommerce/product-and-category-pages"
+  },
+  {
+    "from": "/integrations-amazon-seller-central",
+    "to": "/integrations/amazon-seller-central"
+  },
+  {
+    "from": "/integrations-google-ads",
+    "to": "/integrations/google-ads"
+  },
+  {
+    "from": "/integrations-google-search-console",
+    "to": "/integrations/google-search-console"
+  },
+  {
+    "from": "/integrations-klaviyo",
+    "to": "/integrations/klaviyo"
+  },
+  {
+    "from": "/integrations-meta-ads",
+    "to": "/integrations/meta-ads"
+  },
+  {
+    "from": "/integrations-salesforce",
+    "to": "/integrations/salesforce"
+  },
+  {
+    "from": "/integrations-shopify",
+    "to": "/integrations/shopify"
+  },
+  {
+    "from": "/integrations-the-trade-desk",
+    "to": "/integrations/the-trade-desk"
+  },
+  {
+    "from": "/integrations-tiktok-shop",
+    "to": "/integrations/tiktok-shop"
+  },
+  {
+    "from": "/persona-driven-content-automation-platform",
+    "to": "/platform"
+  },
+  {
+    "from": "/pricing-core",
+    "to": "/pricing/core"
+  },
+  {
+    "from": "/pricing-enterprise",
+    "to": "/pricing/enterprise"
+  },
+  {
+    "from": "/pricing-growth",
+    "to": "/pricing/growth"
+  },
+  {
+    "from": "/pricing-scale",
+    "to": "/pricing/scale"
+  },
+  {
+    "from": "/solutions-email",
+    "to": "/solutions/email"
+  },
+  {
+    "from": "/solutions-marketing-automation",
+    "to": "/solutions/marketing-automation"
+  },
+  {
+    "from": "/solutions-on-page-content",
+    "to": "/solutions/on-page-content"
+  },
+  {
+    "from": "/solutions-paid-media",
+    "to": "/solutions/paid-media"
+  },
+  {
+    "from": "/solutions-social",
+    "to": "/solutions/social"
+  }
+]
